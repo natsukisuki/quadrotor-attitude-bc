@@ -1,0 +1,12 @@
+PRETTY_NAME="Ubuntu 20.04.6 LTS"
+5665bea4bcc02d00fe94a25dc63a752776071e6d
+b439cf2312aa88dde1c32b021ea5fe6cbaf22b56
+No broken requirements found.
+pybullet build time: Jan 29 2025 23:17:20
+3.11.16 (main, Aug 27 2026, 14:44:21) [GCC 14.3.0] e712698a05a80728b06572819dcf044596707754 f9b21a897fc500205794bf000281817047386e62aead1c5c10d7916e47c81190 {'history_len': 1, 'hidden': [64, 64]} 211 4995
+pybullet 3.2.7
+gym-pybullet-drones 2.1.0
+torch 2.8.0+cpu
+numpy 2.2.6
+matplotlib 3.11.2
+[255, 10, 120, 15, 235, 80, 106, 46, 201, 291, 146, 161, 47, 122, 7, 17, 297, 217, 183, 168, 203, 88, 293, 163, 209, 39, 264, 194, 49, 199]

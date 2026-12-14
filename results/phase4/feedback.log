@@ -1,0 +1,35 @@
+pybullet build time: Jan 29 2025 23:17:20
+[INFO] BaseAviary.__init__() loaded parameters from the drone's .urdf:
+[INFO] m 0.027000, L 0.039700,
+[INFO] ixx 0.000014, iyy 0.000014, izz 0.000022,
+[INFO] kf 3.160000e-10, km 7.940000e-12,
+[INFO] t2w 2.250000, max_speed_kmh 30.000000,
+[INFO] gnd_eff_coeff 11.368590, prop_radius 0.023135,
+[INFO] drag_xy_coeff 0.000001, drag_z_coeff 0.000001,
+[INFO] dw_coeff_1 2267.180000, dw_coeff_2 0.160000, dw_coeff_3 -0.110000
+.hold 960 tail max deg 0.0025085869781537717
+settle 240 tail max deg 0.012480429575495248
+roll 240 tail max deg 0.010289284794653075
+pitch 240 tail max deg 0.017775734644561444
+yaw 240 tail max deg 0.007757255794247947
+combined 240 tail max deg 0.04762645473074883
+smoke trajectories 6 verified frames 2160
+.formal trajectories 62 verified frames 45840
+.gui_pid trajectories 1 verified frames 720
+.gui_mlp trajectories 1 verified frames 720
+.
+=============================== warnings summary ===============================
+gym-pybullet-drones/gym_pybullet_drones/control/BaseControl.py:4
+  /home/yanzu/桌面/创新实践大类/gym-pybullet-drones/gym_pybullet_drones/control/BaseControl.py:4: DeprecationWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html
+    import pkg_resources
+
+tests/test_phase4.py::test_no_pid
+  /home/yanzu/桌面/创新实践大类/.venv/lib/python3.11/site-packages/gymnasium/spaces/box.py:236: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+    gym.logger.warn(
+
+tests/test_phase4.py::test_no_pid
+  /home/yanzu/桌面/创新实践大类/.venv/lib/python3.11/site-packages/gymnasium/spaces/box.py:306: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+    gym.logger.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+5 passed, 3 warnings in 1.32s

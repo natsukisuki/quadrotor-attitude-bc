@@ -1,0 +1,19 @@
+Replicate /tmp/tmp.VVnNhptzf5
+pybullet build time: Jan 29 2025 23:17:20
+settle pid 6 / 6 paired 6 RMSE 4.578177410775054
+settle mlp 6 / 6 paired 6 RMSE 4.597564129752287
+single pid 6 / 6 paired 6 RMSE 3.709062707441387
+single mlp 6 / 6 paired 6 RMSE 3.7105476070967653
+multi pid 6 / 6 paired 6 RMSE 6.747951763120192
+multi mlp 6 / 6 paired 6 RMSE 6.771199619760187
+sine pid 5 / 6 paired 6 RMSE 4.145267451806826
+sine mlp 5 / 6 paired 6 RMSE 4.148371804825382
+random pid 6 / 6 paired 6 RMSE 3.5792474701884567
+random mlp 6 / 6 paired 6 RMSE 3.588505229268563
+test pid 29 / 30 paired 30 RMSE 4.609702183051044
+test mlp 29 / 30 paired 30 RMSE 4.620832031108678
+hold pid 1 / 1 paired 1 RMSE 0.0
+hold mlp 1 / 1 paired 1 RMSE 0.0020937470581010205
+{'infer_us': {'n': 22920, 'mean_us': np.float64(46.256187827225126), 'median_us': np.float64(42.917), 'p95_us': np.float64(68.56205), 'p99_us': np.float64(96.9098500000001), 'max_us': np.float64(523.568), 'over_period': 0}, 'control_us': {'n': 22920, 'mean_us': np.float64(59.839492757417105), 'median_us': np.float64(55.6135), 'p95_us': np.float64(87.13805), 'p99_us': np.float64(120.77417000000007), 'max_us': np.float64(590.101), 'over_period': 0}}
+pybullet build time: Jan 29 2025 23:17:20
+PASS 62 repeated simulations, all sample arrays and metrics identical except timings

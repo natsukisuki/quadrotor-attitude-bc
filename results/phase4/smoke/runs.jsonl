@@ -1,0 +1,6 @@
+{"controller": "mlp", "id": -1, "kind": "hold", "planned": 960, "actual": 960, "stop": "", "file": "mlp_-1.npz", "sha256": "01183313c3f7e61bc6ead5c139547de361070634c3a18b3b3fc10efb6fb9d97a"}
+{"controller": "mlp", "id": -2, "kind": "settle", "planned": 240, "actual": 240, "stop": "", "file": "mlp_-2.npz", "sha256": "ab38e25aeeb8478fe8f55986d902da4ea626c3b6891dc58013895f34d59cefa8"}
+{"controller": "mlp", "id": -3, "kind": "roll", "planned": 240, "actual": 240, "stop": "", "file": "mlp_-3.npz", "sha256": "390bfd30312859f284ea4ca9c6958e675db476085335b90388287382b7c0943f"}
+{"controller": "mlp", "id": -4, "kind": "pitch", "planned": 240, "actual": 240, "stop": "", "file": "mlp_-4.npz", "sha256": "fdfc23fba0581f0dcec2c54810de2212ccf99051f6e65e5fc877cf0f9d11bd74"}
+{"controller": "mlp", "id": -5, "kind": "yaw", "planned": 240, "actual": 240, "stop": "", "file": "mlp_-5.npz", "sha256": "ac1c81ecece53b8e2f08604647874ee493809838a3667febdcd9c1f5c50ecb2c"}
+{"controller": "mlp", "id": -6, "kind": "combined", "planned": 240, "actual": 240, "stop": "", "file": "mlp_-6.npz", "sha256": "0448d90bba42e5dc3afe265688283ec3532f328cdb371c7ebf3e7b8b2fa94064"}

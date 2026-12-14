@@ -1,0 +1,13 @@
+pybullet build time: Jan 29 2025 23:17:20
+train: verified 240 episodes, x=(175680, 9), u=(175680, 3), expert clipped frames=7734
+train 175680 >=10 deg 13590
+pid test frames 21960 >=10 deg 1667
+all nearest train distance median, p95, max [0.58099874 1.16136952 2.34524531]
+>=10deg nearest train distance median, p95, max [0.83086786 1.76780991 2.34524531]
+<10deg nearest train distance median, p95, max [0.56071298 1.08589183 1.62308743]
+194 initial distance 0.7360594506871637
+mlp test frames 21960 >=10 deg 1686
+all nearest train distance median, p95, max [0.58376358 1.16391236 2.21080499]
+>=10deg nearest train distance median, p95, max [0.83301585 1.76760317 2.21080499]
+<10deg nearest train distance median, p95, max [0.56049296 1.08373497 1.57957953]
+194 initial distance 0.7360594506871637

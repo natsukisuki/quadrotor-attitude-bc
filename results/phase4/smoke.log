@@ -1,0 +1,60 @@
+pybullet build time: Jan 29 2025 23:17:20
+smoke ['mlp'] gui False checkpoint f9b21a897fc500205794bf000281817047386e62aead1c5c10d7916e47c81190 rules {'tail_frames': 48, 'band_deg': 1.0, 'continuous_rmse_deg': 5.0, 'min_z_m': 0.2, 'max_rpy_deg': [45.0, 45.0, 90.0], 'abort': ['contact', 'unsafe', 'done'], 'error': 'actual_before_action - current_target'}
+[INFO] BaseAviary.__init__() loaded parameters from the drone's .urdf:
+[INFO] m 0.027000, L 0.039700,
+[INFO] ixx 0.000014, iyy 0.000014, izz 0.000022,
+[INFO] kf 3.160000e-10, km 7.940000e-12,
+[INFO] t2w 2.250000, max_speed_kmh 30.000000,
+[INFO] gnd_eff_coeff 11.368590, prop_radius 0.023135,
+[INFO] drag_xy_coeff 0.000001, drag_z_coeff 0.000001,
+[INFO] dw_coeff_1 2267.180000, dw_coeff_2 0.160000, dw_coeff_3 -0.110000
+/home/yanzu/桌面/创新实践大类/.venv/lib/python3.11/site-packages/gymnasium/spaces/box.py:236: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+/home/yanzu/桌面/创新实践大类/.venv/lib/python3.11/site-packages/gymnasium/spaces/box.py:306: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+{'controller': 'mlp', 'id': -1, 'kind': 'hold', 'planned': 960, 'actual': 960, 'stop': '', 'file': 'mlp_-1.npz', 'sha256': '01183313c3f7e61bc6ead5c139547de361070634c3a18b3b3fc10efb6fb9d97a'} final RPY (deg) [ 0.00250858 -0.00159319  0.00222838]
+[INFO] BaseAviary.__init__() loaded parameters from the drone's .urdf:
+[INFO] m 0.027000, L 0.039700,
+[INFO] ixx 0.000014, iyy 0.000014, izz 0.000022,
+[INFO] kf 3.160000e-10, km 7.940000e-12,
+[INFO] t2w 2.250000, max_speed_kmh 30.000000,
+[INFO] gnd_eff_coeff 11.368590, prop_radius 0.023135,
+[INFO] drag_xy_coeff 0.000001, drag_z_coeff 0.000001,
+[INFO] dw_coeff_1 2267.180000, dw_coeff_2 0.160000, dw_coeff_3 -0.110000
+{'controller': 'mlp', 'id': -2, 'kind': 'settle', 'planned': 240, 'actual': 240, 'stop': '', 'file': 'mlp_-2.npz', 'sha256': 'ab38e25aeeb8478fe8f55986d902da4ea626c3b6891dc58013895f34d59cefa8'} final RPY (deg) [ 0.00490005 -0.0039676   0.00216427]
+[INFO] BaseAviary.__init__() loaded parameters from the drone's .urdf:
+[INFO] m 0.027000, L 0.039700,
+[INFO] ixx 0.000014, iyy 0.000014, izz 0.000022,
+[INFO] kf 3.160000e-10, km 7.940000e-12,
+[INFO] t2w 2.250000, max_speed_kmh 30.000000,
+[INFO] gnd_eff_coeff 11.368590, prop_radius 0.023135,
+[INFO] drag_xy_coeff 0.000001, drag_z_coeff 0.000001,
+[INFO] dw_coeff_1 2267.180000, dw_coeff_2 0.160000, dw_coeff_3 -0.110000
+{'controller': 'mlp', 'id': -3, 'kind': 'roll', 'planned': 240, 'actual': 240, 'stop': '', 'file': 'mlp_-3.npz', 'sha256': '390bfd30312859f284ea4ca9c6958e675db476085335b90388287382b7c0943f'} final RPY (deg) [5.00440211e+00 1.03106989e-02 3.00374784e-03]
+[INFO] BaseAviary.__init__() loaded parameters from the drone's .urdf:
+[INFO] m 0.027000, L 0.039700,
+[INFO] ixx 0.000014, iyy 0.000014, izz 0.000022,
+[INFO] kf 3.160000e-10, km 7.940000e-12,
+[INFO] t2w 2.250000, max_speed_kmh 30.000000,
+[INFO] gnd_eff_coeff 11.368590, prop_radius 0.023135,
+[INFO] drag_xy_coeff 0.000001, drag_z_coeff 0.000001,
+[INFO] dw_coeff_1 2267.180000, dw_coeff_2 0.160000, dw_coeff_3 -0.110000
+{'controller': 'mlp', 'id': -4, 'kind': 'pitch', 'planned': 240, 'actual': 240, 'stop': '', 'file': 'mlp_-4.npz', 'sha256': 'fdfc23fba0581f0dcec2c54810de2212ccf99051f6e65e5fc877cf0f9d11bd74'} final RPY (deg) [ 1.60354930e-03 -4.99776975e+00  1.75547630e-02]
+[INFO] BaseAviary.__init__() loaded parameters from the drone's .urdf:
+[INFO] m 0.027000, L 0.039700,
+[INFO] ixx 0.000014, iyy 0.000014, izz 0.000022,
+[INFO] kf 3.160000e-10, km 7.940000e-12,
+[INFO] t2w 2.250000, max_speed_kmh 30.000000,
+[INFO] gnd_eff_coeff 11.368590, prop_radius 0.023135,
+[INFO] drag_xy_coeff 0.000001, drag_z_coeff 0.000001,
+[INFO] dw_coeff_1 2267.180000, dw_coeff_2 0.160000, dw_coeff_3 -0.110000
+{'controller': 'mlp', 'id': -5, 'kind': 'yaw', 'planned': 240, 'actual': 240, 'stop': '', 'file': 'mlp_-5.npz', 'sha256': 'ac1c81ecece53b8e2f08604647874ee493809838a3667febdcd9c1f5c50ecb2c'} final RPY (deg) [ 6.15124811e-03 -7.74682722e-03  8.00656529e+00]
+[INFO] BaseAviary.__init__() loaded parameters from the drone's .urdf:
+[INFO] m 0.027000, L 0.039700,
+[INFO] ixx 0.000014, iyy 0.000014, izz 0.000022,
+[INFO] kf 3.160000e-10, km 7.940000e-12,
+[INFO] t2w 2.250000, max_speed_kmh 30.000000,
+[INFO] gnd_eff_coeff 11.368590, prop_radius 0.023135,
+[INFO] drag_xy_coeff 0.000001, drag_z_coeff 0.000001,
+[INFO] dw_coeff_1 2267.180000, dw_coeff_2 0.160000, dw_coeff_3 -0.110000
+{'controller': 'mlp', 'id': -6, 'kind': 'combined', 'planned': 240, 'actual': 240, 'stop': '', 'file': 'mlp_-6.npz', 'sha256': '0448d90bba42e5dc3afe265688283ec3532f328cdb371c7ebf3e7b8b2fa94064'} final RPY (deg) [ 3.99099606 -4.04774892  5.99743508]
