@@ -1,0 +1,34 @@
+pybullet build time: Jan 29 2025 23:17:20
+resuming after verified episodes 297 collector sha256 2a5f9980db02e4a29c8c9d1d9b3f4e9e5f330fc15a2b7209105c7844e5c1b848
+[INFO] BaseAviary.__init__() loaded parameters from the drone's .urdf:
+[INFO] m 0.027000, L 0.039700,
+[INFO] ixx 0.000014, iyy 0.000014, izz 0.000022,
+[INFO] kf 3.160000e-10, km 7.940000e-12,
+[INFO] t2w 2.250000, max_speed_kmh 30.000000,
+[INFO] gnd_eff_coeff 11.368590, prop_radius 0.023135,
+[INFO] drag_xy_coeff 0.000001, drag_z_coeff 0.000001,
+[INFO] dw_coeff_1 2267.180000, dw_coeff_2 0.160000, dw_coeff_3 -0.110000
+/home/yanzu/桌面/创新实践大类/.venv/lib/python3.11/site-packages/gymnasium/spaces/box.py:236: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+/home/yanzu/桌面/创新实践大类/.venv/lib/python3.11/site-packages/gymnasium/spaces/box.py:306: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+{'id': 297, 'kind': 'multi', 'samples': 720, 'abnormal': [], 'axis_clip_steps': 80, 'sha256': '723b99dee019cdabfee5f1446b4dfaee269cb2ba7fb2df76f4653a9b53abde93'}
+[INFO] BaseAviary.__init__() loaded parameters from the drone's .urdf:
+[INFO] m 0.027000, L 0.039700,
+[INFO] ixx 0.000014, iyy 0.000014, izz 0.000022,
+[INFO] kf 3.160000e-10, km 7.940000e-12,
+[INFO] t2w 2.250000, max_speed_kmh 30.000000,
+[INFO] gnd_eff_coeff 11.368590, prop_radius 0.023135,
+[INFO] drag_xy_coeff 0.000001, drag_z_coeff 0.000001,
+[INFO] dw_coeff_1 2267.180000, dw_coeff_2 0.160000, dw_coeff_3 -0.110000
+{'id': 298, 'kind': 'sine', 'samples': 960, 'abnormal': [], 'axis_clip_steps': 9, 'sha256': '2948a943e1338f5d1f22bce1233ab6292436f45fc5008b10733ef48d53e59e5f'}
+[INFO] BaseAviary.__init__() loaded parameters from the drone's .urdf:
+[INFO] m 0.027000, L 0.039700,
+[INFO] ixx 0.000014, iyy 0.000014, izz 0.000022,
+[INFO] kf 3.160000e-10, km 7.940000e-12,
+[INFO] t2w 2.250000, max_speed_kmh 30.000000,
+[INFO] gnd_eff_coeff 11.368590, prop_radius 0.023135,
+[INFO] drag_xy_coeff 0.000001, drag_z_coeff 0.000001,
+[INFO] dw_coeff_1 2267.180000, dw_coeff_2 0.160000, dw_coeff_3 -0.110000
+{'id': 299, 'kind': 'random', 'samples': 960, 'abnormal': [], 'axis_clip_steps': 38, 'sha256': '453f8a2c3e413ceaadded03c9fce7dfa2fdf1d19996d2bed284e3f2544b4ad93'}
+episodes 300 abnormal []

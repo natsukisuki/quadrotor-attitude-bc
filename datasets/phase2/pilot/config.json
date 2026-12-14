@@ -1,0 +1,88 @@
+{
+  "seed": 21000,
+  "per_kind": 3,
+  "physics": "pyb",
+  "drone": "cf2x",
+  "start_z_m": 2.0,
+  "physics_hz": 240,
+  "control_hz": 240,
+  "min_z_m": 0.2,
+  "max_abs_deg": [
+    45.0,
+    45.0,
+    90.0
+  ],
+  "max_reference_deg": [
+    14.0,
+    14.0,
+    26.0
+  ],
+  "target_rates": [
+    0,
+    0,
+    0
+  ],
+  "base": "hover / sqrt(max(min_vertical, cos(roll)*cos(pitch))) in RPM",
+  "min_vertical": 0.7,
+  "command_limit": 3200.0,
+  "last_rpy_init": "initial measured RPY",
+  "upstream": "e712698a05a80728b06572819dcf044596707754",
+  "python": "3.11.16",
+  "versions": {
+    "gym-pybullet-drones": "2.1.0",
+    "pybullet": "3.2.7",
+    "numpy": "2.2.6",
+    "scipy": "1.17.1"
+  },
+  "source_sha256": {
+    "pid_controller.py": "27022765229a33deb0955013cb5314471b0ade2bb33b56a01951c52fb6b1c426",
+    "collect_data.py": "07a34961b9b3f3cb8c00ba6ccc4a86a1fddb0bd2404db39e668e0bbccedef8d7",
+    "commands.py": "00f6a09cbe226716459b85a4899af7fa55f4eef810c2f52343f03226180e274a",
+    "flight.py": "8355cb5b8f9a230020f0757a8c779fc4c4ca8cebcd62284ef715900752d26ccb"
+  },
+  "constants": {
+    "P_COEFF_TOR": [
+      70000.0,
+      70000.0,
+      60000.0
+    ],
+    "I_COEFF_TOR": [
+      0.0,
+      0.0,
+      500.0
+    ],
+    "D_COEFF_TOR": [
+      20000.0,
+      20000.0,
+      12000.0
+    ],
+    "MIXER_MATRIX": [
+      [
+        -0.5,
+        -0.5,
+        -1.0
+      ],
+      [
+        -0.5,
+        0.5,
+        1.0
+      ],
+      [
+        0.5,
+        0.5,
+        -1.0
+      ],
+      [
+        0.5,
+        -0.5,
+        1.0
+      ]
+    ],
+    "KF": 3.16e-10,
+    "GRAVITY": 0.2646,
+    "PWM2RPM_SCALE": 0.2685,
+    "PWM2RPM_CONST": 4070.3,
+    "MIN_PWM": 20000,
+    "MAX_PWM": 65535
+  }
+}

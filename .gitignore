@@ -1,0 +1,7 @@
+/.venv/
+/.cache/
+/.pytest_cache/
+/.vscode/
+/datasets/**/ep_*.npz
+__pycache__/
+*.py[cod]

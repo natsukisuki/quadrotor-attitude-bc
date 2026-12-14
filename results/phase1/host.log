@@ -1,0 +1,45 @@
+/home/yanzu/桌面/创新实践大类
+fatal: 不是 git 仓库（或者任何父目录）：.git
+NAME="Ubuntu"
+VERSION="20.04.6 LTS (Focal Fossa)"
+ID=ubuntu
+ID_LIKE=debian
+PRETTY_NAME="Ubuntu 20.04.6 LTS"
+VERSION_ID="20.04"
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+VERSION_CODENAME=focal
+UBUNTU_CODENAME=focal
+Linux 5.15.0-139-generic x86_64
+glibc 2.31
+/usr/bin/python3
+Python 3.8.10 (default, Mar 18 2025, 20:04:55) 
+[GCC 9.4.0]
+pip 20.0.2 from /usr/lib/python3/dist-packages/pip (python 3.8)
+conda 26.7.1
+
+# conda environments:
+#
+# * -> active
+# + -> frozen
+base                     /home/yanzu/miniconda3
+airgym                   /home/yanzu/miniconda3/envs/airgym
+mujoco                   /home/yanzu/miniconda3/envs/mujoco
+
+/home/yanzu/miniconda3/bin/python
+Python 3.14.7
+/home/yanzu/miniconda3/envs/airgym/bin/python
+Python 3.8.20
+/home/yanzu/miniconda3/envs/mujoco/bin/python
+Python 3.11.16
+DISPLAY=:0 WAYLAND= VIRTUAL_ENV= CONDA=
+文件系统        容量  已用  可用 已用% 挂载点
+/dev/nvme1n1p4  251G   75G  164G   32% /home/yanzu/桌面/创新实践大类
+              总计         已用        空闲      共享    缓冲/缓存    可用
+内存：        15Gi       4.8Gi       5.8Gi       191Mi       4.7Gi        10Gi
+交换：       2.0Gi          0B       2.0Gi
+20
+git version 2.25.1
+7d06f095f4c85c78f05428db7054b2f5f286ddf0a0497acbafe6e80d236a5023  PROJECT_PLAN.md

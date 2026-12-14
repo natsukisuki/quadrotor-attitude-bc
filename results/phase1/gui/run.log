@@ -1,0 +1,496 @@
+2026-12-13T23:47:30+08:00
+DISPLAY=:0
+.venv/bin/python -u gym-pybullet-drones/gym_pybullet_drones/examples/pid.py --drone cf2x --num_drones 1 --physics pyb --gui true --plot false --simulation_freq_hz 240 --control_freq_hz 48 --duration_sec 3 --output_folder results/phase1/gui 
+pybullet build time: Jan 29 2025 23:17:20
+[INFO] BaseAviary.__init__() loaded parameters from the drone's .urdf:
+[INFO] m 0.027000, L 0.039700,
+[INFO] ixx 0.000014, iyy 0.000014, izz 0.000022,
+[INFO] kf 3.160000e-10, km 7.940000e-12,
+[INFO] t2w 2.250000, max_speed_kmh 30.000000,
+[INFO] gnd_eff_coeff 11.368590, prop_radius 0.023135,
+[INFO] drag_xy_coeff 0.000001, drag_z_coeff 0.000001,
+[INFO] dw_coeff_1 2267.180000, dw_coeff_2 0.160000, dw_coeff_3 -0.110000
+startThreads creating 1 threads.
+starting thread 0
+started thread 0 
+argc=2
+argv[0] = --unused
+argv[1] = --start_demo_name=Physics Server
+ExampleBrowserThreadFunc started
+X11 functions dynamically loaded using dlopen/dlsym OK!
+X11 functions dynamically loaded using dlopen/dlsym OK!
+Creating context
+Created GL 3.3 context
+Direct GLX rendering context obtained
+Making context current
+GL_VENDOR=NVIDIA Corporation
+GL_RENDERER=NVIDIA GeForce RTX 4060 Laptop GPU/PCIe/SSE2
+GL_VERSION=3.3.0 NVIDIA 535.230.02
+GL_SHADING_LANGUAGE_VERSION=3.30 NVIDIA via Cg compiler
+pthread_getconcurrency()=0
+Version = 3.3.0 NVIDIA 535.230.02
+Vendor = NVIDIA Corporation
+Renderer = NVIDIA GeForce RTX 4060 Laptop GPU/PCIe/SSE2
+b3Printf: Selected demo: Physics Server
+startThreads creating 1 threads.
+starting thread 0
+started thread 0 
+MotionThreadFunc thread started
+viewMatrix (-0.8660253882408142, -0.2499999701976776, 0.4330126941204071, 0.0, 0.0, 0.8660253286361694, 0.4999999701976776, 0.0, -0.4999999701976776, 0.4330126643180847, -0.75, 0.0, -0.0, 5.960464477539063e-08, -2.999999761581421, 1.0)
+projectionMatrix (1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, -1.0000200271606445, -1.0, 0.0, 0.0, -0.02000020071864128, 0.0)
+/home/yanzu/桌面/创新实践大类/.venv/lib/python3.11/site-packages/gymnasium/spaces/box.py:236: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+/home/yanzu/桌面/创新实践大类/.venv/lib/python3.11/site-packages/gymnasium/spaces/box.py:306: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+ven = NVIDIA Corporation
+ven = NVIDIA Corporation
+
+[INFO] BaseAviary.render() ——— it 0005 ——— wall-clock time 0.7s, simulation time 0.0s@240Hz (0.03x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x +00.00, y +00.00, z +00.10 ——— velocity +00.00, +00.00, -00.20 ——— roll +00.00, pitch -00.00, yaw +00.00 ——— angular velocity +0.0000, +0.0000, +0.0000 ——— 
+
+[INFO] BaseAviary.render() ——— it 0010 ——— wall-clock time 0.7s, simulation time 0.0s@240Hz (0.06x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x +00.00, y +00.00, z +00.09 ——— velocity +00.00, +00.00, -00.12 ——— roll +00.00, pitch -00.00, yaw +00.00 ——— angular velocity +0.0000, +0.0000, +0.0000 ——— 
+
+[INFO] BaseAviary.render() ——— it 0015 ——— wall-clock time 0.7s, simulation time 0.1s@240Hz (0.09x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.00, y -00.00, z +00.09 ——— velocity -00.00, -00.00, -00.07 ——— roll +00.00, pitch -00.11, yaw -00.00 ——— angular velocity +0.0010, -0.1519, +0.0000 ——— 
+
+[INFO] BaseAviary.render() ——— it 0020 ——— wall-clock time 0.7s, simulation time 0.1s@240Hz (0.11x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.00, y -00.00, z +00.09 ——— velocity -00.00, -00.00, -00.04 ——— roll +00.00, pitch -00.18, yaw -00.00 ——— angular velocity +0.0021, -0.0045, -0.0000 ——— 
+
+[INFO] BaseAviary.render() ——— it 0025 ——— wall-clock time 0.7s, simulation time 0.1s@240Hz (0.14x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.00, y -00.00, z +00.09 ——— velocity -00.00, -00.00, -00.01 ——— roll +00.01, pitch -00.26, yaw -00.00 ——— angular velocity +0.0030, -0.1082, -0.0000 ——— 
+
+[INFO] BaseAviary.render() ——— it 0030 ——— wall-clock time 0.8s, simulation time 0.1s@240Hz (0.16x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.00, y -00.00, z +00.09 ——— velocity -00.00, -00.00, +00.00 ——— roll +00.01, pitch -00.55, yaw -00.00 ——— angular velocity +0.0057, -0.3209, -0.0001 ——— 
+
+[INFO] BaseAviary.render() ——— it 0035 ——— wall-clock time 0.8s, simulation time 0.1s@240Hz (0.19x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.00, y -00.00, z +00.09 ——— velocity -00.00, -00.00, +00.01 ——— roll +00.02, pitch -00.58, yaw -00.00 ——— angular velocity +0.0069, +0.1621, -0.0000 ——— 
+
+[INFO] BaseAviary.render() ——— it 0040 ——— wall-clock time 0.8s, simulation time 0.2s@240Hz (0.20x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.00, y -00.00, z +00.09 ——— velocity -00.01, -00.00, +00.01 ——— roll +00.03, pitch -00.74, yaw -00.00 ——— angular velocity +0.0082, -0.3228, -0.0003 ——— 
+
+[INFO] BaseAviary.render() ——— it 0045 ——— wall-clock time 0.8s, simulation time 0.2s@240Hz (0.23x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.00, y -00.00, z +00.09 ——— velocity -00.01, -00.00, +00.02 ——— roll +00.04, pitch -01.22, yaw -00.00 ——— angular velocity +0.0128, -0.4535, -0.0002 ——— 
+
+[INFO] BaseAviary.render() ——— it 0050 ——— wall-clock time 0.9s, simulation time 0.2s@240Hz (0.24x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.00, y -00.00, z +00.09 ——— velocity -00.01, -00.00, +00.02 ——— roll +00.06, pitch -01.29, yaw -00.00 ——— angular velocity +0.0119, +0.2039, +0.0004 ——— 
+
+[INFO] BaseAviary.render() ——— it 0055 ——— wall-clock time 0.9s, simulation time 0.2s@240Hz (0.27x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.00, y -00.00, z +00.09 ——— velocity -00.02, -00.00, +00.02 ——— roll +00.07, pitch -01.27, yaw -00.00 ——— angular velocity +0.0140, -0.1140, -0.0011 ——— 
+
+[INFO] BaseAviary.render() ——— it 0060 ——— wall-clock time 0.9s, simulation time 0.2s@240Hz (0.28x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.00, y -00.00, z +00.09 ——— velocity -00.02, -00.00, +00.02 ——— roll +00.09, pitch -01.87, yaw -00.00 ——— angular velocity +0.0211, -0.7682, -0.0011 ——— 
+
+[INFO] BaseAviary.render() ——— it 0065 ——— wall-clock time 0.9s, simulation time 0.3s@240Hz (0.30x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.00, y -00.00, z +00.09 ——— velocity -00.03, -00.00, +00.02 ——— roll +00.11, pitch -02.32, yaw -00.00 ——— angular velocity +0.0134, -0.1135, +0.0024 ——— 
+
+[INFO] BaseAviary.render() ——— it 0070 ——— wall-clock time 0.9s, simulation time 0.3s@240Hz (0.31x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.00, y -00.00, z +00.09 ——— velocity -00.04, -00.00, +00.02 ——— roll +00.14, pitch -01.99, yaw -00.00 ——— angular velocity +0.0213, +0.5400, -0.0006 ——— 
+
+[INFO] BaseAviary.render() ——— it 0075 ——— wall-clock time 0.9s, simulation time 0.3s@240Hz (0.33x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.00, y -00.00, z +00.09 ——— velocity -00.05, -00.00, +00.02 ——— roll +00.17, pitch -01.81, yaw -00.01 ——— angular velocity +0.0293, -0.1137, -0.0050 ——— 
+
+[INFO] BaseAviary.render() ——— it 0080 ——— wall-clock time 1.0s, simulation time 0.3s@240Hz (0.34x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.00, y -00.00, z +00.09 ——— velocity -00.05, -00.00, +00.02 ——— roll +00.19, pitch -02.42, yaw -00.01 ——— angular velocity +0.0074, -0.7665, +0.0020 ——— 
+
+[INFO] BaseAviary.render() ——— it 0085 ——— wall-clock time 1.0s, simulation time 0.4s@240Hz (0.36x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.01, y -00.00, z +00.09 ——— velocity -00.06, -00.00, +00.02 ——— roll +00.21, pitch -02.86, yaw -00.01 ——— angular velocity +0.0332, -0.1126, +0.0060 ——— 
+
+[INFO] BaseAviary.render() ——— it 0090 ——— wall-clock time 1.0s, simulation time 0.4s@240Hz (0.37x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.01, y -00.00, z +00.09 ——— velocity -00.07, -00.00, +00.02 ——— roll +00.26, pitch -02.53, yaw -00.01 ——— angular velocity +0.0370, +0.5405, -0.0070 ——— 
+
+[INFO] BaseAviary.render() ——— it 0095 ——— wall-clock time 1.0s, simulation time 0.4s@240Hz (0.39x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.01, y -00.00, z +00.10 ——— velocity -00.08, -00.01, +00.01 ——— roll +00.26, pitch -02.35, yaw -00.02 ——— angular velocity -0.0159, -0.1131, -0.0070 ——— 
+
+[INFO] BaseAviary.render() ——— it 0100 ——— wall-clock time 1.1s, simulation time 0.4s@240Hz (0.39x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.01, y -00.00, z +00.10 ——— velocity -00.09, -00.01, +00.01 ——— roll +00.30, pitch -02.79, yaw -00.01 ——— angular velocity +0.0666, -0.5290, +0.0164 ——— 
+
+[INFO] BaseAviary.render() ——— it 0105 ——— wall-clock time 1.1s, simulation time 0.4s@240Hz (0.41x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.01, y -00.00, z +00.10 ——— velocity -00.10, -00.01, +00.01 ——— roll +00.36, pitch -02.95, yaw -00.01 ——— angular velocity +0.0310, +0.1248, -0.0015 ——— 
+
+[INFO] BaseAviary.render() ——— it 0110 ——— wall-clock time 1.1s, simulation time 0.5s@240Hz (0.41x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.01, y -00.00, z +00.10 ——— velocity -00.11, -00.01, +00.01 ——— roll +00.32, pitch -02.33, yaw -00.02 ——— angular velocity -0.0652, +0.7778, -0.0180 ——— 
+
+[INFO] BaseAviary.render() ——— it 0115 ——— wall-clock time 1.1s, simulation time 0.5s@240Hz (0.43x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.02, y -00.00, z +00.10 ——— velocity -00.12, -00.01, +00.01 ——— roll +00.41, pitch -01.87, yaw -00.02 ——— angular velocity +0.1600, +0.1227, +0.0202 ——— 
+
+[INFO] BaseAviary.render() ——— it 0120 ——— wall-clock time 1.2s, simulation time 0.5s@240Hz (0.43x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.02, y -00.00, z +00.10 ——— velocity -00.12, -00.01, +00.01 ——— roll +00.46, pitch -02.20, yaw -00.01 ——— angular velocity -0.0364, -0.5308, -0.0027 ——— 
+
+[INFO] BaseAviary.render() ——— it 0125 ——— wall-clock time 1.2s, simulation time 0.5s@240Hz (0.45x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.02, y -00.00, z +00.10 ——— velocity -00.13, -00.01, +00.01 ——— roll +00.34, pitch -02.36, yaw -00.02 ——— angular velocity -0.1348, +0.1232, -0.0197 ——— 
+
+[INFO] BaseAviary.render() ——— it 0130 ——— wall-clock time 1.2s, simulation time 0.5s@240Hz (0.45x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.03, y -00.00, z +00.10 ——— velocity -00.14, -00.01, +00.01 ——— roll +00.56, pitch -01.75, yaw -00.02 ——— angular velocity +0.3908, +0.7749, +0.0214 ——— 
+
+[INFO] BaseAviary.render() ——— it 0135 ——— wall-clock time 1.2s, simulation time 0.6s@240Hz (0.47x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.03, y -00.00, z +00.10 ——— velocity -00.14, -00.02, +00.01 ——— roll +00.56, pitch -01.29, yaw -00.02 ——— angular velocity -0.2625, +0.1211, -0.0097 ——— 
+
+[INFO] BaseAviary.render() ——— it 0140 ——— wall-clock time 1.2s, simulation time 0.6s@240Hz (0.47x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.03, y -00.00, z +00.10 ——— velocity -00.15, -00.02, +00.01 ——— roll +00.28, pitch -01.61, yaw -00.03 ——— angular velocity -0.2118, -0.5324, -0.0150 ——— 
+
+[INFO] BaseAviary.render() ——— it 0145 ——— wall-clock time 1.2s, simulation time 0.6s@240Hz (0.49x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.03, y -00.00, z +00.10 ——— velocity -00.15, -00.02, +00.01 ——— roll +00.49, pitch -01.78, yaw -00.03 ——— angular velocity +0.4398, +0.1197, +0.0261 ——— 
+
+[INFO] BaseAviary.render() ——— it 0150 ——— wall-clock time 1.3s, simulation time 0.6s@240Hz (0.49x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.04, y -00.00, z +00.10 ——— velocity -00.16, -00.02, +00.01 ——— roll +00.57, pitch -01.17, yaw -00.00 ——— angular velocity -0.1871, +0.7726, +0.0183 ——— 
+
+[INFO] BaseAviary.render() ——— it 0155 ——— wall-clock time 1.3s, simulation time 0.6s@240Hz (0.51x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.04, y -00.00, z +00.10 ——— velocity -00.16, -00.02, +00.01 ——— roll +00.21, pitch -00.72, yaw -00.03 ——— angular velocity -0.3753, +0.1180, -0.0510 ——— 
+
+[INFO] BaseAviary.render() ——— it 0160 ——— wall-clock time 1.3s, simulation time 0.7s@240Hz (0.51x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.04, y -00.00, z +00.10 ——— velocity -00.17, -00.02, +00.01 ——— roll +00.23, pitch -01.05, yaw -00.03 ——— angular velocity +0.2806, -0.5396, +0.0328 ——— 
+
+[INFO] BaseAviary.render() ——— it 0165 ——— wall-clock time 1.3s, simulation time 0.7s@240Hz (0.52x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.05, y -00.00, z +00.10 ——— velocity -00.17, -00.02, +00.01 ——— roll +00.72, pitch -01.22, yaw +00.01 ——— angular velocity +0.4860, +0.1142, +0.0523 ——— 
+
+[INFO] BaseAviary.render() ——— it 0170 ——— wall-clock time 1.4s, simulation time 0.7s@240Hz (0.52x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.05, y -00.01, z +00.10 ——— velocity -00.17, -00.03, +00.01 ——— roll +00.83, pitch -00.62, yaw -00.00 ——— angular velocity -0.1600, +0.7627, -0.0556 ——— 
+
+[INFO] BaseAviary.render() ——— it 0175 ——— wall-clock time 1.4s, simulation time 0.7s@240Hz (0.54x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.06, y -00.01, z +00.10 ——— velocity -00.18, -00.03, +00.01 ——— roll +00.36, pitch -00.18, yaw -00.05 ——— angular velocity -0.5618, +0.1095, -0.0329 ——— 
+
+[INFO] BaseAviary.render() ——— it 0180 ——— wall-clock time 1.4s, simulation time 0.8s@240Hz (0.54x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.06, y -00.01, z +00.10 ——— velocity -00.18, -00.03, +00.01 ——— roll +00.16, pitch -00.52, yaw +00.02 ——— angular velocity +0.0989, -0.5528, +0.1199 ——— 
+
+[INFO] BaseAviary.render() ——— it 0185 ——— wall-clock time 1.4s, simulation time 0.8s@240Hz (0.55x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.06, y -00.01, z +00.10 ——— velocity -00.18, -00.03, +00.01 ——— roll +00.75, pitch -00.71, yaw +00.03 ——— angular velocity +0.7627, +0.1115, -0.0564 ——— 
+
+[INFO] BaseAviary.render() ——— it 0190 ——— wall-clock time 1.4s, simulation time 0.8s@240Hz (0.55x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.07, y -00.01, z +00.10 ——— velocity -00.18, -00.03, +00.01 ——— roll +01.19, pitch -00.11, yaw -00.06 ——— angular velocity +0.1109, +0.7626, -0.0796 ——— 
+
+[INFO] BaseAviary.render() ——— it 0195 ——— wall-clock time 1.4s, simulation time 0.8s@240Hz (0.56x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.07, y -00.01, z +00.10 ——— velocity -00.18, -00.04, +00.00 ——— roll +00.87, pitch +00.34, yaw -00.00 ——— angular velocity -0.5310, +0.1165, +0.1383 ——— 
+
+[INFO] BaseAviary.render() ——— it 0200 ——— wall-clock time 1.5s, simulation time 0.8s@240Hz (0.56x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.07, y -00.01, z +00.10 ——— velocity -00.18, -00.04, +00.00 ——— roll +00.70, pitch +00.01, yaw +00.06 ——— angular velocity +0.1158, -0.5282, +0.0020 ——— 
+
+[INFO] BaseAviary.render() ——— it 0205 ——— wall-clock time 1.5s, simulation time 0.9s@240Hz (0.58x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.08, y -00.01, z +00.10 ——— velocity -00.18, -00.04, +00.00 ——— roll +01.30, pitch -00.14, yaw -00.07 ——— angular velocity +0.7642, +0.1376, -0.1853 ——— 
+
+[INFO] BaseAviary.render() ——— it 0210 ——— wall-clock time 1.5s, simulation time 0.9s@240Hz (0.57x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.08, y -00.01, z +00.10 ——— velocity -00.18, -00.05, +00.00 ——— roll +01.73, pitch +00.50, yaw -00.02 ——— angular velocity +0.0922, +0.8006, +0.1942 ——— 
+
+[INFO] BaseAviary.render() ——— it 0215 ——— wall-clock time 1.5s, simulation time 0.9s@240Hz (0.59x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.09, y -00.01, z +00.10 ——— velocity -00.18, -00.06, +00.00 ——— roll +01.36, pitch +00.99, yaw +00.11 ——— angular velocity -0.5685, +0.1438, +0.0650 ——— 
+
+[INFO] BaseAviary.render() ——— it 0220 ——— wall-clock time 1.6s, simulation time 0.9s@240Hz (0.58x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.09, y -00.01, z +00.10 ——— velocity -00.17, -00.06, +00.00 ——— roll +01.14, pitch +00.71, yaw -00.09 ——— angular velocity +0.0610, -0.4819, -0.3136 ——— 
+
+[INFO] BaseAviary.render() ——— it 0225 ——— wall-clock time 1.6s, simulation time 0.9s@240Hz (0.60x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.09, y -00.01, z +00.10 ——— velocity -00.17, -00.06, +00.00 ——— roll +01.48, pitch +00.59, yaw -00.09 ——— angular velocity +0.4388, +0.1446, +0.2055 ——— 
+
+[INFO] BaseAviary.render() ——— it 0230 ——— wall-clock time 1.6s, simulation time 1.0s@240Hz (0.60x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.10, y -00.02, z +00.10 ——— velocity -00.17, -00.07, +00.00 ——— roll +01.54, pitch +01.10, yaw +00.21 ——— angular velocity -0.2170, +0.6267, +0.2775 ——— 
+
+[INFO] BaseAviary.render() ——— it 0235 ——— wall-clock time 1.6s, simulation time 1.0s@240Hz (0.61x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.10, y -00.02, z +00.10 ——— velocity -00.16, -00.07, +00.00 ——— roll +00.77, pitch +01.37, yaw -00.03 ——— angular velocity -0.9225, -0.0479, -0.4921 ——— 
+
+[INFO] BaseAviary.render() ——— it 0240 ——— wall-clock time 1.7s, simulation time 1.0s@240Hz (0.61x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.10, y -00.02, z +00.10 ——— velocity -00.16, -00.08, +00.00 ——— roll +00.17, pitch +00.82, yaw -00.22 ——— angular velocity -0.2270, -0.7378, +0.0834 ——— 
+
+[INFO] BaseAviary.render() ——— it 0245 ——— wall-clock time 1.7s, simulation time 1.0s@240Hz (0.62x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.11, y -00.02, z +00.10 ——— velocity -00.16, -00.08, +00.00 ——— roll +00.36, pitch +00.38, yaw +00.27 ——— angular velocity +0.4072, -0.1146, +0.6253 ——— 
+
+[INFO] BaseAviary.render() ——— it 0250 ——— wall-clock time 1.7s, simulation time 1.0s@240Hz (0.62x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.11, y -00.02, z +00.10 ——— velocity -00.15, -00.08, +00.00 ——— roll +00.40, pitch +00.69, yaw +00.49 ——— angular velocity -0.2173, +0.5010, -0.1114 ——— 
+
+[INFO] BaseAviary.render() ——— it 0255 ——— wall-clock time 1.7s, simulation time 1.1s@240Hz (0.63x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.11, y -00.02, z +00.10 ——— velocity -00.15, -00.08, +00.00 ——— roll -00.13, pitch +00.81, yaw -00.20 ——— angular velocity -0.6037, -0.1679, -0.8711 ——— 
+
+[INFO] BaseAviary.render() ——— it 0260 ——— wall-clock time 1.7s, simulation time 1.1s@240Hz (0.62x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.12, y -00.03, z +00.10 ——— velocity -00.15, -00.08, +00.00 ——— roll -00.35, pitch +00.11, yaw -00.70 ——— angular velocity +0.0907, -0.8600, -0.1080 ——— 
+
+[INFO] BaseAviary.render() ——— it 0265 ——— wall-clock time 1.7s, simulation time 1.1s@240Hz (0.64x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.12, y -00.03, z +00.10 ——— velocity -00.15, -00.08, +00.00 ——— roll +00.21, pitch -00.47, yaw -00.30 ——— angular velocity +0.7122, -0.2464, +0.6349 ——— 
+
+[INFO] BaseAviary.render() ——— it 0270 ——— wall-clock time 1.8s, simulation time 1.1s@240Hz (0.63x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.12, y -00.03, z +00.10 ——— velocity -00.15, -00.08, +00.00 ——— roll +00.63, pitch -00.32, yaw -00.08 ——— angular velocity +0.1056, +0.3747, -0.1114 ——— 
+
+[INFO] BaseAviary.render() ——— it 0275 ——— wall-clock time 1.8s, simulation time 1.1s@240Hz (0.65x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.12, y -00.03, z +00.10 ——— velocity -00.15, -00.08, +00.00 ——— roll +00.27, pitch -00.23, yaw -00.57 ——— angular velocity -0.5642, -0.1203, -0.6107 ——— 
+
+[INFO] BaseAviary.render() ——— it 0280 ——— wall-clock time 1.8s, simulation time 1.2s@240Hz (0.64x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.13, y -00.03, z +00.10 ——— velocity -00.15, -00.08, +00.00 ——— roll +00.08, pitch -00.62, yaw -00.75 ——— angular velocity +0.0985, -0.4615, +0.1536 ——— 
+
+[INFO] BaseAviary.render() ——— it 0285 ——— wall-clock time 1.8s, simulation time 1.2s@240Hz (0.65x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.13, y -00.03, z +00.10 ——— velocity -00.15, -00.08, +00.00 ——— roll +00.64, pitch -00.73, yaw -00.03 ——— angular velocity +0.7101, +0.1480, +0.9073 ——— 
+
+[INFO] BaseAviary.render() ——— it 0290 ——— wall-clock time 1.9s, simulation time 1.2s@240Hz (0.65x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.13, y -00.04, z +00.10 ——— velocity -00.16, -00.08, +00.00 ——— roll +01.05, pitch -00.11, yaw +00.51 ——— angular velocity +0.0991, +0.7712, +0.1636 ——— 
+
+[INFO] BaseAviary.render() ——— it 0295 ——— wall-clock time 1.9s, simulation time 1.2s@240Hz (0.66x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.14, y -00.04, z +00.10 ——— velocity -00.16, -00.09, +00.00 ——— roll +00.69, pitch +00.32, yaw +00.15 ——— angular velocity -0.5861, +0.0883, -0.6147 ——— 
+
+[INFO] BaseAviary.render() ——— it 0300 ——— wall-clock time 1.9s, simulation time 1.2s@240Hz (0.66x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.14, y -00.04, z +00.10 ——— velocity -00.16, -00.09, +00.00 ——— roll +00.49, pitch -00.07, yaw -00.05 ——— angular velocity +0.1099, -0.6104, +0.1426 ——— 
+
+[INFO] BaseAviary.render() ——— it 0305 ——— wall-clock time 1.9s, simulation time 1.3s@240Hz (0.67x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.14, y -00.04, z +00.10 ——— velocity -00.16, -00.09, +00.00 ——— roll +01.03, pitch -00.35, yaw +00.46 ——— angular velocity +0.6895, +0.0184, +0.6209 ——— 
+
+[INFO] BaseAviary.render() ——— it 0310 ——— wall-clock time 1.9s, simulation time 1.3s@240Hz (0.67x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.15, y -00.04, z +00.10 ——— velocity -00.16, -00.10, +00.00 ——— roll +01.42, pitch +00.11, yaw +00.68 ——— angular velocity +0.0716, +0.6416, -0.1146 ——— 
+
+[INFO] BaseAviary.render() ——— it 0315 ——— wall-clock time 1.9s, simulation time 1.3s@240Hz (0.68x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.15, y -00.05, z +00.10 ——— velocity -00.16, -00.10, +00.00 ——— roll +01.02, pitch +00.39, yaw -00.02 ——— angular velocity -0.6152, -0.0360, -0.8946 ——— 
+
+[INFO] BaseAviary.render() ——— it 0320 ——— wall-clock time 2.0s, simulation time 1.3s@240Hz (0.67x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.15, y -00.05, z +00.10 ——— velocity -00.15, -00.10, +00.00 ——— roll +00.78, pitch -00.16, yaw -00.55 ——— angular velocity +0.0764, -0.7414, -0.1409 ——— 
+
+[INFO] BaseAviary.render() ——— it 0325 ——— wall-clock time 2.0s, simulation time 1.4s@240Hz (0.68x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.16, y -00.05, z +00.10 ——— velocity -00.16, -00.11, +00.00 ——— roll +01.16, pitch -00.60, yaw -00.18 ——— angular velocity +0.4706, -0.1266, +0.6190 ——— 
+
+[INFO] BaseAviary.render() ——— it 0330 ——— wall-clock time 2.0s, simulation time 1.4s@240Hz (0.68x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.16, y -00.05, z +00.10 ——— velocity -00.16, -00.11, +00.00 ——— roll +01.29, pitch -00.30, yaw +00.03 ——— angular velocity -0.1359, +0.5041, -0.1187 ——— 
+
+[INFO] BaseAviary.render() ——— it 0335 ——— wall-clock time 2.0s, simulation time 1.4s@240Hz (0.69x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.16, y -00.05, z +00.10 ——— velocity -00.16, -00.11, +00.00 ——— roll +00.64, pitch -00.17, yaw -00.50 ——— angular velocity -0.8130, -0.1604, -0.6577 ——— 
+
+[INFO] BaseAviary.render() ——— it 0340 ——— wall-clock time 2.1s, simulation time 1.4s@240Hz (0.69x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.17, y -00.06, z +00.10 ——— velocity -00.16, -00.12, +00.00 ——— roll +00.15, pitch -00.51, yaw -00.74 ——— angular velocity -0.1562, -0.3538, +0.1031 ——— 
+
+[INFO] BaseAviary.render() ——— it 0345 ——— wall-clock time 2.1s, simulation time 1.4s@240Hz (0.70x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.17, y -00.06, z +00.10 ——— velocity -00.16, -00.12, +00.00 ——— roll +00.40, pitch -00.50, yaw -00.08 ——— angular velocity +0.4570, +0.2536, +0.8554 ——— 
+
+[INFO] BaseAviary.render() ——— it 0350 ——— wall-clock time 2.1s, simulation time 1.5s@240Hz (0.69x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.17, y -00.06, z +00.10 ——— velocity -00.16, -00.12, +00.00 ——— roll +00.51, pitch +00.14, yaw +00.40 ——— angular velocity -0.1648, +0.7188, +0.1069 ——— 
+
+[INFO] BaseAviary.render() ——— it 0355 ——— wall-clock time 2.1s, simulation time 1.5s@240Hz (0.70x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.18, y -00.06, z +00.10 ——— velocity -00.16, -00.12, +00.00 ——— roll -00.18, pitch +00.51, yaw -00.02 ——— angular velocity -0.8544, +0.0301, -0.6612 ——— 
+
+[INFO] BaseAviary.render() ——— it 0360 ——— wall-clock time 2.2s, simulation time 1.5s@240Hz (0.70x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.18, y -00.07, z +00.10 ——— velocity -00.16, -00.12, +00.00 ——— roll -00.70, pitch +00.05, yaw -00.27 ——— angular velocity -0.1580, -0.6577, +0.1060 ——— 
+
+[INFO] BaseAviary.render() ——— it 0365 ——— wall-clock time 2.2s, simulation time 1.5s@240Hz (0.71x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.18, y -00.07, z +00.10 ——— velocity -00.16, -00.12, +00.00 ——— roll -00.44, pitch -00.29, yaw +00.36 ——— angular velocity +0.4604, -0.0327, +0.8034 ——— 
+
+[INFO] BaseAviary.render() ——— it 0370 ——— wall-clock time 2.2s, simulation time 1.5s@240Hz (0.70x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.19, y -00.07, z +00.10 ——— velocity -00.16, -00.11, +00.00 ——— roll -00.29, pitch +00.10, yaw +00.77 ——— angular velocity -0.1052, +0.5747, +0.0509 ——— 
+
+[INFO] BaseAviary.render() ——— it 0375 ——— wall-clock time 2.2s, simulation time 1.6s@240Hz (0.71x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.19, y -00.07, z +00.10 ——— velocity -00.16, -00.11, +00.00 ——— roll -00.61, pitch +00.31, yaw +00.29 ——— angular velocity -0.3736, -0.0992, -0.7038 ——— 
+
+[INFO] BaseAviary.render() ——— it 0380 ——— wall-clock time 2.2s, simulation time 1.6s@240Hz (0.71x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.19, y -00.08, z +00.10 ——— velocity -00.16, -00.11, +00.00 ——— roll -00.57, pitch -00.10, yaw -00.00 ——— angular velocity +0.3059, -0.5101, +0.0615 ——— 
+
+[INFO] BaseAviary.render() ——— it 0385 ——— wall-clock time 2.2s, simulation time 1.6s@240Hz (0.72x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.20, y -00.08, z +00.10 ——— velocity -00.16, -00.11, +00.00 ——— roll +00.09, pitch -00.26, yaw +00.56 ——— angular velocity +0.7057, +0.1284, +0.7507 ——— 
+
+[INFO] BaseAviary.render() ——— it 0390 ——— wall-clock time 2.3s, simulation time 1.6s@240Hz (0.71x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.20, y -00.08, z +00.10 ——— velocity -00.16, -00.11, +00.00 ——— roll +00.49, pitch +00.33, yaw +00.92 ——— angular velocity +0.0837, +0.7383, +0.0060 ——— 
+
+[INFO] BaseAviary.render() ——— it 0395 ——— wall-clock time 2.3s, simulation time 1.6s@240Hz (0.72x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.20, y -00.08, z +00.10 ——— velocity -00.16, -00.11, +00.00 ——— roll +00.11, pitch +00.72, yaw +00.38 ——— angular velocity -0.6026, +0.0437, -0.7605 ——— 
+
+[INFO] BaseAviary.render() ——— it 0400 ——— wall-clock time 2.3s, simulation time 1.7s@240Hz (0.72x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.21, y -00.09, z +00.10 ——— velocity -00.15, -00.11, +00.00 ——— roll -00.11, pitch +00.28, yaw +00.01 ——— angular velocity +0.1001, -0.6448, -0.0002 ——— 
+
+[INFO] BaseAviary.render() ——— it 0405 ——— wall-clock time 2.3s, simulation time 1.7s@240Hz (0.73x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.21, y -00.09, z +00.10 ——— velocity -00.15, -00.11, +00.00 ——— roll +00.45, pitch -00.05, yaw +00.54 ——— angular velocity +0.7161, -0.0261, +0.7426 ——— 
+
+[INFO] BaseAviary.render() ——— it 0410 ——— wall-clock time 2.4s, simulation time 1.7s@240Hz (0.72x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.21, y -00.09, z +00.10 ——— velocity -00.15, -00.11, +00.00 ——— roll +00.87, pitch +00.35, yaw +00.90 ——— angular velocity +0.0929, +0.5889, +0.0038 ——— 
+
+[INFO] BaseAviary.render() ——— it 0415 ——— wall-clock time 2.4s, simulation time 1.7s@240Hz (0.73x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.22, y -00.09, z +00.10 ——— velocity -00.15, -00.12, +00.00 ——— roll +00.49, pitch +00.56, yaw +00.35 ——— angular velocity -0.5944, -0.0999, -0.7673 ——— 
+
+[INFO] BaseAviary.render() ——— it 0420 ——— wall-clock time 2.4s, simulation time 1.8s@240Hz (0.73x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.22, y -00.09, z +00.10 ——— velocity -00.15, -00.12, +00.00 ——— roll +00.27, pitch +00.19, yaw -00.03 ——— angular velocity +0.0849, -0.4599, -0.0132 ——— 
+
+[INFO] BaseAviary.render() ——— it 0425 ——— wall-clock time 2.4s, simulation time 1.8s@240Hz (0.74x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.22, y -00.10, z +00.10 ——— velocity -00.15, -00.12, +00.00 ——— roll +00.81, pitch +00.08, yaw +00.49 ——— angular velocity +0.6998, +0.1531, +0.7340 ——— 
+
+[INFO] BaseAviary.render() ——— it 0430 ——— wall-clock time 2.4s, simulation time 1.8s@240Hz (0.73x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.23, y -00.10, z +00.10 ——— velocity -00.15, -00.12, +00.00 ——— roll +01.21, pitch +00.70, yaw +00.84 ——— angular velocity +0.0744, +0.7729, +0.0011 ——— 
+
+[INFO] BaseAviary.render() ——— it 0435 ——— wall-clock time 2.4s, simulation time 1.8s@240Hz (0.74x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.23, y -00.10, z +00.10 ——— velocity -00.15, -00.13, +00.00 ——— roll +00.81, pitch +01.13, yaw +00.28 ——— angular velocity -0.6180, +0.0891, -0.7691 ——— 
+
+[INFO] BaseAviary.render() ——— it 0440 ——— wall-clock time 2.5s, simulation time 1.8s@240Hz (0.74x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.23, y -00.11, z +00.10 ——— velocity -00.14, -00.13, +00.00 ——— roll +00.58, pitch +00.74, yaw -00.11 ——— angular velocity +0.0892, -0.6100, -0.0226 ——— 
+
+[INFO] BaseAviary.render() ——— it 0445 ——— wall-clock time 2.5s, simulation time 1.9s@240Hz (0.75x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.23, y -00.11, z +00.10 ——— velocity -00.14, -00.13, +00.00 ——— roll +01.13, pitch +00.45, yaw +00.40 ——— angular velocity +0.7124, -0.0016, +0.7226 ——— 
+
+[INFO] BaseAviary.render() ——— it 0450 ——— wall-clock time 2.5s, simulation time 1.9s@240Hz (0.74x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.24, y -00.11, z +00.10 ——— velocity -00.14, -00.13, +00.00 ——— roll +01.54, pitch +00.89, yaw +00.75 ——— angular velocity +0.0842, +0.6234, -0.0033 ——— 
+
+[INFO] BaseAviary.render() ——— it 0455 ——— wall-clock time 2.5s, simulation time 1.9s@240Hz (0.75x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.24, y -00.11, z +00.10 ——— velocity -00.13, -00.14, +00.00 ——— roll +01.14, pitch +01.15, yaw +00.18 ——— angular velocity -0.6123, -0.0545, -0.7756 ——— 
+
+[INFO] BaseAviary.render() ——— it 0460 ——— wall-clock time 2.6s, simulation time 1.9s@240Hz (0.75x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.24, y -00.12, z +00.10 ——— velocity -00.13, -00.14, +00.00 ——— roll +00.92, pitch +00.58, yaw -00.22 ——— angular velocity +0.0927, -0.7590, -0.0328 ——— 
+
+[INFO] BaseAviary.render() ——— it 0465 ——— wall-clock time 2.6s, simulation time 1.9s@240Hz (0.75x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.25, y -00.12, z +00.10 ——— velocity -00.13, -00.15, +00.00 ——— roll +01.48, pitch +00.10, yaw +00.28 ——— angular velocity +0.7153, -0.1561, +0.7182 ——— 
+
+[INFO] BaseAviary.render() ——— it 0470 ——— wall-clock time 2.6s, simulation time 2.0s@240Hz (0.75x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.25, y -00.12, z +00.10 ——— velocity -00.13, -00.15, +00.00 ——— roll +01.89, pitch +00.37, yaw +00.62 ——— angular velocity +0.0937, +0.4749, -0.0079 ——— 
+
+[INFO] BaseAviary.render() ——— it 0475 ——— wall-clock time 2.6s, simulation time 2.0s@240Hz (0.76x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.25, y -00.13, z +00.10 ——— velocity -00.12, -00.16, +00.00 ——— roll +01.52, pitch +00.66, yaw +00.06 ——— angular velocity -0.5825, +0.0856, -0.7770 ——— 
+
+[INFO] BaseAviary.render() ——— it 0480 ——— wall-clock time 2.7s, simulation time 2.0s@240Hz (0.75x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.25, y -00.13, z +00.10 ——— velocity -00.12, -00.16, +00.00 ——— roll +01.33, pitch +00.30, yaw -00.34 ——— angular velocity +0.1099, -0.5592, -0.0330 ——— 
+
+[INFO] BaseAviary.render() ——— it 0485 ——— wall-clock time 2.7s, simulation time 2.0s@240Hz (0.76x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.26, y -00.13, z +00.10 ——— velocity -00.12, -00.17, -00.00 ——— roll +01.49, pitch +00.08, yaw +00.17 ——— angular velocity +0.1481, +0.0725, +0.7369 ——— 
+
+[INFO] BaseAviary.render() ——— it 0490 ——— wall-clock time 2.7s, simulation time 2.0s@240Hz (0.76x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.26, y -00.14, z +00.10 ——— velocity -00.12, -00.17, -00.00 ——— roll +01.22, pitch +00.62, yaw +00.53 ——— angular velocity -0.4729, +0.7011, +0.0091 ——— 
+
+[INFO] BaseAviary.render() ——— it 0495 ——— wall-clock time 2.7s, simulation time 2.1s@240Hz (0.77x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.26, y -00.14, z +00.10 ——— velocity -00.12, -00.18, -00.00 ——— roll +00.76, pitch +01.01, yaw -00.02 ——— angular velocity -0.3336, +0.0759, -0.7576 ——— 
+
+[INFO] BaseAviary.render() ——— it 0500 ——— wall-clock time 2.7s, simulation time 2.1s@240Hz (0.76x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.26, y -00.14, z +00.10 ——— velocity -00.11, -00.18, +00.00 ——— roll +00.87, pitch +00.60, yaw -00.39 ——— angular velocity +0.3683, -0.6283, -0.0099 ——— 
+
+[INFO] BaseAviary.render() ——— it 0505 ——— wall-clock time 2.7s, simulation time 2.1s@240Hz (0.77x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.27, y -00.15, z +00.10 ——— velocity -00.11, -00.18, +00.00 ——— roll +00.82, pitch +00.34, yaw +00.16 ——— angular velocity -0.3127, +0.0551, +0.7739 ——— 
+
+[INFO] BaseAviary.render() ——— it 0510 ——— wall-clock time 2.8s, simulation time 2.1s@240Hz (0.77x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.27, y -00.15, z +00.10 ——— velocity -00.11, -00.18, +00.00 ——— roll +00.09, pitch +00.86, yaw +00.55 ——— angular velocity -0.8210, +0.6798, +0.0373 ——— 
+
+[INFO] BaseAviary.render() ——— it 0515 ——— wall-clock time 2.8s, simulation time 2.1s@240Hz (0.77x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.27, y -00.16, z +00.10 ——— velocity -00.11, -00.18, +00.00 ——— roll -00.45, pitch +01.24, yaw +00.05 ——— angular velocity -0.2122, +0.0709, -0.7171 ——— 
+
+[INFO] BaseAviary.render() ——— it 0520 ——— wall-clock time 2.8s, simulation time 2.2s@240Hz (0.77x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.27, y -00.16, z +00.10 ——— velocity -00.10, -00.18, +00.00 ——— roll -00.19, pitch +00.84, yaw -00.26 ——— angular velocity +0.4938, -0.6167, +0.0418 ——— 
+
+[INFO] BaseAviary.render() ——— it 0525 ——— wall-clock time 2.8s, simulation time 2.2s@240Hz (0.78x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.27, y -00.16, z +00.10 ——— velocity -00.10, -00.18, +00.00 ——— roll -00.09, pitch +00.60, yaw +00.34 ——— angular velocity -0.1857, +0.0795, +0.8160 ——— 
+
+[INFO] BaseAviary.render() ——— it 0530 ——— wall-clock time 2.9s, simulation time 2.2s@240Hz (0.77x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.28, y -00.17, z +00.10 ——— velocity -00.10, -00.18, +00.00 ——— roll -00.68, pitch +01.14, yaw +00.78 ——— angular velocity -0.7152, +0.6900, +0.0727 ——— 
+
+[INFO] BaseAviary.render() ——— it 0535 ——— wall-clock time 2.9s, simulation time 2.2s@240Hz (0.78x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.28, y -00.17, z +00.10 ——— velocity -00.09, -00.18, +00.00 ——— roll -01.09, pitch +01.53, yaw +00.32 ——— angular velocity -0.1078, +0.0735, -0.6766 ——— 
+
+[INFO] BaseAviary.render() ——— it 0540 ——— wall-clock time 2.9s, simulation time 2.2s@240Hz (0.78x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.28, y -00.17, z +00.10 ——— velocity -00.09, -00.17, +00.00 ——— roll -00.71, pitch +01.13, yaw +00.06 ——— angular velocity +0.6055, -0.6021, +0.0858 ——— 
+
+[INFO] BaseAviary.render() ——— it 0545 ——— wall-clock time 2.9s, simulation time 2.3s@240Hz (0.78x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.28, y -00.18, z +00.10 ——— velocity -00.08, -00.17, -00.00 ——— roll -00.47, pitch +00.91, yaw +00.59 ——— angular velocity -0.0679, +0.0856, +0.6690 ——— 
+
+[INFO] BaseAviary.render() ——— it 0550 ——— wall-clock time 2.9s, simulation time 2.3s@240Hz (0.78x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.28, y -00.18, z +00.10 ——— velocity -00.08, -00.17, -00.00 ——— roll -00.92, pitch +01.45, yaw +00.84 ——— angular velocity -0.5895, +0.6920, -0.0756 ——— 
+
+[INFO] BaseAviary.render() ——— it 0555 ——— wall-clock time 2.9s, simulation time 2.3s@240Hz (0.79x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.29, y -00.18, z +00.10 ——— velocity -00.08, -00.17, -00.00 ——— roll -01.18, pitch +01.84, yaw +00.21 ——— angular velocity +0.0146, +0.0727, -0.8259 ——— 
+
+[INFO] BaseAviary.render() ——— it 0560 ——— wall-clock time 3.0s, simulation time 2.3s@240Hz (0.78x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.29, y -00.19, z +00.10 ——— velocity -00.07, -00.16, -00.00 ——— roll -00.65, pitch +01.44, yaw -00.22 ——— angular velocity +0.7294, -0.6052, -0.0665 ——— 
+
+[INFO] BaseAviary.render() ——— it 0565 ——— wall-clock time 3.0s, simulation time 2.4s@240Hz (0.79x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.29, y -00.19, z +00.10 ——— velocity -00.06, -00.16, -00.00 ——— roll -00.26, pitch +01.23, yaw +00.27 ——— angular velocity +0.0572, +0.0973, +0.7106 ——— 
+
+[INFO] BaseAviary.render() ——— it 0570 ——— wall-clock time 3.0s, simulation time 2.4s@240Hz (0.79x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.29, y -00.19, z +00.10 ——— velocity -00.06, -00.16, -00.00 ——— roll -00.65, pitch +01.63, yaw +00.58 ——— angular velocity -0.5893, +0.5007, -0.0263 ——— 
+
+[INFO] BaseAviary.render() ——— it 0575 ——— wall-clock time 3.0s, simulation time 2.4s@240Hz (0.79x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.29, y -00.20, z +00.10 ——— velocity -00.05, -00.16, -00.00 ——— roll -00.92, pitch +01.79, yaw -00.00 ——— angular velocity +0.0089, -0.1175, -0.7807 ——— 
+
+[INFO] BaseAviary.render() ——— it 0580 ——— wall-clock time 3.1s, simulation time 2.4s@240Hz (0.79x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.29, y -00.20, z +00.10 ——— velocity -00.05, -00.15, -00.00 ——— roll -00.40, pitch +01.17, yaw -00.38 ——— angular velocity +0.7194, -0.8007, -0.0231 ——— 
+
+[INFO] BaseAviary.render() ——— it 0585 ——— wall-clock time 3.1s, simulation time 2.4s@240Hz (0.79x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.29, y -00.20, z +00.10 ——— velocity -00.04, -00.15, -00.00 ——— roll -00.02, pitch +00.72, yaw +00.16 ——— angular velocity +0.0457, -0.0994, +0.7529 ——— 
+
+[INFO] BaseAviary.render() ——— it 0590 ——— wall-clock time 3.1s, simulation time 2.5s@240Hz (0.79x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.29, y -00.21, z +00.10 ——— velocity -00.04, -00.15, -00.00 ——— roll -00.32, pitch +01.04, yaw +00.52 ——— angular velocity -0.4607, +0.5178, +0.0110 ——— 
+
+[INFO] BaseAviary.render() ——— it 0595 ——— wall-clock time 3.1s, simulation time 2.5s@240Hz (0.80x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.29, y -00.21, z +00.10 ——— velocity -00.04, -00.15, -00.00 ——— roll -00.44, pitch +01.22, yaw -00.01 ——— angular velocity +0.1444, -0.0971, -0.7414 ——— 
+
+[INFO] BaseAviary.render() ——— it 0600 ——— wall-clock time 3.2s, simulation time 2.5s@240Hz (0.79x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.30, y -00.21, z +00.10 ——— velocity -00.03, -00.15, -00.00 ——— roll +00.24, pitch +00.62, yaw -00.34 ——— angular velocity +0.8475, -0.7874, +0.0168 ——— 
+
+[INFO] BaseAviary.render() ——— it 0605 ——— wall-clock time 3.2s, simulation time 2.5s@240Hz (0.80x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.30, y -00.22, z +00.10 ——— velocity -00.03, -00.15, +00.00 ——— roll +00.77, pitch +00.18, yaw +00.24 ——— angular velocity +0.1657, -0.0947, +0.7946 ——— 
+
+[INFO] BaseAviary.render() ——— it 0610 ——— wall-clock time 3.2s, simulation time 2.5s@240Hz (0.80x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.30, y -00.22, z +00.10 ——— velocity -00.03, -00.15, +00.00 ——— roll +00.52, pitch +00.51, yaw +00.66 ——— angular velocity -0.4567, +0.5240, +0.0592 ——— 
+
+[INFO] BaseAviary.render() ——— it 0615 ——— wall-clock time 3.2s, simulation time 2.6s@240Hz (0.80x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.30, y -00.22, z +00.10 ——— velocity -00.03, -00.15, +00.00 ——— roll +00.42, pitch +00.71, yaw +00.19 ——— angular velocity +0.1568, -0.0780, -0.6968 ——— 
+
+[INFO] BaseAviary.render() ——— it 0620 ——— wall-clock time 3.2s, simulation time 2.6s@240Hz (0.80x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.30, y -00.23, z +00.10 ——— velocity -00.03, -00.16, +00.00 ——— roll +01.11, pitch +00.11, yaw -00.10 ——— angular velocity +0.8558, -0.7770, +0.0572 ——— 
+
+[INFO] BaseAviary.render() ——— it 0625 ——— wall-clock time 3.2s, simulation time 2.6s@240Hz (0.81x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.30, y -00.23, z +00.10 ——— velocity -00.03, -00.16, +00.00 ——— roll +01.64, pitch -00.33, yaw +00.51 ——— angular velocity +0.1658, -0.0999, +0.8100 ——— 
+
+[INFO] BaseAviary.render() ——— it 0630 ——— wall-clock time 3.3s, simulation time 2.6s@240Hz (0.80x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.30, y -00.23, z +00.10 ——— velocity -00.03, -00.16, +00.00 ——— roll +01.40, pitch +00.01, yaw +00.95 ——— angular velocity -0.4533, +0.5270, +0.0789 ——— 
+
+[INFO] BaseAviary.render() ——— it 0635 ——— wall-clock time 3.3s, simulation time 2.6s@240Hz (0.81x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.30, y -00.24, z +00.10 ——— velocity -00.03, -00.17, +00.00 ——— roll +01.31, pitch +00.22, yaw +00.50 ——— angular velocity +0.1697, -0.0603, -0.6810 ——— 
+
+[INFO] BaseAviary.render() ——— it 0640 ——— wall-clock time 3.3s, simulation time 2.7s@240Hz (0.80x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.30, y -00.24, z +00.10 ——— velocity -00.03, -00.17, +00.00 ——— roll +01.84, pitch -00.35, yaw +00.23 ——— angular velocity +0.6316, -0.7541, +0.0650 ——— 
+
+[INFO] BaseAviary.render() ——— it 0645 ——— wall-clock time 3.3s, simulation time 2.7s@240Hz (0.81x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.30, y -00.24, z +00.10 ——— velocity -00.03, -00.18, -00.00 ——— roll +02.10, pitch -00.78, yaw +00.71 ——— angular velocity -0.0571, -0.0944, +0.6376 ——— 
+
+[INFO] BaseAviary.render() ——— it 0650 ——— wall-clock time 3.4s, simulation time 2.7s@240Hz (0.81x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.30, y -00.25, z +00.10 ——— velocity -00.03, -00.19, -00.00 ——— roll +01.60, pitch -00.43, yaw +00.95 ——— angular velocity -0.6713, +0.5362, -0.0938 ——— 
+
+[INFO] BaseAviary.render() ——— it 0655 ——— wall-clock time 3.4s, simulation time 2.7s@240Hz (0.81x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.30, y -00.25, z +00.10 ——— velocity -00.03, -00.19, -00.00 ——— roll +01.25, pitch -00.21, yaw +00.30 ——— angular velocity -0.0423, -0.0484, -0.8502 ——— 
+
+[INFO] BaseAviary.render() ——— it 0660 ——— wall-clock time 3.4s, simulation time 2.8s@240Hz (0.81x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.30, y -00.26, z +00.10 ——— velocity -00.03, -00.20, -00.00 ——— roll +01.69, pitch -00.64, yaw -00.17 ——— angular velocity +0.6347, -0.5755, -0.0935 ——— 
+
+[INFO] BaseAviary.render() ——— it 0665 ——— wall-clock time 3.4s, simulation time 2.8s@240Hz (0.81x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.30, y -00.26, z +00.10 ——— velocity -00.03, -00.20, -00.00 ——— roll +01.94, pitch -00.84, yaw +00.27 ——— angular velocity -0.0659, +0.0948, +0.6861 ——— 
+
+[INFO] BaseAviary.render() ——— it 0670 ——— wall-clock time 3.4s, simulation time 2.8s@240Hz (0.81x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.30, y -00.26, z +00.10 ——— velocity -00.04, -00.21, -00.00 ——— roll +01.43, pitch -00.27, yaw +00.57 ——— angular velocity -0.6755, +0.7271, -0.0470 ——— 
+
+[INFO] BaseAviary.render() ——— it 0675 ——— wall-clock time 3.4s, simulation time 2.8s@240Hz (0.82x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.30, y -00.27, z +00.10 ——— velocity -00.04, -00.21, -00.00 ——— roll +01.08, pitch +00.18, yaw -00.03 ——— angular velocity -0.0520, +0.1359, -0.8040 ——— 
+
+[INFO] BaseAviary.render() ——— it 0680 ——— wall-clock time 3.5s, simulation time 2.8s@240Hz (0.81x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.31, y -00.27, z +00.10 ——— velocity -00.04, -00.22, -00.00 ——— roll +01.40, pitch -00.16, yaw -00.45 ——— angular velocity +0.4711, -0.5635, -0.0533 ——— 
+
+[INFO] BaseAviary.render() ——— it 0685 ——— wall-clock time 3.5s, simulation time 2.9s@240Hz (0.82x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.31, y -00.28, z +00.10 ——— velocity -00.04, -00.22, -00.00 ——— roll +01.47, pitch -00.35, yaw +00.04 ——— angular velocity -0.2195, +0.1137, +0.7281 ——— 
+
+[INFO] BaseAviary.render() ——— it 0690 ——— wall-clock time 3.5s, simulation time 2.9s@240Hz (0.82x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.31, y -00.28, z +00.10 ——— velocity -00.04, -00.23, -00.00 ——— roll +00.77, pitch +00.24, yaw +00.39 ——— angular velocity -0.8332, +0.7410, -0.0056 ——— 
+
+[INFO] BaseAviary.render() ——— it 0695 ——— wall-clock time 3.5s, simulation time 2.9s@240Hz (0.82x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.31, y -00.29, z +00.10 ——— velocity -00.04, -00.23, -00.00 ——— roll +00.22, pitch +00.70, yaw -00.16 ——— angular velocity -0.2179, +0.1392, -0.7608 ——— 
+
+[INFO] BaseAviary.render() ——— it 0700 ——— wall-clock time 3.6s, simulation time 2.9s@240Hz (0.82x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.31, y -00.29, z +00.10 ——— velocity -00.03, -00.23, +00.00 ——— roll +00.46, pitch +00.37, yaw -00.53 ——— angular velocity +0.4785, -0.5603, -0.0033 ——— 
+
+[INFO] BaseAviary.render() ——— it 0705 ——— wall-clock time 3.6s, simulation time 2.9s@240Hz (0.82x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.31, y -00.30, z +00.10 ——— velocity -00.03, -00.23, +00.00 ——— roll +00.54, pitch +00.20, yaw +00.03 ——— angular velocity -0.2042, +0.1304, +0.7735 ——— 
+
+[INFO] BaseAviary.render() ——— it 0710 ——— wall-clock time 3.6s, simulation time 3.0s@240Hz (0.82x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.31, y -00.30, z +00.10 ——— velocity -00.03, -00.23, +00.00 ——— roll -00.14, pitch +00.80, yaw +00.41 ——— angular velocity -0.8250, +0.7456, +0.0356 ——— 
+
+[INFO] BaseAviary.render() ——— it 0715 ——— wall-clock time 3.6s, simulation time 3.0s@240Hz (0.83x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.31, y -00.31, z +00.10 ——— velocity -00.03, -00.23, +00.00 ——— roll -00.69, pitch +01.25, yaw -00.09 ——— angular velocity -0.2167, +0.1322, -0.7158 ——— 
+
+[INFO] BaseAviary.render() ——— it 0720 ——— wall-clock time 3.7s, simulation time 3.0s@240Hz (0.82x)
+[INFO] BaseAviary.render() ——— drone 0 ——— x -00.31, y -00.31, z +00.10 ——— velocity -00.02, -00.23, +00.00 ——— roll -00.44, pitch +00.92, yaw -00.40 ——— angular velocity +0.4883, -0.5540, +0.0456 ——— 
+numActiveThreads = 0
+stopping threads
+Thread with taskId 0 exiting
+Thread TERMINATED
+destroy semaphore
+semaphore destroyed
+destroy main semaphore
+main semaphore destroyed
+finished
+numActiveThreads = 0
+btShutDownExampleBrowser stopping threads
+Thread with taskId 0 exiting
+Thread TERMINATED
+destroy semaphore
+semaphore destroyed
+destroy main semaphore
+main semaphore destroyed
+exit_code=0

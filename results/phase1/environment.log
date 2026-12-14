@@ -1,0 +1,32 @@
+Ubuntu 20.04.6 LTS x86_64
+/home/yanzu/桌面/创新实践大类/.venv/bin/python 3.11.16 (main, Aug 27 2026, 14:44:21) [GCC 14.3.0] prefix= /home/yanzu/桌面/创新实践大类/.venv
+pybullet build time: Jan 29 2025 23:17:20
+pybullet 3.2.7 /home/yanzu/桌面/创新实践大类/.venv/lib/python3.11/site-packages/pybullet.cpython-311-x86_64-linux-gnu.so
+gym_pybullet_drones 2.1.0 /home/yanzu/桌面/创新实践大类/gym-pybullet-drones/gym_pybullet_drones/__init__.py
+torch 2.8.0+cpu /home/yanzu/桌面/创新实践大类/.venv/lib/python3.11/site-packages/torch/__init__.py
+numpy 2.2.6 /home/yanzu/桌面/创新实践大类/.venv/lib/python3.11/site-packages/numpy/__init__.py
+matplotlib 3.11.2 /home/yanzu/桌面/创新实践大类/.venv/lib/python3.11/site-packages/matplotlib/__init__.py
+scipy 1.17.1 /home/yanzu/桌面/创新实践大类/.venv/lib/python3.11/site-packages/scipy/__init__.py
+gymnasium 1.2.3 /home/yanzu/桌面/创新实践大类/.venv/lib/python3.11/site-packages/gymnasium/__init__.py
+transforms3d 0.4.2 /home/yanzu/桌面/创新实践大类/.venv/lib/python3.11/site-packages/transforms3d/__init__.py
+control 0.10.2 /home/yanzu/桌面/创新实践大类/.venv/lib/python3.11/site-packages/control/__init__.py
+PIL 13.0.0 /home/yanzu/桌面/创新实践大类/.venv/lib/python3.11/site-packages/PIL/__init__.py
+stable_baselines3 2.8.0 /home/yanzu/桌面/创新实践大类/.venv/lib/python3.11/site-packages/stable_baselines3/__init__.py
+torch device=cpu cuda_build=None sum(x**2)=14.0 grad=[2.0, -4.0, 6.0]
+[INFO] BaseAviary.__init__() loaded parameters from the drone's .urdf:
+[INFO] m 0.027000, L 0.039700,
+[INFO] ixx 0.000014, iyy 0.000014, izz 0.000022,
+[INFO] kf 3.160000e-10, km 7.940000e-12,
+[INFO] t2w 2.250000, max_speed_kmh 30.000000,
+[INFO] gnd_eff_coeff 11.368590, prop_radius 0.023135,
+[INFO] drag_xy_coeff 0.000001, drag_z_coeff 0.000001,
+[INFO] dw_coeff_1 2267.180000, dw_coeff_2 0.160000, dw_coeff_3 -0.110000
+/home/yanzu/桌面/创新实践大类/.venv/lib/python3.11/site-packages/gymnasium/spaces/box.py:236: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+/home/yanzu/桌面/创新实践大类/.venv/lib/python3.11/site-packages/gymnasium/spaces/box.py:306: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+model=cf2x obs=(1, 20) action=(1, 4) Box=float32 returned=float64 MAX_RPM=21702.643775 HOVER_RPM=14468.429184
+PID RPM bounds: [ 9440.3    21666.4475]
+omega=[ 0.9999434   0.3989851  -0.20021736] world_delta/dt=[ 0.9999434   0.3989851  -0.20021736] body_delta/dt=[ 0.91702527 -0.4302558  -0.41606191]
+PASS imports, CPU autograd, reset, step, frames, close
+exit_code=0

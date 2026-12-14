@@ -1,0 +1,24 @@
+...............                                                          [100%]
+=============================== warnings summary ===============================
+gym-pybullet-drones/gym_pybullet_drones/control/BaseControl.py:4
+  /home/yanzu/桌面/创新实践大类/gym-pybullet-drones/gym_pybullet_drones/control/BaseControl.py:4: DeprecationWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html
+    import pkg_resources
+
+tests/test_phase2.py::test_replay[0]
+tests/test_phase2.py::test_replay[1]
+tests/test_phase2.py::test_replay[2]
+tests/test_phase2.py::test_replay[3]
+tests/test_phase2.py::test_replay[4]
+  /home/yanzu/桌面/创新实践大类/.venv/lib/python3.11/site-packages/gymnasium/spaces/box.py:236: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+    gym.logger.warn(
+
+tests/test_phase2.py::test_replay[0]
+tests/test_phase2.py::test_replay[1]
+tests/test_phase2.py::test_replay[2]
+tests/test_phase2.py::test_replay[3]
+tests/test_phase2.py::test_replay[4]
+  /home/yanzu/桌面/创新实践大类/.venv/lib/python3.11/site-packages/gymnasium/spaces/box.py:306: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+    gym.logger.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+15 passed, 11 warnings in 4.07s

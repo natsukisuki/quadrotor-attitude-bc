@@ -1,0 +1,50 @@
+## main...origin/main
+origin	https://github.com/learnsyslab/gym-pybullet-drones.git (fetch)
+origin	https://github.com/learnsyslab/gym-pybullet-drones.git (push)
+a997b0528a04472111db0d777d17086ab12e8630 2026-12-12 fix: use the simulated drone model for integrated PID controllers (#334)
+v0.3.0
+v0.5.0
+v0.5.1
+v0.5.2
+v1.0.0
+MIT License
+
+Copyright (c) 2020 Jacopo Panerati
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+## HEAD（非分支）
+e712698a05a80728b06572819dcf044596707754 2026-07-11 fix: replace 2 bare except clauses with except Exception (#310)
+MIT License
+
+Copyright (c) 2020 Jacopo Panerati
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+[tool.poetry]
+name = "gym-pybullet-drones"
+version = "2.1.0"
+description = "PyBullet Gym environments for single and multi-agent reinforcement learning of quadcopter control"
+authors = ["Jacopo Panerati <jacopo.panerati@utoronto.ca>"]
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/learnsyslab/gym-pybullet-drones"
+packages = [
+    { include = "gym_pybullet_drones" }
+]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+numpy = "^2.2"
+scipy = "^1.15"
+transforms3d = "^0.4"
+matplotlib = "^3.10"
+pybullet = "^3.2.7"
+gymnasium = "^1.2"
+stable-baselines3 = "^2.8"
+control = "^0.10.2"
+pytest = "^9.0"
+
+[tool.poetry.dev-dependencies]
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

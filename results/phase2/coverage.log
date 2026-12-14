@@ -1,0 +1,20 @@
+train Counter({('settle', None): 48, ('multi', None): 48, ('sine', None): 48, ('random', None): 48, ('single', 0): 16, ('single', 1): 16, ('single', 2): 16})
+steps 175680 u runs near zero (<10 all axes) 14598 
+min [-0.31374146 -0.31019986 -0.54950316 -2.41843416 -2.47799023 -5.01733522
+ -0.24402769 -0.24368339 -0.44642888] max [0.27651177 0.28168128 0.54707362 2.29400767 2.42544614 4.73799519
+ 0.2430652  0.2441453  0.45196554]
+val Counter({('settle', None): 6, ('multi', None): 6, ('sine', None): 6, ('random', None): 6, ('single', 0): 2, ('single', 1): 2, ('single', 2): 2})
+steps 21960 u runs near zero (<10 all axes) 1696 
+min [-0.22644534 -0.23991681 -0.50845717 -1.92037736 -2.38446392 -4.48811972
+ -0.24366433 -0.2410787  -0.45224386] max [0.29231259 0.2408981  0.43845776 2.19893759 2.52160334 4.5490214
+ 0.23993524 0.243997   0.43821441]
+test Counter({('settle', None): 6, ('multi', None): 6, ('sine', None): 6, ('random', None): 6, ('single', 0): 2, ('single', 1): 2, ('single', 2): 2})
+steps 21960 u runs near zero (<10 all axes) 1899 
+min [-0.25460324 -0.23760991 -0.5060326  -2.35583949 -1.93029376 -4.505563
+ -0.24042133 -0.23020866 -0.45240751] max [0.23194217 0.31292699 0.53503779 2.2250658  2.45046844 4.26968089
+ 0.23567819 0.24191562 0.45217837]
+train25 Counter({('settle', None): 12, ('multi', None): 12, ('sine', None): 12, ('random', None): 12, ('single', 0): 4, ('single', 1): 4, ('single', 2): 4})
+train50 Counter({('settle', None): 24, ('multi', None): 24, ('sine', None): 24, ('random', None): 24, ('single', 0): 8, ('single', 1): 8, ('single', 2): 8})
+unique complete feature trajectories 300
+percent [ 4.37795993  1.78870674  1.75500911  3.57604736 27.53324226 39.7704918
+ 24.87204007  7.82422587]

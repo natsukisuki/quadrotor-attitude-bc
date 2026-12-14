@@ -1,0 +1,72 @@
+pybullet build time: Jan 29 2025 23:17:20
+[INFO] BaseAviary.__init__() loaded parameters from the drone's .urdf:
+[INFO] m 0.027000, L 0.039700,
+[INFO] ixx 0.000014, iyy 0.000014, izz 0.000022,
+[INFO] kf 3.160000e-10, km 7.940000e-12,
+[INFO] t2w 2.250000, max_speed_kmh 30.000000,
+[INFO] gnd_eff_coeff 11.368590, prop_radius 0.023135,
+[INFO] drag_xy_coeff 0.000001, drag_z_coeff 0.000001,
+[INFO] dw_coeff_1 2267.180000, dw_coeff_2 0.160000, dw_coeff_3 -0.110000
+startThreads creating 1 threads.
+starting thread 0
+started thread 0 
+argc=2
+argv[0] = --unused
+argv[1] = --start_demo_name=Physics Server
+ExampleBrowserThreadFunc started
+X11 functions dynamically loaded using dlopen/dlsym OK!
+X11 functions dynamically loaded using dlopen/dlsym OK!
+Creating context
+Created GL 3.3 context
+Direct GLX rendering context obtained
+Making context current
+GL_VENDOR=NVIDIA Corporation
+GL_RENDERER=NVIDIA GeForce RTX 4060 Laptop GPU/PCIe/SSE2
+GL_VERSION=3.3.0 NVIDIA 535.230.02
+GL_SHADING_LANGUAGE_VERSION=3.30 NVIDIA via Cg compiler
+pthread_getconcurrency()=0
+Version = 3.3.0 NVIDIA 535.230.02
+Vendor = NVIDIA Corporation
+Renderer = NVIDIA GeForce RTX 4060 Laptop GPU/PCIe/SSE2
+b3Printf: Selected demo: Physics Server
+startThreads creating 1 threads.
+starting thread 0
+started thread 0 
+MotionThreadFunc thread started
+viewMatrix (-0.8660253882408142, -0.2499999701976776, 0.4330126941204071, 0.0, 0.0, 0.8660253286361694, 0.4999999701976776, 0.0, -0.4999999701976776, 0.4330126643180847, -0.75, 0.0, -0.0, 5.960464477539063e-08, -2.999999761581421, 1.0)
+projectionMatrix (1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, -1.0000200271606445, -1.0, 0.0, 0.0, -0.02000020071864128, 0.0)
+/home/yanzu/桌面/创新实践大类/.venv/lib/python3.11/site-packages/gymnasium/spaces/box.py:236: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+/home/yanzu/桌面/创新实践大类/.venv/lib/python3.11/site-packages/gymnasium/spaces/box.py:306: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+ven = NVIDIA Corporation
+ven = NVIDIA Corporation
+numActiveThreads = 0
+stopping threads
+Thread with taskId 0 exiting
+Thread TERMINATED
+destroy semaphore
+semaphore destroyed
+destroy main semaphore
+main semaphore destroyed
+finished
+numActiveThreads = 0
+btShutDownExampleBrowser stopping threads
+Thread with taskId 0 exiting
+Thread TERMINATED
+destroy semaphore
+semaphore destroyed
+destroy main semaphore
+main semaphore destroyed
+gui=True steps=2160 dt=0.004166666666666667 z_min=2.000000 rpm_error_max=7.28e-12
+1 target_deg [0 0 0] end_deg [ 0. -0.  0.] last_200ms_max_abs_error_deg 0.0
+2 target_deg [10  0  0] end_deg [ 9.9911 -0.     -0.    ] last_200ms_max_abs_error_deg 0.03597
+3 target_deg [0 0 0] end_deg [ 0.0088 -0.     -0.    ] last_200ms_max_abs_error_deg 0.03586
+4 target_deg [ 0 -9  0] end_deg [ 0.     -8.9921  0.    ] last_200ms_max_abs_error_deg 0.03195
+5 target_deg [0 0 0] end_deg [ 0.     -0.0079  0.    ] last_200ms_max_abs_error_deg 0.03188
+6 target_deg [ 0  0 18] end_deg [ 0.     -0.     18.0188] last_200ms_max_abs_error_deg 0.0188
+7 target_deg [0 0 0] end_deg [-0.     -0.      0.0005] last_200ms_max_abs_error_deg 0.00528
+8 target_deg [ -8   7 -14] end_deg [ -7.9905   6.9964 -14.0126] last_200ms_max_abs_error_deg 0.04222
+9 target_deg [0 0 0] end_deg [-0.0074  0.0054 -0.0008] last_200ms_max_abs_error_deg 0.02996
+PASS all segments including recovery
+exit_code=0

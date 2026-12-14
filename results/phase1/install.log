@@ -1,0 +1,115 @@
+Collecting torch==2.8.0+cpu
+  Downloading https://download.pytorch.org/whl/cpu/torch-2.8.0%2Bcpu-cp311-cp311-manylinux_2_28_x86_64.whl (184.1 MB)
+Obtaining file:///home/yanzu/%E6%A1%8C%E9%9D%A2/%E5%88%9B%E6%96%B0%E5%AE%9E%E8%B7%B5%E5%A4%A7%E7%B1%BB/gym-pybullet-drones
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Checking if build backend supports build_editable: started
+  Checking if build backend supports build_editable: finished with status 'done'
+  Getting requirements to build editable: started
+  Getting requirements to build editable: finished with status 'done'
+  Preparing editable metadata (pyproject.toml): started
+  Preparing editable metadata (pyproject.toml): finished with status 'done'
+Collecting stable-baselines3==2.8.0
+  Downloading stable_baselines3-2.8.0-py3-none-any.whl.metadata (4.9 kB)
+Collecting numpy==2.2.6
+  Downloading numpy-2.2.6-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (62 kB)
+Collecting gymnasium==1.2.3
+  Downloading gymnasium-1.2.3-py3-none-any.whl.metadata (10 kB)
+Collecting pybullet==3.2.7
+  Downloading pybullet-3.2.7-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (1.8 kB)
+Collecting cloudpickle (from stable-baselines3==2.8.0)
+  Downloading cloudpickle-3.1.3-py3-none-any.whl.metadata (7.1 kB)
+Collecting pandas (from stable-baselines3==2.8.0)
+  Downloading pandas-3.1.2-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (16 kB)
+Collecting matplotlib (from stable-baselines3==2.8.0)
+  Using cached matplotlib-3.11.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (80 kB)
+Collecting typing-extensions>=4.3.0 (from gymnasium==1.2.3)
+  Using cached typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting farama-notifications>=0.0.1 (from gymnasium==1.2.3)
+  Downloading farama_notifications-0.0.6-py3-none-any.whl.metadata (729 bytes)
+Collecting filelock (from torch==2.8.0+cpu)
+  Downloading filelock-4.5.3-py3-none-any.whl.metadata (2.3 kB)
+Collecting sympy>=1.13.3 (from torch==2.8.0+cpu)
+  Downloading sympy-1.14.0-py3-none-any.whl.metadata (12 kB)
+Collecting networkx (from torch==2.8.0+cpu)
+  Downloading networkx-3.6.1-py3-none-any.whl.metadata (6.8 kB)
+Collecting jinja2 (from torch==2.8.0+cpu)
+  Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Collecting fsspec (from torch==2.8.0+cpu)
+  Using cached fsspec-2026.9.0-py3-none-any.whl.metadata (10 kB)
+Collecting control<0.11.0,>=0.10.2 (from gym-pybullet-drones==2.1.0)
+  Downloading control-0.10.2-py3-none-any.whl.metadata (7.6 kB)
+Collecting pytest<10.0,>=9.0 (from gym-pybullet-drones==2.1.0)
+  Downloading pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+Collecting scipy<2.0,>=1.15 (from gym-pybullet-drones==2.1.0)
+  Downloading scipy-1.17.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+Collecting transforms3d<0.5,>=0.4 (from gym-pybullet-drones==2.1.0)
+  Downloading transforms3d-0.4.2-py3-none-any.whl.metadata (2.8 kB)
+Collecting contourpy>=1.0.1 (from matplotlib->stable-baselines3==2.8.0)
+  Using cached contourpy-1.3.3-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (5.5 kB)
+Collecting cycler>=0.10 (from matplotlib->stable-baselines3==2.8.0)
+  Using cached cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+Collecting fonttools>=4.28.2 (from matplotlib->stable-baselines3==2.8.0)
+  Downloading fonttools-4.69.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (147 kB)
+Collecting kiwisolver>=1.3.1 (from matplotlib->stable-baselines3==2.8.0)
+  Using cached kiwisolver-1.5.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.2 kB)
+Collecting packaging>=20.0 (from matplotlib->stable-baselines3==2.8.0)
+  Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting pillow>=9 (from matplotlib->stable-baselines3==2.8.0)
+  Using cached pillow-13.0.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+Collecting pyparsing>=3 (from matplotlib->stable-baselines3==2.8.0)
+  Using cached pyparsing-3.3.3-py3-none-any.whl.metadata (5.9 kB)
+Collecting python-dateutil>=2.7 (from matplotlib->stable-baselines3==2.8.0)
+  Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Collecting iniconfig>=2 (from pytest<10.0,>=9.0->gym-pybullet-drones==2.1.0)
+  Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+Collecting pluggy<2,>=1.6 (from pytest<10.0,>=9.0->gym-pybullet-drones==2.1.0)
+  Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+Collecting pygments>=2.15 (from pytest<10.0,>=9.0->gym-pybullet-drones==2.1.0)
+  Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Collecting mpmath<1.4,>=1.1.0 (from sympy>=1.13.3->torch==2.8.0+cpu)
+  Downloading mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+Collecting MarkupSafe>=2.0 (from jinja2->torch==2.8.0+cpu)
+  Downloading markupsafe-3.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+Collecting tzdata (from python-dateutil>=2.7->matplotlib->stable-baselines3==2.8.0)
+  Using cached tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+Downloading stable_baselines3-2.8.0-py3-none-any.whl (187 kB)
+Downloading numpy-2.2.6-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (16.8 MB)
+Downloading gymnasium-1.2.3-py3-none-any.whl (952 kB)
+Downloading pybullet-3.2.7-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (103.2 MB)
+Downloading cloudpickle-3.1.3-py3-none-any.whl (22 kB)
+Downloading control-0.10.2-py3-none-any.whl (578 kB)
+Downloading farama_notifications-0.0.6-py3-none-any.whl (2.9 kB)
+Using cached matplotlib-3.11.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (9.9 MB)
+Downloading pytest-9.2.0-py3-none-any.whl (411 kB)
+Downloading scipy-1.17.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+Downloading sympy-1.14.0-py3-none-any.whl (6.3 MB)
+Downloading transforms3d-0.4.2-py3-none-any.whl (1.4 MB)
+Using cached typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Downloading filelock-4.5.3-py3-none-any.whl (249 kB)
+Using cached fsspec-2026.9.0-py3-none-any.whl (221 kB)
+Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+Downloading networkx-3.6.1-py3-none-any.whl (2.1 MB)
+Downloading pandas-3.1.2-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (12.4 MB)
+Using cached contourpy-1.3.3-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (355 kB)
+Using cached cycler-0.12.1-py3-none-any.whl (8.3 kB)
+Downloading fonttools-4.69.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (6.8 MB)
+Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Using cached kiwisolver-1.5.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.4 MB)
+Downloading markupsafe-3.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+Downloading mpmath-1.3.0-py3-none-any.whl (536 kB)
+Downloading packaging-26.4-py3-none-any.whl (140 kB)
+Using cached pillow-13.0.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
+Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+Using cached pyparsing-3.3.3-py3-none-any.whl (126 kB)
+Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+Using cached tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Building wheels for collected packages: gym-pybullet-drones
+  Building editable for gym-pybullet-drones (pyproject.toml): started
+  Building editable for gym-pybullet-drones (pyproject.toml): finished with status 'done'
+  Created wheel for gym-pybullet-drones: filename=gym_pybullet_drones-2.1.0-py3-none-any.whl size=5520 sha256=71b0e0710a0808327e8ea9db6062573c12b98c2c241fe5b7088f9d9e17193710
+  Stored in directory: /tmp/pip-ephem-wheel-cache-me07slho/wheels/3a/7b/91/87c1a8e9470148250565689e85d60f48d83cbc709dfe0352ce
+Successfully built gym-pybullet-drones
+Installing collected packages: pybullet, mpmath, farama-notifications, tzdata, typing-extensions, sympy, pyparsing, pygments, pluggy, pillow, packaging, numpy, networkx, MarkupSafe, kiwisolver, iniconfig, fsspec, fonttools, filelock, cycler, cloudpickle, transforms3d, scipy, python-dateutil, pytest, jinja2, gymnasium, contourpy, torch, pandas, matplotlib, stable-baselines3, control, gym-pybullet-drones
+Successfully installed MarkupSafe-3.0.4 cloudpickle-3.1.3 contourpy-1.3.3 control-0.10.2 cycler-0.12.1 farama-notifications-0.0.6 filelock-4.5.3 fonttools-4.69.1 fsspec-2026.9.0 gym-pybullet-drones-2.1.0 gymnasium-1.2.3 iniconfig-2.3.1 jinja2-3.1.6 kiwisolver-1.5.1 matplotlib-3.11.2 mpmath-1.3.0 networkx-3.6.1 numpy-2.2.6 packaging-26.4 pandas-3.1.2 pillow-13.0.0 pluggy-1.7.0 pybullet-3.2.7 pygments-2.21.0 pyparsing-3.3.3 pytest-9.2.0 python-dateutil-4.0.0 scipy-1.17.1 stable-baselines3-2.8.0 sympy-1.14.0 torch-2.8.0+cpu transforms3d-0.4.2 typing-extensions-4.16.0 tzdata-2026.6

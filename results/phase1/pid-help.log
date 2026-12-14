@@ -1,0 +1,28 @@
+pybullet build time: Jan 29 2025 23:17:20
+usage: pid.py [-h] [--drone] [--num_drones] [--physics] [--gui]
+              [--record_video] [--plot] [--user_debug_gui] [--obstacles]
+              [--simulation_freq_hz] [--control_freq_hz] [--duration_sec]
+              [--output_folder] [--colab]
+
+Helix flight script using CtrlAviary and DSLPIDControl
+
+options:
+  -h, --help            show this help message and exit
+  --drone               Drone model (default: CF2X)
+  --num_drones          Number of drones (default: 3)
+  --physics             Physics updates (default: PYB)
+  --gui                 Whether to use PyBullet GUI (default: True)
+  --record_video        Whether to record a video (default: False)
+  --plot                Whether to plot the simulation results (default: True)
+  --user_debug_gui      Whether to add debug lines and parameters to the GUI
+                        (default: False)
+  --obstacles           Whether to add obstacles to the environment (default:
+                        True)
+  --simulation_freq_hz 
+                        Simulation frequency in Hz (default: 240)
+  --control_freq_hz     Control frequency in Hz (default: 48)
+  --duration_sec        Duration of the simulation in seconds (default: 5)
+  --output_folder       Folder where to save logs (default: "results")
+  --colab               Whether example is being run by a notebook (default:
+                        "False")
+exit_code=0

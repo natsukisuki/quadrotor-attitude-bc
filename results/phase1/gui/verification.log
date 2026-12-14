@@ -1,0 +1,6 @@
+results/phase1/gui/save-flight-12.13.2026_23.47.35.npy
+control_steps=144 physics_steps=720 simulated_s=3 logger_time_s=[0.000000, 2.979167]
+finite timestamps=(1, 144) states=(1, 16, 144) controls(reference)=(1, 12, 144)
+first_xyz_m= [1.83697020e-17 0.00000000e+00 9.74485416e-02] last_xyz_m= [-0.31113749 -0.31132882  0.10111371]
+initial_rpm=[0. 0. 0. 0.] subsequent_rpm=[12709.029459, 17105.340185]
+PASS official PID output
