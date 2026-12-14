@@ -1,0 +1,38 @@
+{
+  "checkpoint_sha256": "f9b21a897fc500205794bf000281817047386e62aead1c5c10d7916e47c81190",
+  "best_epoch": 211,
+  "frames": 21960,
+  "episodes": 30,
+  "model_clip_frames": 602,
+  "model_clip_by_axis": [
+    215,
+    192,
+    388
+  ],
+  "expert_clip_frames": 943,
+  "model_clip_without_expert_frame": 0,
+  "max_clip_change": 1399.1002782336254,
+  "mean_abs_clip_change": 2.1704198768700946,
+  "worst": {
+    "episode": 194,
+    "step": 0,
+    "kind": "random",
+    "axis": "Pitch",
+    "attitude_deg": 25.397893127954973,
+    "expert": [
+      3200.0,
+      -1883.0166161190646,
+      -3200.0
+    ],
+    "prediction": [
+      3200.0,
+      1114.324084199815,
+      -3200.0
+    ]
+  },
+  "at_origin": [
+    5.7706898968233835,
+    -4.178251323929779,
+    4.622460653833464
+  ]
+}

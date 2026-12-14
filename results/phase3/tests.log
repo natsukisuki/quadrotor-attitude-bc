@@ -1,0 +1,12 @@
+pybullet build time: Jan 29 2025 23:17:20
+...Checked 21960 single + batched commands, max delta=0.005182305 PWM, motor_clip_frames=0, model_clip_frames=602
+.......>=10deg: frames=1667, frame fraction=0.075911, SSE share=0.507787
+expert_clip: frames=943, frame fraction=0.042942, SSE share=0.376147
+.
+=============================== warnings summary ===============================
+gym-pybullet-drones/gym_pybullet_drones/control/BaseControl.py:4
+  /home/yanzu/桌面/创新实践大类/gym-pybullet-drones/gym_pybullet_drones/control/BaseControl.py:4: DeprecationWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html
+    import pkg_resources
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+11 passed, 1 warning in 3.41s

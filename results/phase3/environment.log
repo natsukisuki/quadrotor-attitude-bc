@@ -1,0 +1,14 @@
+PRETTY_NAME="Ubuntu 20.04.6 LTS"
+dbcfb070abbca9de05b4e7a213ac43d75bbb5a9f
+b439cf2312aa88dde1c32b021ea5fe6cbaf22b56
+Python 3.11.16 (main, Aug 27 2026, 14:44:21) [GCC 14.3.0]
+No broken requirements found.
+pybullet build time: Jan 29 2025 23:17:20
+simulator revision e712698a05a80728b06572819dcf044596707754
+torch 2.8.0+cpu
+numpy 2.2.6
+scipy 1.17.1
+matplotlib 3.11.2
+gym-pybullet-drones 2.1.0
+pybullet 3.2.7
+pytest 9.2.0

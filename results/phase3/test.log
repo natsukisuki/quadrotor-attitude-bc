@@ -1,0 +1,72 @@
+pybullet build time: Jan 29 2025 23:17:20
+test: verified 30 episodes, x=(21960, 9), u=(21960, 3), expert clipped frames=943
+all test bounded all n=21960 MSE=13536.468 RMSE=116.346 MAE=66.724 p95=200.882 max=2997.341 zMSE=0.04412637
+all test bounded Roll n=21960 MSE=17408.869 RMSE=131.943 MAE=70.930 p95=214.580 max=2365.865 zMSE=0.06404550
+all test bounded Pitch n=21960 MSE=13656.559 RMSE=116.861 MAE=65.269 p95=201.841 max=2997.341 zMSE=0.05319549
+all test bounded Yaw n=21960 MSE=9543.978 RMSE=97.693 MAE=63.974 p95=186.356 max=1259.271 zMSE=0.01513812
+all test raw all n=21960 MSE=14343.342 RMSE=119.764 MAE=68.895 p95=207.560 max=2997.341 zMSE=0.04678169
+all test raw Roll n=21960 MSE=18657.085 RMSE=136.591 MAE=73.312 p95=221.024 max=2365.865 zMSE=0.06863756
+all test raw Pitch n=21960 MSE=14312.355 RMSE=119.634 MAE=67.177 p95=210.797 max=2997.341 zMSE=0.05574997
+all test raw Yaw n=21960 MSE=10060.587 RMSE=100.302 MAE=66.194 p95=190.784 max=1259.271 zMSE=0.01595754
+all test zero all n=21960 MSE=381486.375 RMSE=617.646 MAE=269.200 p95=1053.682 max=3200.000 zMSE=0.97834022
+all test zero Roll n=21960 MSE=246655.762 RMSE=496.645 MAE=196.864 p95=709.340 max=3200.000 zMSE=0.90742208
+all test zero Pitch n=21960 MSE=261381.498 RMSE=511.255 MAE=215.574 p95=730.281 max=3200.000 zMSE=1.01814205
+all test zero Yaw n=21960 MSE=636421.865 RMSE=797.761 MAE=395.164 p95=1945.684 max=3200.000 zMSE=1.00945655
+kind settle bounded all n=1800 MSE=28368.307 RMSE=168.429 MAE=56.014 p95=205.008 max=2365.865 zMSE=0.09865360
+kind single bounded all n=4320 MSE=2057.081 RMSE=45.355 MAE=31.105 p95=85.884 max=669.794 zMSE=0.00639289
+kind multi bounded all n=4320 MSE=22916.410 RMSE=151.382 MAE=75.332 p95=273.643 max=2155.056 zMSE=0.07657012
+kind sine bounded all n=5760 MSE=10398.562 RMSE=101.973 MAE=78.667 p95=198.351 max=1289.155 zMSE=0.03185132
+kind random bounded all n=5760 MSE=13614.010 RMSE=116.679 MAE=78.387 p95=228.049 max=2997.341 zMSE=0.04332896
+attitude_deg [0,1) bounded all n=6179 MSE=1436.062 RMSE=37.895 MAE=26.027 p95=81.533 max=190.116 zMSE=0.00416327
+attitude_deg [1,5) bounded all n=8692 MSE=7027.045 RMSE=83.827 MAE=62.082 p95=167.869 max=781.996 zMSE=0.02152060
+attitude_deg [5,10) bounded all n=5422 MSE=14083.940 RMSE=118.676 MAE=89.795 p95=234.196 max=881.325 zMSE=0.04358988
+attitude_deg [10,inf) bounded all n=1667 MSE=90549.024 RMSE=300.914 MAE=166.741 p95=605.828 max=2997.341 zMSE=0.31187095
+amplitude_pwm [0,10) bounded all n=1899 MSE=1095.958 RMSE=33.105 MAE=21.722 p95=71.910 max=158.473 zMSE=0.00294913
+amplitude_pwm [10,100) bounded all n=5882 MSE=3267.617 RMSE=57.163 MAE=39.002 p95=120.200 max=447.504 zMSE=0.00970457
+amplitude_pwm [100,500) bounded all n=7701 MSE=7635.040 RMSE=87.379 MAE=64.315 p95=179.927 max=681.264 zMSE=0.02390994
+amplitude_pwm [500,1500) bounded all n=4840 MSE=14968.765 RMSE=122.347 MAE=89.859 p95=241.219 max=1029.709 zMSE=0.04520816
+amplitude_pwm [1500,3200) bounded all n=695 MSE=47337.542 RMSE=217.572 MAE=148.151 p95=465.138 max=1595.717 zMSE=0.13729283
+amplitude_pwm [3200,inf) bounded all n=943 MSE=118572.260 RMSE=344.343 MAE=171.187 p95=750.434 max=2997.341 zMSE=0.43263628
+expert_clip yes bounded all n=943 MSE=118572.260 RMSE=344.343 MAE=171.187 p95=750.434 max=2997.341 zMSE=0.43263628
+expert_clip no bounded all n=21017 MSE=8823.676 RMSE=93.934 MAE=62.037 p95=187.767 max=1595.717 zMSE=0.02669454
+step_phase first_100ms bounded all n=1152 MSE=58971.989 RMSE=242.841 MAE=122.816 p95=519.385 max=2155.056 zMSE=0.20709183
+step_phase remaining bounded all n=7488 MSE=5335.170 RMSE=73.042 MAE=42.511 p95=125.150 max=957.341 zMSE=0.01600299
+step_onset first_frame bounded all n=48 MSE=17030.589 RMSE=130.501 MAE=70.488 p95=351.204 max=467.180 zMSE=0.05742583
+{
+  "checkpoint_sha256": "f9b21a897fc500205794bf000281817047386e62aead1c5c10d7916e47c81190",
+  "best_epoch": 211,
+  "frames": 21960,
+  "episodes": 30,
+  "model_clip_frames": 602,
+  "model_clip_by_axis": [
+    215,
+    192,
+    388
+  ],
+  "expert_clip_frames": 943,
+  "model_clip_without_expert_frame": 0,
+  "max_clip_change": 1399.1002782336254,
+  "mean_abs_clip_change": 2.1704198768700946,
+  "worst": {
+    "episode": 194,
+    "step": 0,
+    "kind": "random",
+    "axis": "Pitch",
+    "attitude_deg": 25.397893127954973,
+    "expert": [
+      3200.0,
+      -1883.0166161190646,
+      -3200.0
+    ],
+    "prediction": [
+      3200.0,
+      1114.324084199815,
+      -3200.0
+    ]
+  },
+  "at_origin": [
+    5.7706898968233835,
+    -4.178251323929779,
+    4.622460653833464
+  ]
+}
