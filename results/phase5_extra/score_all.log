@@ -1,0 +1,33 @@
+pybullet build time: Jan 29 2025 23:17:20
+train: verified 240 episodes, x=(175680, 9), u=(175680, 3), expert clipped frames=7734
+scored old_D25_20261214 72
+scored old_D50_20261214 72
+scored old_H5-S5_20261214 72
+scored old_H5-S10_20261214 72
+scored old_H5-Repeat_20261214 72
+scored old_D25_20261215 72
+scored old_D50_20261215 72
+scored old_H5-S5_20261215 72
+scored old_H5-S10_20261215 72
+scored old_H5-Repeat_20261215 72
+scored old_D25_20261216 72
+scored old_D50_20261216 72
+scored old_H5-S5_20261216 72
+scored old_H5-S10_20261216 72
+scored old_H5-Repeat_20261216 72
+scored new_D25_20261214 72
+scored new_D50_20261214 72
+scored new_H5-S5_20261214 72
+scored new_H5-S10_20261214 72
+scored new_H5-Repeat_20261214 72
+scored new_D25_20261215 72
+scored new_D50_20261215 72
+scored new_H5-S5_20261215 72
+scored new_H5-S10_20261215 72
+scored new_H5-Repeat_20261215 72
+scored new_D25_20261216 72
+scored new_D50_20261216 72
+scored new_H5-S5_20261216 72
+scored new_H5-S10_20261216 72
+scored new_H5-Repeat_20261216 72
+models 44 scores incl. relaxed 2s cuts 4468 excluded [('fixed_5013_0', 2.0), ('fixed_5032_0', 2.0), ('relaxed_5011_1.9', 2.0), ('relaxed_5011_1.9', 5.0), ('relaxed_5011_2.0', 2.0), ('relaxed_5011_2.0', 5.0), ('relaxed_5030_2.0', 5.0), ('strict_5011_1.5', 2.0), ('strict_5011_1.7', 2.0), ('strict_5011_1.9', 2.0), ('strict_5011_2.0', 2.0), ('strict_5030_1.7', 2.0), ('strict_5030_1.9', 2.0), ('strict_5030_2.0', 2.0)]

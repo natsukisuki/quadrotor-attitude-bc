@@ -1,0 +1,9 @@
+pybullet build time: Jan 29 2025 23:17:20
+train: verified 240 episodes, x=(175680, 9), u=(175680, 3), expert clipped frames=7734
+scored new_D100_20261214 176
+scored new_H5-S1_20261214 176
+scored new_D100_20261215 176
+scored new_H5-S1_20261215 176
+scored new_D100_20261216 176
+scored new_H5-S1_20261216 176
+models 14 scores incl. relaxed 2s cuts 2308 excluded [('fixed_5013_0', 2.0), ('fixed_5032_0', 2.0), ('relaxed_5011_1.9', 2.0), ('relaxed_5011_1.9', 5.0), ('relaxed_5011_2.0', 2.0), ('relaxed_5011_2.0', 5.0), ('relaxed_5030_2.0', 5.0), ('strict_5011_1.5', 2.0), ('strict_5011_1.7', 2.0), ('strict_5011_1.9', 2.0), ('strict_5011_2.0', 2.0), ('strict_5030_1.7', 2.0), ('strict_5030_1.9', 2.0), ('strict_5030_2.0', 2.0)]

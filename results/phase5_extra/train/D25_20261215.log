@@ -1,0 +1,174 @@
+pybullet build time: Jan 29 2025 23:17:20
+train25: verified 60 episodes, x=(43920, 9), u=(43920, 3), expert clipped frames=2000
+val: verified 30 episodes, x=(21960, 9), u=(21960, 3), expert clipped frames=937
+{"model": {"history_len": 1, "hidden": [64, 64]}, "contract": {"features": ["roll_rad", "pitch_rad", "yaw_rad", "world_wx_rad_s", "world_wy_rad_s", "world_wz_rad_s", "target_roll_rad", "target_pitch_rad", "target_yaw_rad"], "outputs": ["roll_delta_pwm", "pitch_delta_pwm", "yaw_delta_pwm"], "label": "u", "limit": 3200.0, "hz": 240, "history": "oldest_first_complete_only", "activation": "ReLU", "output": "linear"}, "normalization": {"x": {"mean": [0.005795300048568283, 0.0018288078655474547, 0.0006926992863850683, -0.0034514376390568893, 0.001505948900347839, 0.011305414570309058, 0.005122540866391287, 0.0014617160109965273, 0.0019964408201066574], "std": [0.09057543180651563, 0.08894066335428147, 0.1699839745007016, 0.3896450303122489, 0.39290936525567705, 0.7623148568178134, 0.10582648731195958, 0.10503423045245262, 0.18573531528750423]}, "u": {"mean": [-1.6630384567219871, -1.423344627545378, 1.711063401173164], "std": [525.4698871102172, 499.4374358222264, 798.6559787596134]}}, "training": {"seed": 20261215, "epochs": 600, "batch_size": 1024, "lr": 0.001, "min_lr": 1e-05, "patience": 60, "optimizer": "Adam", "loss": "MSE", "schedule": "CosineAnnealingLR", "threads": 1, "device": "cpu", "dtype": "float32"}, "parameters": 4995, "data_sha256": {"config.json": "6e8f71ea07d176bdd5959848d7cfe408e817049fdf16d00d8de4a02f0fa320e8", "episodes.json": "009256f9d78ce3717f7f73c4bed81e58160d160b2b6023afa4d62c5536d4a230", "runs.jsonl": "9d28829a03f754380cbb8b7f8a22e47930ed5467d22961bcca386f4f59a37862", "index/splits.json": "a0851b91dc0b9038af724587bf8f9d82a08e36be3a07d057e38ce0d332aef5ea"}, "versions": {"python": "3.11.16", "torch": "2.8.0+cpu", "numpy": "2.2.6"}, "train_samples": 43920, "val_samples": 21960, "sampling": {"subset": "train25", "stride": 1, "padding": "first", "passes": 4, "updates_per_validation": 172}}
+  1 train=0.47707570 val=0.51635343 lr=0.0010000 grad_max=0.6534 seconds=0.360 best=1
+  2 train=0.34331664 val=0.40615743 lr=0.0010000 grad_max=0.6349 seconds=0.356 best=2
+  3 train=0.30116647 val=0.37974513 lr=0.0010000 grad_max=0.6995 seconds=0.355 best=3
+  4 train=0.26743069 val=0.35277516 lr=0.0009999 grad_max=0.6768 seconds=0.375 best=4
+  5 train=0.23816708 val=0.32971215 lr=0.0009999 grad_max=0.5998 seconds=0.887 best=5
+  6 train=0.21260343 val=0.30777597 lr=0.0009998 grad_max=0.7814 seconds=0.970 best=6
+  7 train=0.18771939 val=0.29167581 lr=0.0009998 grad_max=0.7471 seconds=0.942 best=7
+  8 train=0.16861570 val=0.27675438 lr=0.0009997 grad_max=0.7280 seconds=0.994 best=8
+  9 train=0.15314828 val=0.26494989 lr=0.0009996 grad_max=0.8198 seconds=0.981 best=9
+ 10 train=0.13613319 val=0.24677719 lr=0.0009995 grad_max=0.8298 seconds=1.013 best=10
+ 11 train=0.12504093 val=0.23309231 lr=0.0009993 grad_max=0.8861 seconds=0.986 best=11
+ 12 train=0.11397935 val=0.22172117 lr=0.0009992 grad_max=0.9175 seconds=1.017 best=12
+ 13 train=0.10714765 val=0.21079026 lr=0.0009990 grad_max=0.8731 seconds=0.993 best=13
+ 14 train=0.09839547 val=0.20075753 lr=0.0009989 grad_max=0.9296 seconds=0.998 best=14
+ 15 train=0.09201355 val=0.19431026 lr=0.0009987 grad_max=1.0014 seconds=0.968 best=15
+ 16 train=0.08669631 val=0.18869418 lr=0.0009985 grad_max=0.9680 seconds=1.003 best=16
+ 17 train=0.08092655 val=0.18315449 lr=0.0009983 grad_max=1.0622 seconds=0.968 best=17
+ 18 train=0.07726239 val=0.17710283 lr=0.0009980 grad_max=0.9168 seconds=0.989 best=18
+ 19 train=0.07313880 val=0.17319475 lr=0.0009978 grad_max=0.8664 seconds=0.983 best=19
+ 20 train=0.06986639 val=0.16685577 lr=0.0009976 grad_max=0.8807 seconds=1.005 best=20
+ 21 train=0.06717885 val=0.16643372 lr=0.0009973 grad_max=0.9136 seconds=0.976 best=21
+ 22 train=0.06490252 val=0.16600972 lr=0.0009970 grad_max=1.1075 seconds=0.958 best=22
+ 23 train=0.06244136 val=0.15872136 lr=0.0009967 grad_max=0.9862 seconds=0.961 best=23
+ 24 train=0.06049862 val=0.15807244 lr=0.0009964 grad_max=1.0746 seconds=0.966 best=24
+ 25 train=0.05907245 val=0.15917297 lr=0.0009961 grad_max=0.8570 seconds=0.975 best=24
+ 26 train=0.05759796 val=0.15480715 lr=0.0009958 grad_max=0.9863 seconds=0.963 best=26
+ 27 train=0.05689448 val=0.15299401 lr=0.0009954 grad_max=0.8974 seconds=0.953 best=27
+ 28 train=0.05487380 val=0.15478055 lr=0.0009951 grad_max=1.0547 seconds=0.968 best=27
+ 29 train=0.05354108 val=0.15082987 lr=0.0009947 grad_max=1.0743 seconds=0.760 best=29
+ 30 train=0.05163472 val=0.15021415 lr=0.0009943 grad_max=1.0060 seconds=0.425 best=30
+ 31 train=0.05123851 val=0.15101624 lr=0.0009939 grad_max=1.0256 seconds=0.422 best=30
+ 32 train=0.04879534 val=0.14935620 lr=0.0009935 grad_max=1.0261 seconds=0.432 best=32
+ 33 train=0.04845160 val=0.14814252 lr=0.0009931 grad_max=0.9060 seconds=0.444 best=33
+ 34 train=0.04667701 val=0.14808697 lr=0.0009926 grad_max=1.0932 seconds=0.464 best=34
+ 35 train=0.04701762 val=0.15001360 lr=0.0009922 grad_max=1.1275 seconds=0.466 best=34
+ 36 train=0.04595481 val=0.14508712 lr=0.0009917 grad_max=1.1157 seconds=0.454 best=36
+ 37 train=0.04419715 val=0.14591077 lr=0.0009912 grad_max=0.8788 seconds=0.438 best=36
+ 38 train=0.04349183 val=0.14487992 lr=0.0009907 grad_max=1.0616 seconds=0.876 best=38
+ 39 train=0.04314883 val=0.14590031 lr=0.0009902 grad_max=0.9581 seconds=0.696 best=38
+ 40 train=0.04159879 val=0.14448403 lr=0.0009897 grad_max=0.9420 seconds=0.430 best=40
+ 41 train=0.04172973 val=0.14306225 lr=0.0009892 grad_max=0.9519 seconds=0.416 best=41
+ 42 train=0.04146468 val=0.14223371 lr=0.0009886 grad_max=1.0561 seconds=0.419 best=42
+ 43 train=0.04046285 val=0.14100431 lr=0.0009881 grad_max=1.1103 seconds=0.422 best=43
+ 44 train=0.03952091 val=0.14096171 lr=0.0009875 grad_max=1.0329 seconds=0.435 best=44
+ 45 train=0.03876792 val=0.14210920 lr=0.0009869 grad_max=0.8534 seconds=0.420 best=44
+ 46 train=0.03789970 val=0.14144269 lr=0.0009863 grad_max=0.9126 seconds=0.433 best=44
+ 47 train=0.03761110 val=0.13953656 lr=0.0009857 grad_max=1.1173 seconds=0.444 best=47
+ 48 train=0.03695747 val=0.13964163 lr=0.0009851 grad_max=1.0364 seconds=0.433 best=47
+ 49 train=0.03641789 val=0.14248297 lr=0.0009844 grad_max=0.9363 seconds=0.427 best=47
+ 50 train=0.03679686 val=0.14397718 lr=0.0009838 grad_max=1.0540 seconds=0.420 best=47
+ 51 train=0.03601504 val=0.14175166 lr=0.0009831 grad_max=1.0788 seconds=0.420 best=47
+ 52 train=0.03621978 val=0.14080533 lr=0.0009825 grad_max=0.8893 seconds=0.436 best=47
+ 53 train=0.03523749 val=0.13990626 lr=0.0009818 grad_max=1.0321 seconds=0.445 best=47
+ 54 train=0.03685880 val=0.14195108 lr=0.0009811 grad_max=0.9859 seconds=0.436 best=47
+ 55 train=0.03555991 val=0.14118078 lr=0.0009803 grad_max=1.0678 seconds=0.408 best=47
+ 56 train=0.03465567 val=0.14049225 lr=0.0009796 grad_max=1.0680 seconds=0.432 best=47
+ 57 train=0.03340915 val=0.13829644 lr=0.0009789 grad_max=0.9608 seconds=0.443 best=57
+ 58 train=0.03283361 val=0.13640407 lr=0.0009781 grad_max=1.0651 seconds=0.439 best=58
+ 59 train=0.03272860 val=0.13784212 lr=0.0009773 grad_max=1.2974 seconds=0.519 best=58
+ 60 train=0.03203778 val=0.13785245 lr=0.0009766 grad_max=1.1733 seconds=0.484 best=58
+ 61 train=0.03224529 val=0.13425022 lr=0.0009758 grad_max=1.0043 seconds=0.440 best=61
+ 62 train=0.03230399 val=0.13826442 lr=0.0009750 grad_max=1.0730 seconds=0.429 best=61
+ 63 train=0.03206518 val=0.13943757 lr=0.0009741 grad_max=0.8923 seconds=0.426 best=61
+ 64 train=0.03094657 val=0.13724679 lr=0.0009733 grad_max=1.2459 seconds=0.414 best=61
+ 65 train=0.03176210 val=0.13533019 lr=0.0009725 grad_max=1.1031 seconds=0.438 best=61
+ 66 train=0.03108238 val=0.13685969 lr=0.0009716 grad_max=0.9000 seconds=0.449 best=61
+ 67 train=0.03041762 val=0.13743421 lr=0.0009707 grad_max=1.0449 seconds=0.434 best=61
+ 68 train=0.03100858 val=0.13733408 lr=0.0009699 grad_max=1.1524 seconds=0.424 best=61
+ 69 train=0.02964349 val=0.13723262 lr=0.0009690 grad_max=0.9976 seconds=0.408 best=61
+ 70 train=0.02948708 val=0.13590783 lr=0.0009680 grad_max=1.0298 seconds=0.424 best=61
+ 71 train=0.02994505 val=0.13803957 lr=0.0009671 grad_max=0.9292 seconds=0.436 best=61
+ 72 train=0.02975180 val=0.13729830 lr=0.0009662 grad_max=1.2222 seconds=0.437 best=61
+ 73 train=0.02955748 val=0.13933060 lr=0.0009652 grad_max=1.0693 seconds=0.440 best=61
+ 74 train=0.02969178 val=0.13694513 lr=0.0009643 grad_max=0.9412 seconds=0.640 best=61
+ 75 train=0.02869463 val=0.13653240 lr=0.0009633 grad_max=0.8772 seconds=0.983 best=61
+ 76 train=0.02863707 val=0.13794628 lr=0.0009623 grad_max=1.0470 seconds=0.900 best=61
+ 77 train=0.02850308 val=0.13598496 lr=0.0009613 grad_max=0.9388 seconds=0.463 best=61
+ 78 train=0.02801761 val=0.13546599 lr=0.0009603 grad_max=0.8538 seconds=0.452 best=61
+ 79 train=0.02780859 val=0.13527708 lr=0.0009593 grad_max=1.0340 seconds=0.424 best=61
+ 80 train=0.02831874 val=0.13905790 lr=0.0009583 grad_max=1.0602 seconds=0.431 best=61
+ 81 train=0.02811680 val=0.13640261 lr=0.0009572 grad_max=1.0283 seconds=0.453 best=61
+ 82 train=0.02709535 val=0.13574523 lr=0.0009561 grad_max=1.1841 seconds=0.445 best=61
+ 83 train=0.02678199 val=0.13589458 lr=0.0009551 grad_max=1.1496 seconds=0.442 best=61
+ 84 train=0.02702230 val=0.13584217 lr=0.0009540 grad_max=1.1302 seconds=0.435 best=61
+ 85 train=0.02683774 val=0.13505296 lr=0.0009529 grad_max=0.9612 seconds=0.440 best=61
+ 86 train=0.02677284 val=0.13588728 lr=0.0009518 grad_max=1.0277 seconds=0.449 best=61
+ 87 train=0.02676493 val=0.13502344 lr=0.0009507 grad_max=0.9841 seconds=0.444 best=61
+ 88 train=0.02606398 val=0.13445371 lr=0.0009495 grad_max=0.9250 seconds=0.430 best=61
+ 89 train=0.02642724 val=0.13546851 lr=0.0009484 grad_max=1.0277 seconds=0.515 best=61
+ 90 train=0.02595859 val=0.13418664 lr=0.0009472 grad_max=0.9299 seconds=0.455 best=90
+ 91 train=0.02602543 val=0.13525887 lr=0.0009460 grad_max=1.0570 seconds=0.459 best=90
+ 92 train=0.02651533 val=0.13506591 lr=0.0009449 grad_max=0.9748 seconds=0.456 best=90
+ 93 train=0.02536415 val=0.13533854 lr=0.0009437 grad_max=1.0320 seconds=0.474 best=90
+ 94 train=0.02573195 val=0.13406867 lr=0.0009425 grad_max=0.8756 seconds=0.733 best=94
+ 95 train=0.02541561 val=0.13462086 lr=0.0009412 grad_max=0.9615 seconds=0.962 best=94
+ 96 train=0.02630248 val=0.13689339 lr=0.0009400 grad_max=1.0677 seconds=0.965 best=94
+ 97 train=0.02474258 val=0.13555078 lr=0.0009388 grad_max=0.9244 seconds=0.993 best=94
+ 98 train=0.02470148 val=0.13286875 lr=0.0009375 grad_max=0.9044 seconds=0.959 best=98
+ 99 train=0.02508029 val=0.13646151 lr=0.0009363 grad_max=1.0064 seconds=0.966 best=98
+100 train=0.02438967 val=0.13544400 lr=0.0009350 grad_max=0.9723 seconds=0.386 best=98
+101 train=0.02411571 val=0.13541511 lr=0.0009337 grad_max=0.9356 seconds=0.481 best=98
+102 train=0.02404975 val=0.13770823 lr=0.0009324 grad_max=1.0473 seconds=0.805 best=98
+103 train=0.02434286 val=0.13641554 lr=0.0009311 grad_max=0.9527 seconds=0.640 best=98
+104 train=0.02470157 val=0.13645492 lr=0.0009297 grad_max=1.2778 seconds=0.409 best=98
+105 train=0.02402691 val=0.13730320 lr=0.0009284 grad_max=1.0479 seconds=0.416 best=98
+106 train=0.02428287 val=0.13670798 lr=0.0009271 grad_max=1.0056 seconds=0.408 best=98
+107 train=0.02335548 val=0.13625237 lr=0.0009257 grad_max=0.8299 seconds=0.397 best=98
+108 train=0.02429224 val=0.13766468 lr=0.0009243 grad_max=0.9148 seconds=0.389 best=98
+109 train=0.02443036 val=0.13856076 lr=0.0009229 grad_max=1.0519 seconds=0.670 best=98
+110 train=0.02355478 val=0.13552438 lr=0.0009215 grad_max=0.9928 seconds=0.513 best=98
+111 train=0.02330814 val=0.13596518 lr=0.0009201 grad_max=1.0472 seconds=0.431 best=98
+112 train=0.02333364 val=0.13649669 lr=0.0009187 grad_max=0.9032 seconds=0.642 best=98
+113 train=0.02240004 val=0.13551342 lr=0.0009173 grad_max=0.9275 seconds=0.408 best=98
+114 train=0.02294996 val=0.13580513 lr=0.0009159 grad_max=1.0935 seconds=0.853 best=98
+115 train=0.02268425 val=0.13754781 lr=0.0009144 grad_max=0.8939 seconds=0.536 best=98
+116 train=0.02277235 val=0.13732873 lr=0.0009129 grad_max=0.8907 seconds=0.412 best=98
+117 train=0.02390927 val=0.13552317 lr=0.0009115 grad_max=1.1243 seconds=0.391 best=98
+118 train=0.02240746 val=0.13561001 lr=0.0009100 grad_max=1.2358 seconds=0.397 best=98
+119 train=0.02236593 val=0.13682549 lr=0.0009085 grad_max=0.9791 seconds=0.380 best=98
+120 train=0.02214725 val=0.13565512 lr=0.0009070 grad_max=0.9986 seconds=0.350 best=98
+121 train=0.02199087 val=0.14095722 lr=0.0009055 grad_max=0.8744 seconds=0.360 best=98
+122 train=0.02188583 val=0.13701519 lr=0.0009039 grad_max=0.8855 seconds=0.373 best=98
+123 train=0.02246318 val=0.13515204 lr=0.0009024 grad_max=0.9749 seconds=0.382 best=98
+124 train=0.02154768 val=0.13688961 lr=0.0009008 grad_max=1.0992 seconds=0.345 best=98
+125 train=0.02184106 val=0.13715923 lr=0.0008993 grad_max=1.0394 seconds=0.336 best=98
+126 train=0.02190715 val=0.13612963 lr=0.0008977 grad_max=1.0202 seconds=0.341 best=98
+127 train=0.02174725 val=0.13581553 lr=0.0008961 grad_max=0.7587 seconds=0.353 best=98
+128 train=0.02208108 val=0.13782087 lr=0.0008945 grad_max=0.9252 seconds=0.359 best=98
+129 train=0.02132141 val=0.13788149 lr=0.0008929 grad_max=1.1074 seconds=0.359 best=98
+130 train=0.02180975 val=0.13757038 lr=0.0008913 grad_max=1.0685 seconds=0.357 best=98
+131 train=0.02092450 val=0.13807073 lr=0.0008897 grad_max=1.1609 seconds=0.344 best=98
+132 train=0.02184775 val=0.13630280 lr=0.0008881 grad_max=1.1256 seconds=0.346 best=98
+133 train=0.02061642 val=0.13730703 lr=0.0008864 grad_max=0.9224 seconds=0.357 best=98
+134 train=0.02070235 val=0.13838303 lr=0.0008847 grad_max=0.8608 seconds=0.357 best=98
+135 train=0.02104414 val=0.13936746 lr=0.0008831 grad_max=0.8477 seconds=0.355 best=98
+136 train=0.02098592 val=0.13978800 lr=0.0008814 grad_max=1.2299 seconds=0.348 best=98
+137 train=0.02033573 val=0.13778464 lr=0.0008797 grad_max=0.9700 seconds=0.335 best=98
+138 train=0.02162887 val=0.13820107 lr=0.0008780 grad_max=1.0596 seconds=0.350 best=98
+139 train=0.02044061 val=0.13798325 lr=0.0008763 grad_max=1.0932 seconds=0.358 best=98
+140 train=0.02057290 val=0.13792248 lr=0.0008746 grad_max=1.0092 seconds=0.394 best=98
+141 train=0.02030786 val=0.13656403 lr=0.0008729 grad_max=1.0172 seconds=0.359 best=98
+142 train=0.02068002 val=0.13749680 lr=0.0008711 grad_max=1.0130 seconds=0.340 best=98
+143 train=0.02067873 val=0.13795108 lr=0.0008694 grad_max=0.9631 seconds=0.336 best=98
+144 train=0.02026568 val=0.13708590 lr=0.0008676 grad_max=1.0697 seconds=0.355 best=98
+145 train=0.02090711 val=0.13931093 lr=0.0008658 grad_max=0.8542 seconds=0.349 best=98
+146 train=0.02018137 val=0.13611344 lr=0.0008641 grad_max=1.0361 seconds=0.358 best=98
+147 train=0.01983109 val=0.13961546 lr=0.0008623 grad_max=0.9465 seconds=0.379 best=98
+148 train=0.01991797 val=0.13719079 lr=0.0008605 grad_max=0.8340 seconds=0.343 best=98
+149 train=0.02003196 val=0.13996336 lr=0.0008587 grad_max=0.8163 seconds=0.352 best=98
+150 train=0.01969824 val=0.13694505 lr=0.0008568 grad_max=0.9860 seconds=0.353 best=98
+151 train=0.02023516 val=0.13983631 lr=0.0008550 grad_max=0.8726 seconds=0.359 best=98
+152 train=0.02054469 val=0.14116824 lr=0.0008532 grad_max=0.8277 seconds=0.364 best=98
+153 train=0.01967091 val=0.13870540 lr=0.0008513 grad_max=0.9363 seconds=0.339 best=98
+154 train=0.01981531 val=0.13810948 lr=0.0008495 grad_max=1.1446 seconds=0.336 best=98
+155 train=0.02022280 val=0.14048237 lr=0.0008476 grad_max=1.1607 seconds=0.348 best=98
+156 train=0.01983035 val=0.13801982 lr=0.0008457 grad_max=0.8491 seconds=0.359 best=98
+157 train=0.01943384 val=0.13996480 lr=0.0008439 grad_max=1.2352 seconds=0.351 best=98
+158 train=0.01914804 val=0.13800846 lr=0.0008420 grad_max=1.0461 seconds=0.355 best=98
+{
+  "epochs": 158,
+  "best_epoch": 98,
+  "best_train": 0.02470148354768753,
+  "best_val": 0.13286875188350677,
+  "loop_seconds": 85.03650944199944,
+  "total_seconds": 86.54319659700013,
+  "checkpoint_sha256": "4d35b12cce6a10a3384975d6649e92f1e13a69311143e2bf9f0ef0b1962e5b27",
+  "reload_val_exact": true,
+  "updates": 27176,
+  "data_epochs": 632
+}

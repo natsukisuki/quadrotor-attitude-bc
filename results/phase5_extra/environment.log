@@ -1,0 +1,15 @@
+2026-12-15T14:45:39+08:00
+PRETTY_NAME="Ubuntu 20.04.6 LTS"
+95a1e879829f3aca39be94d2c9275582b14dddf4
+b439cf2312aa88dde1c32b021ea5fe6cbaf22b56
+No broken requirements found.
+pybullet build time: Jan 29 2025 23:17:20
+3.11.16 (main, Aug 27 2026, 14:44:21) [GCC 14.3.0]
+e712698a05a80728b06572819dcf044596707754 f9b21a897fc500205794bf000281817047386e62aead1c5c10d7916e47c81190
+torch 2.8.0+cpu
+numpy 2.2.6
+gym-pybullet-drones 2.1.0
+pybullet 3.2.7
+scipy 1.17.1
+matplotlib 3.11.2
+PASS archived weights and raw manifests

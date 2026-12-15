@@ -11,7 +11,8 @@ MAX_RPY_DEG = np.array([45., 45., 90.])
 MIN_Z = 0.2
 
 
-def run_episode(episode_id, seed, initial, targets, gui=False, *, controller_factory=Expert, scenario=None):
+def run_episode(episode_id, seed, initial, targets, gui=False, *, controller_factory=Expert, scenario=None,
+                max_rpy_deg=MAX_RPY_DEG):
     env = CtrlAviary(drone_model=DroneModel.CF2X, physics=Physics.PYB,
                      initial_xyzs=np.array([[0., 0., START_Z]]), initial_rpys=initial[None],
                      pyb_freq=HZ, ctrl_freq=HZ, gui=gui, user_debug_gui=False)
@@ -34,7 +35,7 @@ def run_episode(episode_id, seed, initial, targets, gui=False, *, controller_fac
             nxt = obs[0]
             contact = bool(p.getContactPoints(bodyA=drone, physicsClientId=client))
             unsafe = (not np.isfinite(nxt).all() or nxt[2] < MIN_Z
-                      or np.any(np.abs(np.rad2deg(nxt[7:10])) > MAX_RPY_DEG))
+                      or np.any(np.abs(np.rad2deg(nxt[7:10])) > max_rpy_deg))
             records.append(dict(episode_id=episode_id, step=step, time_s=step * DT, dt=DT,
                                 state=state, target=target, next_state=nxt, **action,
                                 rpm=nxt[16:20], env_clip=nxt[16:20] != action["rpm_cmd"],

@@ -1,0 +1,8 @@
+pybullet build time: Jan 29 2025 23:17:20
+new_D100_20261214 cases 160 frames 132234 exact archive matches 0 max batch diff 0.011311149331191928
+new_H5-S1_20261214 cases 160 frames 131603 exact archive matches 0 max batch diff 0.013393536655769367
+new_D100_20261215 cases 160 frames 132234 exact archive matches 0 max batch diff 0.015901866842341406
+new_H5-S1_20261215 cases 160 frames 129583 exact archive matches 0 max batch diff 0.009664142321526015
+new_D100_20261216 cases 160 frames 132232 exact archive matches 0 max batch diff 0.010222628684232404
+new_H5-S1_20261216 cases 160 frames 131604 exact archive matches 0 max batch diff 0.011737092193015997
+PASS total cases,frames [   960 789490]

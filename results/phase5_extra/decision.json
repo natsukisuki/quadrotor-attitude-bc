@@ -1,0 +1,16 @@
+{
+  "groups": {
+    "D100": {
+      "median": 0.19972461627611326,
+      "positive": 3,
+      "stable": 3
+    },
+    "H5-S1": {
+      "median": 0.19972246733557053,
+      "positive": 3,
+      "stable": 3
+    }
+  },
+  "extend": true,
+  "rule_hash": "d97e8fc791263ca1fe71e4025bf4aead7f50d39f1425a193bfaba61a2a9ca6c6"
+}

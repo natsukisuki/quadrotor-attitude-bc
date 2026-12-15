@@ -1,0 +1,17 @@
+pybullet build time: Jan 29 2025 23:17:20
+new_D25_20261214 cases 72 frames 54795 exact archive matches 0 max batch diff 0.01714682358715436
+new_D50_20261214 cases 72 frames 54795 exact archive matches 0 max batch diff 0.018126673953702266
+new_H5-S5_20261214 cases 72 frames 54795 exact archive matches 0 max batch diff 0.007950933421170703
+new_H5-S10_20261214 cases 72 frames 54795 exact archive matches 0 max batch diff 0.012927495514759357
+new_H5-Repeat_20261214 cases 72 frames 54795 exact archive matches 0 max batch diff 0.006909739758803823
+new_D25_20261215 cases 72 frames 54796 exact archive matches 0 max batch diff 0.009139892335042532
+new_D50_20261215 cases 72 frames 54796 exact archive matches 0 max batch diff 0.01208444930261976
+new_H5-S5_20261215 cases 72 frames 54795 exact archive matches 0 max batch diff 0.007406673097619887
+new_H5-S10_20261215 cases 72 frames 54795 exact archive matches 0 max batch diff 0.015945834829835803
+new_H5-Repeat_20261215 cases 72 frames 54795 exact archive matches 0 max batch diff 0.018173562105403107
+new_D25_20261216 cases 72 frames 54796 exact archive matches 0 max batch diff 0.007378558916315114
+new_D50_20261216 cases 72 frames 54795 exact archive matches 0 max batch diff 0.008968927216528755
+new_H5-S5_20261216 cases 72 frames 54795 exact archive matches 0 max batch diff 0.011933072782539966
+new_H5-S10_20261216 cases 72 frames 54796 exact archive matches 0 max batch diff 0.017794946228150366
+new_H5-Repeat_20261216 cases 72 frames 54795 exact archive matches 0 max batch diff 0.008949804587246035
+PASS total cases,frames [  1080 821929]

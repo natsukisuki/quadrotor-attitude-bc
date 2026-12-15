@@ -1,0 +1,23 @@
+{
+  "name": "new_H5-S5_20261214",
+  "protocol": "3cf02f01c129ef1f9cff6d2eecac6fe97c7db84d605eb30c3ce90e41f0665ad2",
+  "weight": "checkpoints/phase5_extra/H5-S5_20261214/best.pt",
+  "sha256": "cabae7ea7d766e160cdfc2595b26aa8727d79d7226dcf4e2623aab401556c66b",
+  "offline": {
+    "rmse": 94.089394066393,
+    "mae": 47.8753197286221,
+    "peak": 2400.9781334146937,
+    "rmse_roll": 105.91902491893231,
+    "rmse_pitch": 88.65305434603414,
+    "rmse_yaw": 86.48837114135425,
+    "mae_roll": 50.25833155057559,
+    "mae_pitch": 45.205296418162575,
+    "mae_yaw": 48.16233121712812,
+    "peak_roll": 2400.9781334146937,
+    "peak_pitch": 2199.4287866562245,
+    "peak_yaw": 1560.2538145429362,
+    "initial_rmse": 292.392756251723,
+    "pitch194": 264.6073302567983,
+    "expert194": -1883.0166161190646
+  }
+}

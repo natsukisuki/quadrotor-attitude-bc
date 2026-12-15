@@ -1,0 +1,10 @@
+pybullet build time: Jan 29 2025 23:17:20
+train: verified 240 episodes, x=(175680, 9), u=(175680, 3), expert clipped frames=7734
+scored PID 176
+scored RatePID 20
+scored old_D100_20261214 176
+scored old_H5-S1_20261214 176
+scored old_D100_20261215 176
+scored old_H5-S1_20261215 176
+scored old_D100_20261216 176
+scored old_H5-S1_20261216 176

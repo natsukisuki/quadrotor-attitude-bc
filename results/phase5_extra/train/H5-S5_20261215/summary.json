@@ -1,0 +1,12 @@
+{
+  "epochs": 600,
+  "best_epoch": 557,
+  "best_train": 0.018498843535780907,
+  "best_val": 0.03898023068904877,
+  "loop_seconds": 304.5748949539993,
+  "total_seconds": 308.3698249379995,
+  "checkpoint_sha256": "82abfe6bac7f7cb21cf42db8ff823626b177f9d95005fb478fc0558c2645ce7d",
+  "reload_val_exact": true,
+  "updates": 103200,
+  "data_epochs": 600
+}

@@ -2,7 +2,7 @@
 
 > 项目名称：基于行为克隆的四旋翼无人机姿态控制与闭环性能研究  
 > 版本：v2.0，2026-12-14  
-> 状态：第一阶段已通过验收，详见[第一阶段验收记录](docs/phase1/PHASE1_STATUS.md)。[第二阶段](docs/phase2/PHASE2_STATUS.md)已通过验收，[第三阶段](docs/phase3/PHASE3_STATUS.md)已完成 MLP 离线训练与验收，[第四阶段](docs/phase4/PHASE4_STATUS.md)闭环实验流程已完成，控制性能部分通过，[第五阶段](docs/phase5/PHASE5_STATUS.md)已完成消融与泛化实验，第六阶段尚未开始。
+> 状态：第一阶段已通过验收，详见[第一阶段验收记录](docs/phase1/PHASE1_STATUS.md)。[第二阶段](docs/phase2/PHASE2_STATUS.md)已通过验收，[第三阶段](docs/phase3/PHASE3_STATUS.md)已完成 MLP 离线训练与验收，[第四阶段](docs/phase4/PHASE4_STATUS.md)闭环实验流程已完成，控制性能部分通过，[第五阶段](docs/phase5/PHASE5_STATUS.md)及[补充实验](docs/phase5_extra/PHASE5_EXTRA_STATUS.md)已完成，第六阶段继续暂缓。
 > 用途：作为后续各阶段开发、实验与验收的统一规范。不得将本计划中的预期结果当成真实实验结果。
 
 ## 1. 课程要求与项目目标
@@ -175,7 +175,8 @@ E01–E05 优先完成；E06 作为高分重点按时间选择代表性工况；
 │   ├── phase2/
 │   ├── phase3/
 │   ├── phase4/
-│   └── phase5/
+│   ├── phase5/
+│   └── phase5_extra/
 ├── docs/
 │   ├── phase1/
 │   │   ├── PHASE1_ENVIRONMENT.md
@@ -185,7 +186,8 @@ E01–E05 优先完成；E06 作为高分重点按时间选择代表性工况；
 │   ├── phase2/             # 阶段报告和数据说明
 │   ├── phase3/             # 离线训练和验收报告
 │   ├── phase4/             # 闭环仿真和验收报告
-│   └── phase5/             # 消融、泛化和验收报告
+│   ├── phase5/             # 消融、泛化和验收报告
+│   └── phase5_extra/       # 预算与控制边界补充实验
 └── .venv/                  # 本地虚拟环境
 ```
 
@@ -263,3 +265,9 @@ E01–E05 优先完成；E06 作为高分重点按时间选择代表性工况；
 - E03 采用嵌套的 D25、D50、D100，分组拟合标准化参数。E04 复用 D100 为 H1，固定五帧比较间隔 1、5、10，另以五次重复当前帧作为同参数量对照。各组 3 个训练种子。
 - E05、E06 已完成大初始姿态、超范围幅值和频率、长保持、外力矩、惯量、观测噪声实验。固定基准和新工况分开报告，保留提前终止与性能未达标记录。详见[消融报告](docs/phase5/PHASE5_ABLATION.md)、[泛化报告](docs/phase5/PHASE5_GENERALIZATION.md)和[验收记录](docs/phase5/PHASE5_STATUS.md)。
 - 下一阶段保留可选轻量 LSTM，最终阶段整理实验报告、代码和答辩材料。本轮止于第五阶段。
+
+## 10. 第五阶段补充实验（2026-12-15，已完成）
+
+在原有 240 Hz 物理和控制频率下，使用原数据划分和模型定义。首先对 D100、H5-S1 做三种子独立扩训，两组验证改善及收敛均满足事前门槛，随后对其余五组扩训。600 验证周期是上限，保持原始 240 周期模型与第 211 轮主基准。旧工况用作固定复测，不再作为未知测试。
+
+另外分别评估了大阶跃时间、正弦频率、两个终止模式下的脉冲恢复及四种噪声来源。75° 仅用于诊断，速率反馈 PID 仅作辅助对照。原始判据及正式结果未调整。详见[补充验收](docs/phase5_extra/PHASE5_EXTRA_STATUS.md)、[训练比较](docs/phase5_extra/PHASE5_EXTRA_TRAINING.md)和[鲁棒性报告](docs/phase5_extra/PHASE5_EXTRA_ROBUSTNESS.md)。第六阶段轻量 LSTM 暂缓，第七阶段仍为成果整理。

@@ -1,0 +1,275 @@
+pybullet build time: Jan 29 2025 23:17:20
+200 world-frame Jacobian probes, worst rad/s 4.575122503069906e-10
+.[INFO] BaseAviary.__init__() loaded parameters from the drone's .urdf:
+[INFO] m 0.027000, L 0.039700,
+[INFO] ixx 0.000014, iyy 0.000014, izz 0.000022,
+[INFO] kf 3.160000e-10, km 7.940000e-12,
+[INFO] t2w 2.250000, max_speed_kmh 30.000000,
+[INFO] gnd_eff_coeff 11.368590, prop_radius 0.023135,
+[INFO] drag_xy_coeff 0.000001, drag_z_coeff 0.000001,
+[INFO] dw_coeff_1 2267.180000, dw_coeff_2 0.160000, dw_coeff_3 -0.110000
+[INFO] BaseAviary.__init__() loaded parameters from the drone's .urdf:
+[INFO] m 0.027000, L 0.039700,
+[INFO] ixx 0.000014, iyy 0.000014, izz 0.000022,
+[INFO] kf 3.160000e-10, km 7.940000e-12,
+[INFO] t2w 2.250000, max_speed_kmh 30.000000,
+[INFO] gnd_eff_coeff 11.368590, prop_radius 0.023135,
+[INFO] drag_xy_coeff 0.000001, drag_z_coeff 0.000001,
+[INFO] dw_coeff_1 2267.180000, dw_coeff_2 0.160000, dw_coeff_3 -0.110000
+N0 0 PID and rate RMSE 3.9500688338226517 3.9503659130726234 tail peaks 0.4417869793388042 0.4436666367679153 rate vs finite difference RMS rad/s 0.000865576879855646
+[INFO] BaseAviary.__init__() loaded parameters from the drone's .urdf:
+[INFO] m 0.027000, L 0.039700,
+[INFO] ixx 0.000014, iyy 0.000014, izz 0.000022,
+[INFO] kf 3.160000e-10, km 7.940000e-12,
+[INFO] t2w 2.250000, max_speed_kmh 30.000000,
+[INFO] gnd_eff_coeff 11.368590, prop_radius 0.023135,
+[INFO] drag_xy_coeff 0.000001, drag_z_coeff 0.000001,
+[INFO] dw_coeff_1 2267.180000, dw_coeff_2 0.160000, dw_coeff_3 -0.110000
+[INFO] BaseAviary.__init__() loaded parameters from the drone's .urdf:
+[INFO] m 0.027000, L 0.039700,
+[INFO] ixx 0.000014, iyy 0.000014, izz 0.000022,
+[INFO] kf 3.160000e-10, km 7.940000e-12,
+[INFO] t2w 2.250000, max_speed_kmh 30.000000,
+[INFO] gnd_eff_coeff 11.368590, prop_radius 0.023135,
+[INFO] drag_xy_coeff 0.000001, drag_z_coeff 0.000001,
+[INFO] dw_coeff_1 2267.180000, dw_coeff_2 0.160000, dw_coeff_3 -0.110000
+N0 1 PID and rate RMSE 3.888265676100613 3.8883012386303424 tail peaks 0.3674994108161302 0.36941502221524575 rate vs finite difference RMS rad/s 0.0009154866081361472
+.[INFO] BaseAviary.__init__() loaded parameters from the drone's .urdf:
+[INFO] m 0.027000, L 0.039700,
+[INFO] ixx 0.000014, iyy 0.000014, izz 0.000022,
+[INFO] kf 3.160000e-10, km 7.940000e-12,
+[INFO] t2w 2.250000, max_speed_kmh 30.000000,
+[INFO] gnd_eff_coeff 11.368590, prop_radius 0.023135,
+[INFO] drag_xy_coeff 0.000001, drag_z_coeff 0.000001,
+[INFO] dw_coeff_1 2267.180000, dw_coeff_2 0.160000, dw_coeff_3 -0.110000
+[INFO] BaseAviary.__init__() loaded parameters from the drone's .urdf:
+[INFO] m 0.027000, L 0.039700,
+[INFO] ixx 0.000014, iyy 0.000014, izz 0.000022,
+[INFO] kf 3.160000e-10, km 7.940000e-12,
+[INFO] t2w 2.250000, max_speed_kmh 30.000000,
+[INFO] gnd_eff_coeff 11.368590, prop_radius 0.023135,
+[INFO] drag_xy_coeff 0.000001, drag_z_coeff 0.000001,
+[INFO] dw_coeff_1 2267.180000, dw_coeff_2 0.160000, dw_coeff_3 -0.110000
+[INFO] BaseAviary.__init__() loaded parameters from the drone's .urdf:
+[INFO] m 0.027000, L 0.039700,
+[INFO] ixx 0.000014, iyy 0.000014, izz 0.000022,
+[INFO] kf 3.160000e-10, km 7.940000e-12,
+[INFO] t2w 2.250000, max_speed_kmh 30.000000,
+[INFO] gnd_eff_coeff 11.368590, prop_radius 0.023135,
+[INFO] drag_xy_coeff 0.000001, drag_z_coeff 0.000001,
+[INFO] dw_coeff_1 2267.180000, dw_coeff_2 0.160000, dw_coeff_3 -0.110000
+[INFO] BaseAviary.__init__() loaded parameters from the drone's .urdf:
+[INFO] m 0.027000, L 0.039700,
+[INFO] ixx 0.000014, iyy 0.000014, izz 0.000022,
+[INFO] kf 3.160000e-10, km 7.940000e-12,
+[INFO] t2w 2.250000, max_speed_kmh 30.000000,
+[INFO] gnd_eff_coeff 11.368590, prop_radius 0.023135,
+[INFO] drag_xy_coeff 0.000001, drag_z_coeff 0.000001,
+[INFO] dw_coeff_1 2267.180000, dw_coeff_2 0.160000, dw_coeff_3 -0.110000
+[INFO] BaseAviary.__init__() loaded parameters from the drone's .urdf:
+[INFO] m 0.027000, L 0.039700,
+[INFO] ixx 0.000014, iyy 0.000014, izz 0.000022,
+[INFO] kf 3.160000e-10, km 7.940000e-12,
+[INFO] t2w 2.250000, max_speed_kmh 30.000000,
+[INFO] gnd_eff_coeff 11.368590, prop_radius 0.023135,
+[INFO] drag_xy_coeff 0.000001, drag_z_coeff 0.000001,
+[INFO] dw_coeff_1 2267.180000, dw_coeff_2 0.160000, dw_coeff_3 -0.110000
+[INFO] BaseAviary.__init__() loaded parameters from the drone's .urdf:
+[INFO] m 0.027000, L 0.039700,
+[INFO] ixx 0.000014, iyy 0.000014, izz 0.000022,
+[INFO] kf 3.160000e-10, km 7.940000e-12,
+[INFO] t2w 2.250000, max_speed_kmh 30.000000,
+[INFO] gnd_eff_coeff 11.368590, prop_radius 0.023135,
+[INFO] drag_xy_coeff 0.000001, drag_z_coeff 0.000001,
+[INFO] dw_coeff_1 2267.180000, dw_coeff_2 0.160000, dw_coeff_3 -0.110000
+[INFO] BaseAviary.__init__() loaded parameters from the drone's .urdf:
+[INFO] m 0.027000, L 0.039700,
+[INFO] ixx 0.000014, iyy 0.000014, izz 0.000022,
+[INFO] kf 3.160000e-10, km 7.940000e-12,
+[INFO] t2w 2.250000, max_speed_kmh 30.000000,
+[INFO] gnd_eff_coeff 11.368590, prop_radius 0.023135,
+[INFO] drag_xy_coeff 0.000001, drag_z_coeff 0.000001,
+[INFO] dw_coeff_1 2267.180000, dw_coeff_2 0.160000, dw_coeff_3 -0.110000
+[INFO] BaseAviary.__init__() loaded parameters from the drone's .urdf:
+[INFO] m 0.027000, L 0.039700,
+[INFO] ixx 0.000014, iyy 0.000014, izz 0.000022,
+[INFO] kf 3.160000e-10, km 7.940000e-12,
+[INFO] t2w 2.250000, max_speed_kmh 30.000000,
+[INFO] gnd_eff_coeff 11.368590, prop_radius 0.023135,
+[INFO] drag_xy_coeff 0.000001, drag_z_coeff 0.000001,
+[INFO] dw_coeff_1 2267.180000, dw_coeff_2 0.160000, dw_coeff_3 -0.110000
+.[INFO] BaseAviary.__init__() loaded parameters from the drone's .urdf:
+[INFO] m 0.027000, L 0.039700,
+[INFO] ixx 0.000014, iyy 0.000014, izz 0.000022,
+[INFO] kf 3.160000e-10, km 7.940000e-12,
+[INFO] t2w 2.250000, max_speed_kmh 30.000000,
+[INFO] gnd_eff_coeff 11.368590, prop_radius 0.023135,
+[INFO] drag_xy_coeff 0.000001, drag_z_coeff 0.000001,
+[INFO] dw_coeff_1 2267.180000, dw_coeff_2 0.160000, dw_coeff_3 -0.110000
+[INFO] BaseAviary.__init__() loaded parameters from the drone's .urdf:
+[INFO] m 0.027000, L 0.039700,
+[INFO] ixx 0.000014, iyy 0.000014, izz 0.000022,
+[INFO] kf 3.160000e-10, km 7.940000e-12,
+[INFO] t2w 2.250000, max_speed_kmh 30.000000,
+[INFO] gnd_eff_coeff 11.368590, prop_radius 0.023135,
+[INFO] drag_xy_coeff 0.000001, drag_z_coeff 0.000001,
+[INFO] dw_coeff_1 2267.180000, dw_coeff_2 0.160000, dw_coeff_3 -0.110000
+F[INFO] BaseAviary.__init__() loaded parameters from the drone's .urdf:
+[INFO] m 0.027000, L 0.039700,
+[INFO] ixx 0.000014, iyy 0.000014, izz 0.000022,
+[INFO] kf 3.160000e-10, km 7.940000e-12,
+[INFO] t2w 2.250000, max_speed_kmh 30.000000,
+[INFO] gnd_eff_coeff 11.368590, prop_radius 0.023135,
+[INFO] drag_xy_coeff 0.000001, drag_z_coeff 0.000001,
+[INFO] dw_coeff_1 2267.180000, dw_coeff_2 0.160000, dw_coeff_3 -0.110000
+F[INFO] BaseAviary.__init__() loaded parameters from the drone's .urdf:
+[INFO] m 0.027000, L 0.039700,
+[INFO] ixx 0.000014, iyy 0.000014, izz 0.000022,
+[INFO] kf 3.160000e-10, km 7.940000e-12,
+[INFO] t2w 2.250000, max_speed_kmh 30.000000,
+[INFO] gnd_eff_coeff 11.368590, prop_radius 0.023135,
+[INFO] drag_xy_coeff 0.000001, drag_z_coeff 0.000001,
+[INFO] dw_coeff_1 2267.180000, dw_coeff_2 0.160000, dw_coeff_3 -0.110000
+F.
+=================================== FAILURES ===================================
+________________________ test_strict_and_relaxed_prefix ________________________
+
+    def test_strict_and_relaxed_prefix():
+        specs=[s for s in read_plan()["cases"] if s["suite"] in ("strict","relaxed")
+               and s["setting"]==2 and s["variant"]==0]
+        d={s["suite"]:simulate(s)[0] for s in specs}
+        a,b=d["strict"],d["relaxed"]
+        assert a["unsafe"][-1] and not b["unsafe"].any()
+        assert len(b["state"])==1200
+        np.testing.assert_array_equal(a["next_state"],b["next_state"][:len(a["state"])])
+        from attitude_learning.extra_metrics import evaluate
+        ranges=([-1,-1,-1],[1,1,1])
+>       rows=list(evaluate("PID",specs[-1],b,ranges))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+/home/yanzu/桌面/创新实践大类/tests/test_extra.py:75: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+attitude_learning/extra_metrics.py:56: in evaluate
+    end_early=int(n<limit),**angular_diagnostics(d,ranges))
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+d = {'episode_id': array([5011, 5011, 5011, 5011, 5011, 5011, 5011, 5011, 5011, 5011, 5011,
+       5011, 5011, 5011, 5011,...00416667, 0.00416667, 0.00416667, 0.00416667,
+       0.00416667, 0.00416667, 0.00416667, 0.00416667, 0.00416667]), ...}
+ranges = ([-1, -1, -1], [1, 1, 1])
+
+    def angular_diagnostics(d, ranges):
+        state = d["next_state"]
+        q = Rotation.from_quat(state[:,3:7])
+        rel = Rotation.from_euler("xyz", d["target"]).inv() * q
+        geodesic = np.rad2deg(rel.magnitude())
+        tilt = np.rad2deg(np.arccos(np.clip(q.as_matrix()[:,2,2],-1,1)))
+        angles = state[:,7:10]
+        deg = np.abs(np.rad2deg(angles))
+>       outside = ((angles<ranges[0]-1e-10)|(angles>ranges[1]+1e-10)).any(1)
+                           ^^^^^^^^^^^^^^^
+E       TypeError: unsupported operand type(s) for -: 'list' and 'float'
+
+attitude_learning/extra_metrics.py:18: TypeError
+_____________________________ test_pulse_censoring _____________________________
+
+    def test_pulse_censoring():
+        from attitude_learning.extra_metrics import evaluate
+        s=next(s for s in read_plan()["cases"] if s["suite"]=="relaxed" and s["setting"]==.35)
+        d,_=simulate(s)
+        # Deliberate synthetic truncation well after leveling, never saved as a simulation.
+        d={k:a[:800].copy() for k,a in d.items()}
+        d["unsafe"][-1]=True
+        d["next_state"][-1,2]=.19
+>       a,b=evaluate("PID",s,d,([-1,-1,-1],[1,1,1]))
+        ^^^
+
+/home/yanzu/桌面/创新实践大类/tests/test_extra.py:90: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+attitude_learning/extra_metrics.py:56: in evaluate
+    end_early=int(n<limit),**angular_diagnostics(d,ranges))
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+d = {'episode_id': array([5011, 5011, 5011, 5011, 5011, 5011, 5011, 5011, 5011, 5011, 5011,
+       5011, 5011, 5011, 5011,...00416667, 0.00416667, 0.00416667, 0.00416667,
+       0.00416667, 0.00416667, 0.00416667, 0.00416667, 0.00416667]), ...}
+ranges = ([-1, -1, -1], [1, 1, 1])
+
+    def angular_diagnostics(d, ranges):
+        state = d["next_state"]
+        q = Rotation.from_quat(state[:,3:7])
+        rel = Rotation.from_euler("xyz", d["target"]).inv() * q
+        geodesic = np.rad2deg(rel.magnitude())
+        tilt = np.rad2deg(np.arccos(np.clip(q.as_matrix()[:,2,2],-1,1)))
+        angles = state[:,7:10]
+        deg = np.abs(np.rad2deg(angles))
+>       outside = ((angles<ranges[0]-1e-10)|(angles>ranges[1]+1e-10)).any(1)
+                           ^^^^^^^^^^^^^^^
+E       TypeError: unsupported operand type(s) for -: 'list' and 'float'
+
+attitude_learning/extra_metrics.py:18: TypeError
+______________________________ test_window_stats _______________________________
+
+    def test_window_stats():
+        from attitude_learning.extra_metrics import evaluate
+        s=next(s for s in read_plan()["cases"] if s["suite"]=="step")
+        d,_=simulate(s)
+>       r,=evaluate("PID",s,d,([-1,-1,-1],[1,1,1]))
+        ^^
+
+/home/yanzu/桌面/创新实践大类/tests/test_extra.py:99: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+attitude_learning/extra_metrics.py:56: in evaluate
+    end_early=int(n<limit),**angular_diagnostics(d,ranges))
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+d = {'episode_id': array([5005, 5005, 5005, 5005, 5005, 5005, 5005, 5005, 5005, 5005, 5005,
+       5005, 5005, 5005, 5005,...00416667, 0.00416667, 0.00416667, 0.00416667,
+       0.00416667, 0.00416667, 0.00416667, 0.00416667, 0.00416667]), ...}
+ranges = ([-1, -1, -1], [1, 1, 1])
+
+    def angular_diagnostics(d, ranges):
+        state = d["next_state"]
+        q = Rotation.from_quat(state[:,3:7])
+        rel = Rotation.from_euler("xyz", d["target"]).inv() * q
+        geodesic = np.rad2deg(rel.magnitude())
+        tilt = np.rad2deg(np.arccos(np.clip(q.as_matrix()[:,2,2],-1,1)))
+        angles = state[:,7:10]
+        deg = np.abs(np.rad2deg(angles))
+>       outside = ((angles<ranges[0]-1e-10)|(angles>ranges[1]+1e-10)).any(1)
+                           ^^^^^^^^^^^^^^^
+E       TypeError: unsupported operand type(s) for -: 'list' and 'float'
+
+attitude_learning/extra_metrics.py:18: TypeError
+=============================== warnings summary ===============================
+../../home/yanzu/桌面/创新实践大类/gym-pybullet-drones/gym_pybullet_drones/control/BaseControl.py:4
+  /home/yanzu/桌面/创新实践大类/gym-pybullet-drones/gym_pybullet_drones/control/BaseControl.py:4: DeprecationWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html
+    import pkg_resources
+
+test_extra.py::test_clean
+test_extra.py::test_direct_noise_controls
+test_extra.py::test_direct_noise_controls
+test_extra.py::test_strict_and_relaxed_prefix
+test_extra.py::test_pulse_censoring
+test_extra.py::test_window_stats
+  /tmp/tmp.1eSh9wHd17/.venv/lib/python3.11/site-packages/gymnasium/spaces/box.py:236: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+    gym.logger.warn(
+
+test_extra.py::test_clean
+test_extra.py::test_direct_noise_controls
+test_extra.py::test_direct_noise_controls
+test_extra.py::test_strict_and_relaxed_prefix
+test_extra.py::test_pulse_censoring
+test_extra.py::test_window_stats
+  /tmp/tmp.1eSh9wHd17/.venv/lib/python3.11/site-packages/gymnasium/spaces/box.py:306: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+    gym.logger.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED ../../home/yanzu/桌面/创新实践大类/tests/test_extra.py::test_strict_and_relaxed_prefix
+FAILED ../../home/yanzu/桌面/创新实践大类/tests/test_extra.py::test_pulse_censoring
+FAILED ../../home/yanzu/桌面/创新实践大类/tests/test_extra.py::test_window_stats
+3 failed, 4 passed, 13 warnings in 8.62s

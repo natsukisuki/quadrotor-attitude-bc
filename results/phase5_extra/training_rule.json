@@ -1,0 +1,30 @@
+{
+  "groups": [
+    "D100",
+    "H5-S1"
+  ],
+  "seeds": [
+    20261214,
+    20261215,
+    20261216
+  ],
+  "training": {
+    "epochs": 600,
+    "batch_size": 1024,
+    "lr": 0.001,
+    "min_lr": 1e-05,
+    "patience": 60,
+    "optimizer": "Adam",
+    "loss": "MSE",
+    "schedule": "CosineAnnealingLR",
+    "threads": 1,
+    "device": "cpu",
+    "dtype": "float32"
+  },
+  "per_check": 172,
+  "max_updates": 103200,
+  "threshold": 0.1,
+  "window": 60,
+  "plateau": 0.01,
+  "require": "both groups, each median gain >= threshold, >=2 positive and >=2 plateau"
+}

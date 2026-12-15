@@ -4,5 +4,6 @@
 /.vscode/
 /datasets/**/ep_*.npz
 /results/phase5/runs/*/*.npz
+/results/phase5_extra/runs/*/*.npz
 __pycache__/
 *.py[cod]

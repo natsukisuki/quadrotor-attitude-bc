@@ -32,11 +32,16 @@ def score(model, x, y):
     return nn.functional.mse_loss(model(x), y).item()
 
 
-def train(root, output, checkpoint, history_len, *, subset="train", stride=None, seed=None):
+def train(root, output, checkpoint, history_len, *, subset="train", stride=None, seed=None,
+          epochs=None, patience=None):
     start = perf_counter()
     output.mkdir(parents=True)
     checkpoint.mkdir(parents=True)
     p = dict(PARAMS, seed=PARAMS["seed"] if seed is None else seed)
+    if epochs is not None:
+        p["epochs"] = epochs
+    if patience is not None:
+        p["patience"] = patience
     torch.set_num_threads(p["threads"])
     torch.use_deterministic_algorithms(True)
     random.seed(p["seed"])
