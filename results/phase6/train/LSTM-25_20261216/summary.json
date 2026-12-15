@@ -1,0 +1,16 @@
+{
+  "epochs": 600,
+  "best_epoch": 557,
+  "best_val": 0.009236925281584263,
+  "best_train": 0.004253794439136982,
+  "final_train": 0.00421513058245182,
+  "final_val": 0.009270376525819302,
+  "updates": 103200,
+  "early_stop": false,
+  "parameters": 5603,
+  "loop_seconds": 4786.440040735,
+  "total_seconds": 4792.421202594,
+  "checkpoint_sha256": "a1fbc1a1629466b46d7662e556639e82bb5c2a1f542a3258171257d86b300221",
+  "bytes": 30705,
+  "reload_val_exact": true
+}

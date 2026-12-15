@@ -1,0 +1,7 @@
+{
+  "name": "LSTM-10_20261214",
+  "weight": "checkpoints/phase6/LSTM-10_20261214/best.pt",
+  "sha256": "3a7e5843768a9718c528aa7386ec65abe5ac6d2407d52eedd3c7721f121b470d",
+  "protocol": "3cf02f01c129ef1f9cff6d2eecac6fe97c7db84d605eb30c3ce90e41f0665ad2",
+  "epoch": 508
+}

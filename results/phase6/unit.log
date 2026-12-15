@@ -1,0 +1,8 @@
+......                                                                   [100%]
+=============================== warnings summary ===============================
+gym-pybullet-drones/gym_pybullet_drones/control/BaseControl.py:4
+  /home/yanzu/桌面/创新实践大类/gym-pybullet-drones/gym_pybullet_drones/control/BaseControl.py:4: DeprecationWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html
+    import pkg_resources
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+6 passed, 1 warning in 2.30s

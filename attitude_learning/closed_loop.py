@@ -68,15 +68,24 @@ def stop_reason(log, steps):
     return ",".join(events)
 
 
-def run(output, mode, controller, episode, gui):
+def run(output, mode, controller, episode, gui, lstm_checkpoint=None):
     torch.set_num_threads(1)
-    digest = sha256(WEIGHTS)
-    net = Predictor(WEIGHTS)
+    if controller == "lstm":
+        from .lstm import DEFAULT, LSTMPredictor
+        from .phase5_scenarios import History
+        checkpoint = lstm_checkpoint or DEFAULT
+        net = LSTMPredictor(checkpoint)
+    else:
+        checkpoint = WEIGHTS
+        net = Predictor(checkpoint)
+    digest = sha256(checkpoint)
     net.model.requires_grad_(False)
     data = json.loads((FORMAL / "config.json").read_text())
-    if (digest != json.loads(Path("results/phase3/train/summary.json").read_text())["checkpoint_sha256"]
-            or net.config["best_epoch"] != 211 or net.width != 9
-            or net.config["data_sha256"] != fingerprint(FORMAL)
+    if controller != "lstm" and (
+            digest != json.loads(Path("results/phase3/train/summary.json").read_text())["checkpoint_sha256"]
+            or net.config["best_epoch"] != 211 or net.width != 9):
+        raise ValueError("Unexpected phase-3 checkpoint")
+    if (net.config["data_sha256"] != fingerprint(FORMAL)
             or upstream_commit() != data["upstream"] or data["command_limit"] != LIMIT
             or data["physics_hz"] != HZ or data["control_hz"] != HZ or data["start_z_m"] != START_Z):
         raise ValueError("Incompatible phase-2 data, simulator or checkpoint")
@@ -87,8 +96,10 @@ def run(output, mode, controller, episode, gui):
     controllers = {"smoke": ["mlp"], "formal": ["pid", "mlp"], "demo": [controller]}[mode]
     output.mkdir(parents=True)
     files = ["closed_loop", "flight", "models", "commands", "pid_controller"]
+    if controller == "lstm":
+        files.extend(["lstm", "phase5_scenarios"])
     write_json(output / "config.json", dict(mode=mode, gui=gui, controllers=controllers, cases=specs,
-               rules=RULES, phase2=data, checkpoint=str(WEIGHTS), sha256=digest, epoch=net.config["best_epoch"],
+               rules=RULES, phase2=data, checkpoint=str(checkpoint), sha256=digest, epoch=net.config["best_epoch"],
                manifests=net.config["data_sha256"], threads=torch.get_num_threads(),
                code_sha256={k: sha256(Path(__file__).with_name(k+".py")) for k in files}))
     print(mode, controllers, "gui", gui, "checkpoint", digest, "rules", RULES)
@@ -97,6 +108,8 @@ def run(output, mode, controller, episode, gui):
             eid = spec["id"]
             for name in controllers:
                 factory = Expert if name == "pid" else lambda s: NeuralControl(net, s)
+                if name == "lstm":
+                    factory = lambda s: NeuralControl(History(net), s)
                 log = run_episode(eid, spec["seed"], *reference(spec), gui=gui, controller_factory=factory)
                 path = output / f"{name}_{eid}.npz"
                 with path.open("xb") as f:
@@ -106,7 +119,7 @@ def run(output, mode, controller, episode, gui):
                            file=path.name, sha256=sha256(path))
                 print(json.dumps(row), file=stream, flush=True)
                 print(row, "final RPY (deg)", np.rad2deg(log["next_state"][-1, 7:10]), flush=True)
-    if sha256(WEIGHTS) != digest:
+    if sha256(checkpoint) != digest:
         raise RuntimeError("Weight file changed")
 
 
@@ -114,10 +127,13 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("mode", choices=("smoke", "formal", "demo"))
     parser.add_argument("output", type=Path)
-    parser.add_argument("--controller", choices=("pid", "mlp"), default="mlp")
+    parser.add_argument("--controller", choices=("pid", "mlp", "lstm"), default="mlp")
+    parser.add_argument("--lstm-checkpoint", type=Path)
     parser.add_argument("--episode", type=int, default=47, help="test ID or -1 for level hold")
     parser.add_argument("--gui", action="store_true")
     args = parser.parse_args()
+    if (args.controller=="lstm" and args.mode!="demo") or (args.lstm_checkpoint and args.controller!="lstm"):
+        parser.error("Use demo --controller lstm to select an LSTM checkpoint")
     if args.mode != "demo" and args.gui:
         parser.error("Use demo for GUI")
     run(**vars(args))

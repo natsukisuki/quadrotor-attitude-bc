@@ -1,0 +1,15 @@
+pybullet build time: Jan 29 2025 23:17:20
+train: verified 240 episodes, x=(175680, 9), u=(175680, 3), expert clipped frames=7734
+PID {'cases': 160, 'frames': 132234, 'score_rows': 176, 'max_batch_delta': 0.0, 'live': {}}
+old_D100_20261214 {'cases': 160, 'frames': 132235, 'score_rows': 176, 'max_batch_delta': 0.0, 'live': {}}
+old_D100_20261215 {'cases': 160, 'frames': 132234, 'score_rows': 176, 'max_batch_delta': 0.0, 'live': {}}
+old_D100_20261216 {'cases': 160, 'frames': 132234, 'score_rows': 176, 'max_batch_delta': 0.0, 'live': {}}
+old_H5-S1_20261214 {'cases': 160, 'frames': 131465, 'score_rows': 176, 'max_batch_delta': 0.0, 'live': {}}
+old_H5-S1_20261215 {'cases': 160, 'frames': 129744, 'score_rows': 176, 'max_batch_delta': 0.0, 'live': {}}
+old_H5-S1_20261216 {'cases': 160, 'frames': 130732, 'score_rows': 176, 'max_batch_delta': 0.0, 'live': {}}
+new_D100_20261214 {'cases': 160, 'frames': 132234, 'score_rows': 176, 'max_batch_delta': 0.0, 'live': {}}
+new_D100_20261215 {'cases': 160, 'frames': 132234, 'score_rows': 176, 'max_batch_delta': 0.0, 'live': {}}
+new_D100_20261216 {'cases': 160, 'frames': 132232, 'score_rows': 176, 'max_batch_delta': 0.0, 'live': {}}
+new_H5-S1_20261214 {'cases': 160, 'frames': 131603, 'score_rows': 176, 'max_batch_delta': 0.0, 'live': {}}
+new_H5-S1_20261215 {'cases': 160, 'frames': 129583, 'score_rows': 176, 'max_batch_delta': 0.0, 'live': {}}
+new_H5-S1_20261216 {'cases': 160, 'frames': 131604, 'score_rows': 176, 'max_batch_delta': 0.0, 'live': {}}
