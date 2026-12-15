@@ -1,0 +1,31 @@
+pybullet build time: Jan 29 2025 23:17:20
+PID 72 passed checks, max batch vs online PWM difference 0.0
+train25: verified 60 episodes, x=(43920, 9), u=(43920, 3), expert clipped frames=2000
+D25_20261214 72 passed checks, max batch vs online PWM difference 0.018279784670085064
+train50: verified 120 episodes, x=(87840, 9), u=(87840, 3), expert clipped frames=3970
+D50_20261214 72 passed checks, max batch vs online PWM difference 0.018126673953702266
+train: verified 240 episodes, x=(175680, 9), u=(175680, 3), expert clipped frames=7734
+D100_20261214 72 passed checks, max batch vs online PWM difference 0.009664142321071267
+train: verified 240 episodes, x=(175680, 45), u=(175680, 3), expert clipped frames=7734
+H5-S1_20261214 72 passed checks, max batch vs online PWM difference 0.007383009605305801
+train: verified 240 episodes, x=(175680, 45), u=(175680, 3), expert clipped frames=7734
+H5-S5_20261214 72 passed checks, max batch vs online PWM difference 0.008518857236822441
+train: verified 240 episodes, x=(175680, 45), u=(175680, 3), expert clipped frames=7734
+H5-S10_20261214 72 passed checks, max batch vs online PWM difference 0.010033320745655772
+train: verified 240 episodes, x=(175680, 45), u=(175680, 3), expert clipped frames=7734
+H5-Repeat_20261214 72 passed checks, max batch vs online PWM difference 0.0048273524342334895
+D25_20261215 72 passed checks, max batch vs online PWM difference 0.008378234640531446
+D50_20261215 72 passed checks, max batch vs online PWM difference 0.010573893139280699
+D100_20261215 72 passed checks, max batch vs online PWM difference 0.01060124456171252
+H5-S1_20261215 72 passed checks, max batch vs online PWM difference 0.008329549298281336
+H5-S5_20261215 72 passed checks, max batch vs online PWM difference 0.005963200065821184
+H5-S10_20261215 72 passed checks, max batch vs online PWM difference 0.010630556553223869
+H5-Repeat_20261215 72 passed checks, max batch vs online PWM difference 0.006815085789639852
+D25_20261216 72 passed checks, max batch vs online PWM difference 0.009592126591208228
+D50_20261216 72 passed checks, max batch vs online PWM difference 0.007411166173710626
+D100_20261216 72 passed checks, max batch vs online PWM difference 0.007761625482544332
+H5-S1_20261216 72 passed checks, max batch vs online PWM difference 0.007690635005531021
+H5-S5_20261216 72 passed checks, max batch vs online PWM difference 0.007761625482487489
+H5-S10_20261216 72 passed checks, max batch vs online PWM difference 0.008643090571585965
+H5-Repeat_20261216 72 passed checks, max batch vs online PWM difference 0.008949804587132348
+PASS 1584 trajectories 1205480 frames

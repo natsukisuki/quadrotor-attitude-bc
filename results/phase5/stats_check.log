@@ -1,0 +1,6 @@
+pybullet build time: Jan 29 2025 23:17:20
+Models 22 recorded 1584 performance failures 288 aborted 44 excluded IDs [5013, 5032]
+offline vs id_rmse 0.5839561967420084
+offline vs gap 0.8594225061888536
+offline vs g_pass undefined (constant observations)
+PASS identical aggregate tables

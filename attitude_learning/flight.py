@@ -11,18 +11,23 @@ MAX_RPY_DEG = np.array([45., 45., 90.])
 MIN_Z = 0.2
 
 
-def run_episode(episode_id, seed, initial, targets, gui=False, *, controller_factory=Expert):
+def run_episode(episode_id, seed, initial, targets, gui=False, *, controller_factory=Expert, scenario=None):
     env = CtrlAviary(drone_model=DroneModel.CF2X, physics=Physics.PYB,
                      initial_xyzs=np.array([[0., 0., START_Z]]), initial_rpys=initial[None],
                      pyb_freq=HZ, ctrl_freq=HZ, gui=gui, user_debug_gui=False)
     records = []
     try:
         state = env.reset(seed=seed)[0][0]
-        controller = controller_factory(state)
         client, drone = env.getPyBulletClient(), int(env.getDroneIds()[0])
+        if scenario is not None:
+            scenario.setup(client, drone)
+        controller = controller_factory(state if scenario is None else scenario.observe(state, 0))
         start = time.monotonic()
         for step, target in enumerate(targets):
-            action = controller.act(state, target)
+            feedback = state if scenario is None else scenario.observe(state, step)
+            action = controller.act(feedback, target)
+            if scenario is not None:
+                action.update(scenario.before_step(step, feedback))
             if not np.isfinite(action["rpm_cmd"]).all():
                 raise FloatingPointError(f"Invalid RPM at step {step}")
             obs, _, term, trunc, _ = env.step(action["rpm_cmd"][None])

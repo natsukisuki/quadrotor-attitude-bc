@@ -24,7 +24,19 @@ def windows(x, history_len):
     return blocks.swapaxes(1, 2).reshape(len(blocks), -1)
 
 
-def load_split(root, name, history_len=1):
+def offsets(history_len, stride):
+    """Oldest to current. A zero stride is the repeated-current control."""
+    if history_len < 1 or stride < 0:
+        raise ValueError("Invalid history")
+    return np.arange(history_len - 1, -1, -1) * stride
+
+
+def padded_windows(x, history_len, stride):
+    index = np.arange(len(x))[:, None] - offsets(history_len, stride)
+    return x[index.clip(min=0)].reshape(len(x), -1)
+
+
+def load_split(root, name, history_len=1, *, stride=None):
     cfg, specs, splits = [json.loads((root / p).read_text())
                           for p in ("config.json", "episodes.json", "index/splits.json")]
     rows = [json.loads(s) for s in (root / "runs.jsonl").read_text().splitlines()]
@@ -44,8 +56,9 @@ def load_split(root, name, history_len=1):
         x, u = xy(d)
         if x.shape != (row["samples"], 9) or u.shape != (len(x), 3):
             raise ValueError("Invalid feature or label shape")
-        start = history_len - 1
-        part = dict(x=windows(x, history_len), u=u[start:],
+        start = history_len - 1 if stride is None else 0
+        features = windows(x, history_len) if stride is None else padded_windows(x, history_len, stride)
+        part = dict(x=features, u=u[start:],
                     kind=np.full(len(x)-start, spec["kind"]))
         for field in ("episode_id", "step", "time_s", "axis_clip"):
             part[field] = d[field][start:]

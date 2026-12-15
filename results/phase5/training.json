@@ -1,0 +1,62 @@
+{
+  "groups": {
+    "D25": [
+      "train25",
+      1,
+      1
+    ],
+    "D50": [
+      "train50",
+      1,
+      1
+    ],
+    "D100": [
+      "train",
+      1,
+      1
+    ],
+    "H5-S1": [
+      "train",
+      5,
+      1
+    ],
+    "H5-S5": [
+      "train",
+      5,
+      5
+    ],
+    "H5-S10": [
+      "train",
+      5,
+      10
+    ],
+    "H5-Repeat": [
+      "train",
+      5,
+      0
+    ]
+  },
+  "seeds": [
+    20261214,
+    20261215,
+    20261216
+  ],
+  "original": "D100_20261214",
+  "params": {
+    "seed": 20261214,
+    "epochs": 240,
+    "batch_size": 1024,
+    "lr": 0.001,
+    "min_lr": 1e-05,
+    "patience": 35,
+    "optimizer": "Adam",
+    "loss": "MSE",
+    "schedule": "CosineAnnealingLR",
+    "threads": 1,
+    "device": "cpu",
+    "dtype": "float32"
+  },
+  "updates_per_validation": 172,
+  "padding": "first",
+  "budget": 41280
+}

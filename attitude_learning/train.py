@@ -32,19 +32,19 @@ def score(model, x, y):
     return nn.functional.mse_loss(model(x), y).item()
 
 
-def train(root, output, checkpoint, history_len):
+def train(root, output, checkpoint, history_len, *, subset="train", stride=None, seed=None):
     start = perf_counter()
     output.mkdir(parents=True)
     checkpoint.mkdir(parents=True)
-    p = PARAMS
+    p = dict(PARAMS, seed=PARAMS["seed"] if seed is None else seed)
     torch.set_num_threads(p["threads"])
     torch.use_deterministic_algorithms(True)
     random.seed(p["seed"])
     np.random.seed(p["seed"])
     torch.manual_seed(p["seed"])
     files = fingerprint(root)
-    train_data = load_split(root, "train", history_len)
-    val_data = load_split(root, "val", history_len)
+    train_data = load_split(root, subset, history_len, stride=stride)
+    val_data = load_split(root, "val", history_len, stride=stride)
     stats = fit_stats(train_data)
     x, y = tensors(train_data, stats)
     vx, vy = tensors(val_data, stats)
@@ -52,6 +52,7 @@ def train(root, output, checkpoint, history_len):
     # Pass whole index lists to TensorDataset, avoiding per-row Python collation.
     batches = BatchSampler(RandomSampler(ds), p["batch_size"], drop_last=False)
     loader = DataLoader(ds, sampler=batches, batch_size=None, num_workers=0)
+    passes = {"train": 1, "train50": 2, "train25": 4}[subset]
     arch = dict(history_len=history_len, hidden=[64, 64])
     model = MLP(**arch)
     optimizer = torch.optim.Adam(model.parameters(), lr=p["lr"])
@@ -61,6 +62,9 @@ def train(root, output, checkpoint, history_len):
                   parameters=sum(w.numel() for w in model.parameters()), data_sha256=files,
                   versions=dict(python=sys.version.split()[0], torch=str(torch.__version__), numpy=np.__version__),
                   train_samples=len(x), val_samples=len(vx))
+    if stride is not None:
+        config["sampling"] = dict(subset=subset, stride=stride, padding="first",
+                                  passes=passes, updates_per_validation=len(loader)*passes)
     print(json.dumps(config))
     best, best_epoch = float("inf"), 0
     loop_start = perf_counter()
@@ -72,7 +76,7 @@ def train(root, output, checkpoint, history_len):
             model.train()
             lr = optimizer.param_groups[0]["lr"]
             peak = 0.
-            for xb, yb in loader:
+            for xb, yb in (batch for _ in range(passes) for batch in loader):
                 optimizer.zero_grad(set_to_none=True)
                 loss = loss_fn(model(xb), yb)
                 loss.backward()
@@ -110,6 +114,7 @@ def train(root, output, checkpoint, history_len):
     summary = dict(epochs=epoch, best_epoch=best_epoch, best_train=score(restored.model, x, y),
                    best_val=best, loop_seconds=duration, total_seconds=perf_counter()-start,
                    checkpoint_sha256=sha256(path), reload_val_exact=True)
+    summary.update(updates=epoch*passes*len(loader), data_epochs=epoch*passes)
     write_json(output / "summary.json", summary)
     print(json.dumps(summary, indent=2))
 

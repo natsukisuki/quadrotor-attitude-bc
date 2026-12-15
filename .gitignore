@@ -3,5 +3,6 @@
 /.pytest_cache/
 /.vscode/
 /datasets/**/ep_*.npz
+/results/phase5/runs/*/*.npz
 __pycache__/
 *.py[cod]

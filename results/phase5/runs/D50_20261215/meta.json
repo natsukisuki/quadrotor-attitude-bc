@@ -1,0 +1,34 @@
+{
+  "key": "D50_20261215",
+  "protocol": "38620dfe90b62299efb63f001bb3ea53321c0ca4a28e05659db3edebfae9a4be",
+  "weights": "checkpoints/phase5/D50_20261215/best.pt",
+  "training": {
+    "epochs": 225,
+    "best_epoch": 190,
+    "best_train": 0.025981809943914413,
+    "best_val": 0.08057332783937454,
+    "loop_seconds": 89.43547183900046,
+    "total_seconds": 90.89008948300034,
+    "checkpoint_sha256": "552ebe658023000494e87fa810b13e2fd7431f6ca4def20f4a804be5d8141d03",
+    "reload_val_exact": true,
+    "updates": 38700,
+    "data_epochs": 450
+  },
+  "offline": {
+    "rmse": 145.6136554380696,
+    "mae": 82.91270105800587,
+    "peak": 2739.706329329416,
+    "rmse_roll": 171.32309958449935,
+    "rmse_pitch": 150.10499108196103,
+    "rmse_yaw": 108.29079901429692,
+    "mae_roll": 96.89172726015569,
+    "mae_pitch": 80.90444576250441,
+    "mae_yaw": 70.94193015135792,
+    "peak_roll": 2638.1464549574525,
+    "peak_pitch": 2739.706329329416,
+    "peak_yaw": 1272.449396408197,
+    "initial_rmse": 262.8946398782166,
+    "pitch194": -279.3549585593664,
+    "expert194": -1883.0166161190646
+  }
+}

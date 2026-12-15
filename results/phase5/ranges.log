@@ -1,0 +1,24 @@
+2026-12-14T12:10:10+08:00
+446928a94d17537390d1622d1f156ef1a4bb1a5f
+PRETTY_NAME="Ubuntu 20.04.6 LTS"
+No broken requirements found.
+pybullet build time: Jan 29 2025 23:17:20
+3.11.16 (main, Aug 27 2026, 14:44:21) [GCC 14.3.0] e712698a05a80728b06572819dcf044596707754
+pybullet 3.2.7
+gym-pybullet-drones 2.1.0
+torch 2.8.0+cpu
+numpy 2.2.6
+scipy 1.17.1
+matplotlib 3.11.2
+train25: verified 60 episodes, x=(43920, 9), u=(43920, 3), expert clipped frames=2000
+train25 Counter({'settle': 12, 'single': 12, 'multi': 12, 'sine': 12, 'random': 12}) Counter({None: 48, 0: 4, 1: 4, 2: 4})
+train50: verified 120 episodes, x=(87840, 9), u=(87840, 3), expert clipped frames=3970
+train50 Counter({'settle': 24, 'single': 24, 'multi': 24, 'sine': 24, 'random': 24}) Counter({None: 96, 0: 8, 1: 8, 2: 8})
+train: verified 240 episodes, x=(175680, 9), u=(175680, 3), expert clipped frames=7734
+train Counter({'settle': 48, 'single': 48, 'multi': 48, 'sine': 48, 'random': 48}) Counter({None: 192, 0: 16, 1: 16, 2: 16})
+angles deg, omega rad/s, reference deg [-17.97606169 -17.77314262 -31.48421176  -2.41843416  -2.47799023
+  -5.01733522 -13.98175685 -13.96202974 -25.57849046] [15.84295733 16.1391486  31.34500924  2.29400767  2.42544614  4.73799519
+ 13.92661028 13.98849541 25.89571814]
+initial_deg [-17.97606169 -17.77314262 -31.48421176] [15.84295733 16.1391486  31.34500924]
+hz [0.25295256 0.25042749 0.26218546] [1.13839204 1.12909875 1.14243716]
+amplitude_deg [3.9241543  3.80299639 6.90721453] [12.56988709 12.47848212 23.39399248]

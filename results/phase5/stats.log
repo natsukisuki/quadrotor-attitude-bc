@@ -1,0 +1,9 @@
+pybullet build time: Jan 29 2025 23:17:20
+Models 22 recorded 1584 performance failures 288 aborted 44 excluded IDs [5013, 5032]
+offline vs id_rmse 0.5839561967420084
+offline vs gap 0.8594225061888536
+/home/yanzu/桌面/创新实践大类/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/yanzu/桌面/创新实践大类/.venv/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+offline vs g_pass nan
