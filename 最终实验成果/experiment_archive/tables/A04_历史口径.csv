@@ -1,0 +1,4 @@
+﻿来源,计划条,通过条,完整条,共同条,剔除ID,PID跟踪RMSE(°)
+results/phase5_extra/stats/individual.csv,38,24,36,36,"[5013, 5032]",6.828055112938385
+results/phase6/stats/closed.csv,38,24,36,34,"[5007, 5013, 5026, 5032]",5.85400387214642
+results/phase6_extra/stats/closed.csv,38,24,36,32,"[5007, 5013, 5022, 5023, 5026, 5032]",5.659712419889915

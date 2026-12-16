@@ -1,0 +1,27 @@
+﻿文件,行数,SHA256,章节
+PROJECT_PLAN.md,287,7865af1869e51e0d6f10021c325119509417626b3147a6af2a8bd1376db5a64d,1. 课程要求与项目目标 / 2. 已确定的技术决策 / 3. 系统架构与接口约定 / 4. 模型及实验设计 / 5. 七个开发阶段（按顺序推进） / 6. 建议目录结构 / 7. 阶段1详细执行与验收（已验收，保留复现依据） / 8. 阶段2执行与验收 / 9. 第五阶段技术决策与实验记录 / 10. 第五阶段补充实验（2026-12-15，已完成） / 11. 第六阶段 E07 实际完成情况 / 12. 第六阶段补充实验（2026-12-16，已完成）
+experiment_archive/01_environment/PROJECT_SUMMARY.before.md.txt,833,ad27145a14b7dde38bf020daf5165ccff4755fb926711f79b9dddcda8f095153,0. 一页速览 / 1. 课程任务、研究目标与技术路线 / 2. 第一阶段：环境与官方示例 / 3. 第二阶段：PID 专家、姿态内环与数据集 / 4. 第三阶段：MLP 离线行为克隆 / 5. 第四阶段：闭环控制与 PID 对比 / 6. 指标与判定口径（后续报告必须统一） / 7. 第五阶段：消融实验 / 8. 第五阶段：独立泛化与鲁棒性 / 9. 第五阶段补充：训练预算、抗噪机制与控制边界 / 10. 补充实验：强扰动后能否恢复 / 11. 补充实验：抗噪机制与 RatePID / 12. 补充实验：大幅阶跃与高频正弦边界 / 13. 关于训练集是否太少（当前决策） / 14. 最终研究结论与限制 / 15. 实验规模、交付模型和文件索引 / 16. 后续正式报告与答辩的写作建议 / 17. 来源文档索引与使用说明 / 18. 第六阶段补记（2026-12-15） / 19. 第六阶段收敛性补记（2026-12-16）
+gym-pybullet-drones/README.md,144,7d213b499d98033d72d8e67fad6e8830f13afc639708203d3b2ebc3f89f85483,Installation / Use / Citation / References / WIP/Desired Contributions/PRs / Troubleshooting
+docs/CONVERGENCE_REVIEW.md,364,5cd3eb80c900f0ac981cb928f7f0f41ee406f96a7dd658eda3fab2002218b3e7,1　问题、范围与证据链 / 2　原判据与本次判断的边界 / 3　统计方法与复算约定 / 4　基础 MLP 与 240 轮消融 / 5　延长预算 MLP / 6　LSTM 原始训练 / 7　第一次低学习率微调 / 8　原判据与事后敏感性 / 9　过拟合与训练稳定性 / 10　闭环是否接近平台 / 11　逐模型工程判定 / 12　继续训练是否必要 / 13　课程报告可引用的结论 / 14　答辩时如何解释
+docs/CONVERGENCE_REVIEW_SUMMARY.md,61,7ec8f7dbfd271f90f9892638d7f9867c34bd40896139358a082197949460e7fe,1. 基础 MLP 和消融实验 / 2. 九个 LSTM 的收敛状态 / 3. 离线拟合改善后，闭环收益有多大 / 4. 后续建议
+docs/phase1/PHASE1_ENVIRONMENT.md,75,de3c25216aa31a36352b0765eb6ed0fbb46703ce2aad1487d3d9d6afa993b5ef,直接复用本机环境 / 实际环境与选版 / 在新工作区重建 / 官方入口与结果复核
+docs/phase1/PHASE1_SOURCE_ANALYSIS.md,140,08f9470f3a4ca6450547781fc8e49e160638e094c548167df29aec5e71268c3d,1. 示例执行与仿真生命周期 / 2. 观测、动作和坐标 / 3. 从状态进入串级控制器 / 4. 本次日志的时间关系 / 5. 后续阶段接口建议（本轮未实现）
+docs/phase1/PHASE1_STATUS.md,62,c19f86fb57464e3bc96117eb1fc09320823cdbc65dbc1540a548dca9bc7cc56a,验收证据 / 两次官方运行 / 实际命令 / 问题与边界
+docs/phase2/PHASE2_DATASET.md,128,e27d85d937f4ea7ec74796cb5e850bcd24bdda27a8d605a31d3b255cf2f995d4,1. 数据入口 / 2. 为什么选这些指令 / 3. 时序和数据字典 / 4. 分布与局限 / 5. 划分与使用
+docs/phase2/PHASE2_STATUS.md,116,b97fa680966e4cd5b885d8e8c6217df659cdc9aa10881a06fcb0b05148c50596,1. 计划调整与代码边界 / 2. 控制器与演示结果 / 3. 采集、处理与异常说明 / 4. 运行命令 / 5. 验收表 / 6. 第三阶段建议
+docs/phase3/PHASE3_MLP_TRAINING.md,171,80fef3280e47fa112f5cdb326aba01fac5d5a03119b1dba8c8e00b3c3ff116ba,1. 数据和模型约定 / 2. 训练过程 / 3. 独立测试的读法 / 4. 加载和预测 / 5. 实际命令和复现
+docs/phase3/PHASE3_STATUS.md,49,022a26437ddb9e1fa7a833b9516a95952a62715b46ab092b1685d16baa977eac,1. 验收证据 / 2. 训练和独立测试 / 3. 关键工况和失败样本 / 4. 变更和停止位置
+docs/phase4/PHASE4_CLOSED_LOOP.md,148,b916d88aeb7ec5575f07dda36b2ea1a85006e1aa357261decb225dd3401f8a33,1. 反馈路径及公平性 / 2. 试运行、实验配置及指标 / 3. 镇定、阶跃和稳态 / 4. 正弦未达标和随机轨迹 194 / 5. 离线误差与闭环结果 / 6. 运行与复核
+docs/phase4/PHASE4_STATUS.md,64,7291ee5c50a9f8fc54430e2b1135da85490f03a89a2b8c4d35fc963a345a438f,1. 主结果 / 2. 需要关注的现象 / 3. 流程验收 / 4. 交付与边界
+docs/phase5/PHASE5_ABLATION.md,119,85aee5f46cd5e4ae93815348dd50f7a3ca8d7dd1c245b7b9f831f5af27f8ceb4,1. 设计与控制变量 / 2. 更新预算、收敛与运行时长 / 3. 同分布结果 / 4. 首帧、离线误差和时延
+docs/phase5/PHASE5_GENERALIZATION.md,80,8739d195b12ee7c9a6ffe19c2c5f92a6c1890ac41b9b0fcc61c0799ef66d9408,1. 训练边界和锁定方法 / 2. 独立工况 / 3. 正式结果
+docs/phase5/PHASE5_STATUS.md,79,17fb6d3a61c3251cdcd2dc6ca5441141e2c28de1e4351544b302f1b808378e87,1. 实验结论 / 2. 流程验收 / 3. 文件与执行记录 / 4. 复现顺序 / 5. 第六阶段建议，尚未执行
+docs/phase5_extra/PHASE5_EXTRA_ROBUSTNESS.md,138,c3a2518bdabf46d9f9a3af10e6d74a022a9f65ed7fbcba529dba4fc349fd68f8,A、B　固定 38 条的达标和完整运行 / C、D　外力矩等级与终止条件 / E　角度噪声、角速度噪声与微分反馈 / F　指令幅值、段长和频率
+docs/phase5_extra/PHASE5_EXTRA_STATUS.md,73,91285a9132000201f4f8f3eca928e33bebd4cfe2788143715e318f5cc61172b0,结果摘要 / 范围及可追溯性 / 代码与结果 / 命令与核验
+docs/phase5_extra/PHASE5_EXTRA_TRAINING.md,95,09789814ed6c8f3c7a15596d67295de639da26f91ff1b046142ccdfc93c825eb,1. 选模与扩展规则 / 2. 六个主实验 / 3. 配对方法 / 4. 七组统一预算消融
+docs/phase6/PHASE6_COMPARISON.md,167,61e34a986838e94d466a32aa395c013522f68f5e467474ae0a3db60ff2966477,1. 执行条件及统计口径 / 2. 同分布闭环 / 3. 38 条固定泛化工况 / 4. 困难工况 / 5. 串行计算成本
+docs/phase6/PHASE6_LSTM_TRAINING.md,96,a9872d1078094a507867c6e1e32484a5b981e7732e388147118f48caa3a9e925,1. 设计和数据边界 / 2. 训练和选模 / 3. 离线定义
+docs/phase6/PHASE6_STATUS.md,84,bda5b98ebe0a05c1101893deec86f78c34142d9b4fd6e65ef6651b1f4ad34262,1. 结论与选择 / 2. 逐项验收 / 3. 交付和验证细节 / 4. 运行命令 / 5. 下一阶段建议
+docs/phase6_extra/PHASE6_EXTRA_COMPARISON.md,148,d28c829bdf4dc11ead186a039d99975232426e3df50cfd0e5b1651cdcc7d9159,1. 复测方法 / 2. 重点失败样本 / 3. 离线与极端误差 / 4. 固定基准和共同配对集合 / 5. 脉冲、掉高与观测噪声 / 6. 串行计算成本与实际控制超时 / 7. 最终取舍
+docs/phase6_extra/PHASE6_EXTRA_CONVERGENCE.md,62,597ec1f04aacac293c703968c2d447140235fbb6eaca75231ba7d01e37a8df17,1. 起点与数据核验 / 2. 事前规则 / 3. 中断后的重建与验证 / 4. 九个模型的实际结果 / 5. 实际降率与停止分析
+docs/phase6_extra/PHASE6_EXTRA_STATUS.md,68,d6a4b3774f1298d6315060604dccc5c74831395287b0ff2c6b8a65e626b8ead6,选择建议 / 验收证据 / 中断处理与保留范围 / 入口 / 复现和数据入口

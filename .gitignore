@@ -9,3 +9,8 @@
 /results/phase6_extra/runs/*/*.npz
 __pycache__/
 *.py[cod]
+
+# 最终实验成果随仓库交付，仅排除旧压缩包。
+/experiment_archive.zip
+/team_delivery.zip
+/最终实验成果/*.zip

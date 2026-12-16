@@ -1,0 +1,8 @@
+﻿控制器,种子,工况,显示,步数,权重SHA256,状态最大差,步后最大差,参考最大差,动作最大差,转速最大差,历史对照文件
+PID,,15,DIRECT,300,,0.0,0.0,0.0,0.0,0.0,results/phase5_extra/runs/PID/fixed_15_0.npz
+D100-240,20261214.0,46,DIRECT,720,f9b21a897fc500205794bf000281817047386e62aead1c5c10d7916e47c81190,0.0,0.0,0.0,0.0,0.0,results/phase5_extra/runs/old_D100_20261214/fixed_46_0.npz
+LSTM-10微调,20261214.0,7,DIRECT,720,0344f890e549b2d6c5f3082bcce3f07953d9cb1e840f4ec3ad32b6869e715b3e,0.0,0.0,0.0,0.0,0.0,results/phase6_extra/runs/LSTM-10_20261214/fixed_7_0.npz
+LSTM-25微调,20261216.0,194,DIRECT,960,156285d347b7af96e18ab24453b815359f1d13fda6549637db63cee136d80bb4,0.0,0.0,0.0,0.0,0.0,results/phase6_extra/runs/LSTM-25_20261216/fixed_194_0.npz
+LSTM-10微调,20261214.0,203,GUI,960,0344f890e549b2d6c5f3082bcce3f07953d9cb1e840f4ec3ad32b6869e715b3e,0.0,0.0,0.0,0.0,0.0,results/phase6_extra/runs/LSTM-10_20261214/fixed_203_0.npz
+PID,,7,GUI,720,,0.0,0.0,0.0,0.0,0.0,results/phase5_extra/runs/PID/fixed_7_0.npz
+D100-240,20261214.0,7,GUI,720,f9b21a897fc500205794bf000281817047386e62aead1c5c10d7916e47c81190,0.0,0.0,0.0,0.0,0.0,results/phase5_extra/runs/old_D100_20261214/fixed_7_0.npz

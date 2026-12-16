@@ -1,0 +1,56 @@
+F02-01|五类指令的轨迹数与样本量|02_dataset/figures/F02-01.png|T01|每类 60 条，指令时长决定了各类的样本权重
+F02-02|PID 专家在五类指令下的姿态响应|02_dataset/figures/F02-02.png|datasets/phase2/formal/ep_{0015,0046,0007,0203,0194}.npz|各行保留原始时长和独立纵轴，均为施加动作前的姿态
+F02-03|按完整轨迹分层划分|02_dataset/figures/F02-03.png|T01，A01|各动作按 48 / 6 / 6 划分，帧数分别为 175680、21960、21960
+F02-04|姿态角的全量分布|02_dataset/figures/F02-04.png|A01 全部正式NPZ|219600 帧，单轴 65 个等宽区间
+F02-05|世界角速度的全量分布|02_dataset/figures/F02-05.png|A01 全部正式NPZ|219600 帧，单轴 65 个等宽区间
+F02-06|专家控制增量的全量分布|02_dataset/figures/F02-06.png|A01 全部正式NPZ|219600 帧，单轴 65 个等宽区间
+F02-07|轴限幅与电机饱和检查|02_dataset/figures/F02-07.png|T01|任一轴限幅 9614 帧，电机 PWM 饱和和环境 RPM 裁剪均为 0 帧
+F03-01|基础 MLP 的训练损失与学习率|03_mlp_training/figures/F03-01.png|results/phase3/train/history.csv|种子 20261214，最佳验证 MSE 0.056031，末值 0.056062，上图为对数轴
+F03-02|基础 MLP 最后 50 个验证周期|03_mlp_training/figures/F03-02.png|results/phase3/train/history.csv|种子 20261214，最佳验证 MSE 0.056031，末值 0.056062，两图纵轴独立
+F03-03|随机组合 #194 的专家动作与离线预测|03_mlp_training/figures/F03-03.png|results/phase3/test/predictions.npz|基础 MLP 第 211 周期，输入来自同一条专家轨迹，首帧 Pitch 误差约 2997 ΔPWM
+F03-04|随机组合 #194 的三轴预测误差|03_mlp_training/figures/F03-04.png|results/phase3/test/predictions.npz|基础 MLP 第 211 周期，输入来自同一条专家轨迹，首帧 Pitch 误差约 2997 ΔPWM
+F03-05|测试集的预测与专家标签|03_mlp_training/figures/F03-05.png|results/phase3/test/predictions.npz|基础 MLP，全部 21960 个测试帧，虚线为完全一致
+F03-06|测试集三轴误差分布|03_mlp_training/figures/F03-06.png|results/phase3/test/predictions.npz|基础 MLP，全部 21960 个测试帧，预测减专家
+F04-01|初始镇定   ·   工况 15|04_closed_loop/figures/F04-01.png|results/phase4/formal/pid_15.npz，results/phase4/formal/mlp_15.npz|独立闭环，神经网络种子 20261214。曲线接近时可查 T10 的汇总误差
+F04-02|单轴阶跃   ·   工况 46|04_closed_loop/figures/F04-02.png|results/phase4/formal/pid_46.npz，results/phase4/formal/mlp_46.npz|独立闭环，神经网络种子 20261214。曲线接近时可查 T10 的汇总误差
+F04-03|多轴阶跃   ·   工况 7|04_closed_loop/figures/F04-03.png|results/phase4/formal/pid_7.npz，results/phase4/formal/mlp_7.npz|独立闭环，神经网络种子 20261214。曲线接近时可查 T10 的汇总误差
+F04-04|正弦跟踪   ·   工况 203|04_closed_loop/figures/F04-04.png|results/phase4/formal/pid_203.npz，results/phase4/formal/mlp_203.npz|独立闭环，神经网络种子 20261214。曲线接近时可查 T10 的汇总误差
+F04-05|随机组合   ·   工况 194|04_closed_loop/figures/F04-05.png|results/phase4/formal/pid_194.npz，results/phase4/formal/mlp_194.npz|独立闭环，神经网络种子 20261214。曲线接近时可查 T10 的汇总误差
+F04-06|三种控制器的正弦响应   ·   工况 203|04_closed_loop/figures/F04-06.png|results/phase4/formal/pid_203.npz，results/phase4/formal/mlp_203.npz，results/phase6_extra/runs/LSTM-10_20261214/fixed_203_0.npz|独立闭环，神经网络种子 20261214。曲线接近时可查 T10 的汇总误差
+F05-01|训练轨迹数量对离线与闭环误差的影响|05_ablation/figures/F05-01.png|T05|三种子均值 ± 样本标准差。下图为局部刻度点图，两个面板单位不同
+F05-02|历史间隔与重复当前帧对照|05_ablation/figures/F05-02.png|T06|三种子均值 ± 样本标准差。下图为局部刻度点图，两个面板单位不同
+F05-03|各配置在不同训练种子下的离线误差|05_ablation/figures/F05-03.png|T09|每点代表一次独立训练，固定测试集
+F06-01|七类泛化工况达标率（%）|06_generalization/figures/F06-01.png|T11|每种子每类 6 条，长保持 2 条。PID 单次，神经网络三种子合并
+F06-02|固定泛化集的达标率与完整率|06_generalization/figures/F06-02.png|T11|每个种子分母 38，神经网络为三种子均值，误差棒为样本标准差。PID 为确定性对照
+F06-03|大阶跃持续时间与达标率|06_generalization/figures/F06-03.png|A02，套件 step|每种子每档 6 条。神经网络为三种子均值，误差棒为样本标准差。PID 为确定性对照
+F06-04|正弦频率与跟踪误差|06_generalization/figures/F06-04.png|A02，套件 sine|每档双相位，水平线为 5° 门槛。神经网络为三种子均值，误差棒为样本标准差。PID 为确定性对照
+F07-01|LSTM-5 的原始训练与首次微调|07_lstm/figures/F07-01.png|T07 各行历史文件|各列周期独立，微调从原最佳点开始。原始曲线保留全部波动
+F07-02|LSTM-10 的原始训练与首次微调|07_lstm/figures/F07-02.png|T07 各行历史文件|各列周期独立，微调从原最佳点开始。原始曲线保留全部波动
+F07-03|LSTM-25 的原始训练与首次微调|07_lstm/figures/F07-03.png|T07 各行历史文件|各列周期独立，微调从原最佳点开始。原始曲线保留全部波动
+F07-04|LSTM 窗口长度与微调前后表现|07_lstm/figures/F07-04.png|T09、T10|三种子均值 ± 样本标准差。下图为常规闭环局部刻度点图
+F07-05|相同五帧历史与 600 周期预算下的结构对照|07_lstm/figures/F07-05.png|T09、T10|三种子均值 ± 样本标准差，右图为常规闭环局部刻度点图
+F08-01|LSTM-10 通过原严格判据的训练实例|08_convergence/figures/F08-01.png|T07、T08，LSTM-10 / 20261214|种子 20261214。左上对数轴，圆点为验证最低值。微调在最低学习率运行 187 周期
+F08-02|三种历史窗口的验证误差|08_convergence/figures/F08-02.png|T07 各历史文件|逐周期三种子均值，仅取各组共同记录区间，左图为对数轴。个体曲线见 F07-01 至 03
+F08-03|平台判据敏感性   ·   满足改善率条件的模型数|08_convergence/figures/F08-03.png|results/convergence_review/statistics/sensitivity.csv|每格分母为 9，仅作敏感性分析，未叠加最低学习率条件
+F08-04|60 份正式记录的工程分类   ·   数量（份）|08_convergence/figures/F08-04.png|T08|工程分类与原严格判据分开使用。仅微调 LSTM-10 种子 20261214 通过原严格判据
+F09-01|终止条件与观察时长对强脉冲恢复率的影响|09_robustness/figures/F09-01.png|T12|PID 每协议 16 次，网络每组 48 次，误差棒为种子间样本标准差。放宽 2 s 是 5 s 截面
+F09-02|分强度的双方向恢复结果|09_robustness/figures/F09-02.png|T12，A02 relaxed 5s|每种子每档 2 个方向，误差棒为种子样本标准差，可超出比例边界
+F09-03|观测噪声对动作变化和轴限幅的影响|09_robustness/figures/F09-03.png|T13，N0 与 N3|每级双方向。神经网络为三种子均值，误差棒为样本标准差。PID 为确定性对照
+F09-04|外力矩撤除后的姿态恢复过程|09_robustness/figures/F09-04.png|A02 relaxed_5011_1.9，5s|灰带为 +X 方向 1.9 mN·m 脉冲，网络种子 20261214，放宽条件
+F09-05|姿态回正后仍可能持续掉高|09_robustness/figures/F09-05.png|T15，relaxed_5011_1.9|+X 脉冲 1.9 mN·m，放宽 5 s，种子 20261215，虚线为高度下限，叉号为终止点
+F10-01|学习控制器的离线拟合误差|10_model_comparison/figures/F10-01.png|T09|神经网络为三种子均值，误差棒为样本标准差。PID 为确定性对照
+F10-02|PID 与学习控制器的常规跟踪误差|10_model_comparison/figures/F10-02.png|T10|神经网络为三种子均值，误差棒为样本标准差。PID 为确定性对照。局部刻度点图
+F10-03|同一种子微调前后，离线与闭环的误差各降低多少|10_model_comparison/figures/F10-03.png|T09、T10|原训减微调，正值表示改善。三对种子均值 ± 样本标准差，两面板单位不同
+F10-04|反例   ·   更低的离线误差伴随更少的成功工况|10_model_comparison/figures/F10-04.png|T16，LSTM-25 / 20261216|同一模型、同一种子 20261216，微调后 5022 和 5023 新增提前越界
+F10-05|串行回放的网络推理与控制计算耗时|10_model_comparison/figures/F10-05.png|T14|神经网络为三种子均值，误差棒为样本标准差。PID 为确定性对照。PID 无网络推理，控制计算不含仿真步进和显示
+F10-06|窗口长度和网络参数量|10_model_comparison/figures/F10-06.png|T02|同一 LSTM 在各时步共享权重。首次微调保持结构不变
+F10-07|串行控制耗时与 240 Hz 周期预算|10_model_comparison/figures/F10-07.png|T14，T18|虚线为 4166.67 μs，点为各种子 P99 的均值，误差棒为样本标准差。在线并发仍有超期
+F10-08|离线精度、强扰动恢复与控制计算成本|10_model_comparison/figures/F10-08.png|T09、T12、T14|三种子均值 ± 样本标准差。左、右越小越好，中间越高越好，分量不相加
+F11-168|正弦跟踪超出误差门槛   ·   168|11_failure_cases/figures/F11-168.png|results/phase5_extra/runs/PID/fixed_168_0.npz，results/phase5_extra/runs/old_D100_20261214/fixed_168_0.npz|网络种子 20261214，各自闭环，动作限幅为 ±3200 ΔPWM
+F11-194|首次动作反号后仍达标   ·   194|11_failure_cases/figures/F11-194.png|results/phase5_extra/runs/PID/fixed_194_0.npz，results/phase5_extra/runs/old_D100_20261214/fixed_194_0.npz|网络种子 20261214，各自闭环，动作限幅为 ±3200 ΔPWM
+F11-5007|大阶跃下提前越界   ·   5007|11_failure_cases/figures/F11-5007.png|results/phase5_extra/runs/PID/fixed_5007_0.npz，results/phase6/runs/LSTM-25_20261216/fixed_5007_0.npz，results/phase6_extra/runs/LSTM-25_20261216/fixed_5007_0.npz|网络种子 20261216，叉号标出提前停止，未补齐后续轨迹
+F11-5011|强脉冲后回正与掉高   ·   5011|11_failure_cases/figures/F11-5011.png|results/phase5_extra/runs/PID/relaxed_5011_1.9.npz，results/phase6/runs/LSTM-25_20261215/relaxed_5011_1.9.npz，results/phase6_extra/runs/LSTM-25_20261215/relaxed_5011_1.9.npz|网络种子 20261215，叉号标出提前停止，未补齐后续轨迹
+F11-5019|强联合噪声下的动作波动   ·   5019|11_failure_cases/figures/F11-5019.png|results/phase5_extra/runs/PID/noise_5019_N3.npz，results/phase5_extra/runs/old_D100_20261214/noise_5019_N3.npz，results/phase6_extra/runs/LSTM-10_20261214/noise_5019_N3.npz|网络种子 20261214，各自闭环，动作限幅为 ±3200 ΔPWM
+F11-5022|微调后新增 Pitch 越界   ·   5022|11_failure_cases/figures/F11-5022.png|results/phase5_extra/runs/PID/fixed_5022_0.npz，results/phase6/runs/LSTM-25_20261216/fixed_5022_0.npz，results/phase6_extra/runs/LSTM-25_20261216/fixed_5022_0.npz|网络种子 20261216，叉号标出提前停止，未补齐后续轨迹
+F11-5023|大初偏下新增 Pitch 越界   ·   5023|11_failure_cases/figures/F11-5023.png|results/phase5_extra/runs/PID/fixed_5023_0.npz，results/phase6/runs/LSTM-25_20261216/fixed_5023_0.npz，results/phase6_extra/runs/LSTM-25_20261216/fixed_5023_0.npz|网络种子 20261216，叉号标出提前停止，未补齐后续轨迹
+F11-5026|反向大阶跃下提前越界   ·   5026|11_failure_cases/figures/F11-5026.png|results/phase5_extra/runs/PID/fixed_5026_0.npz，results/phase6/runs/LSTM-25_20261216/fixed_5026_0.npz，results/phase6_extra/runs/LSTM-25_20261216/fixed_5026_0.npz|网络种子 20261216，叉号标出提前停止，未补齐后续轨迹

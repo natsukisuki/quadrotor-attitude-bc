@@ -1,0 +1,61 @@
+﻿模型,种子,输入宽度,窗口帧,间隔帧,跨度(ms),隐层数,宽度,激活,输出维度,参数量,权重字节,权重路径
+D25-240,20261214,9,1,0,0.0,2,64,ReLU,3,4995,24497,checkpoints/phase5/D25_20261214/best.pt
+D25-240,20261215,9,1,0,0.0,2,64,ReLU,3,4995,24497,checkpoints/phase5/D25_20261215/best.pt
+D25-240,20261216,9,1,0,0.0,2,64,ReLU,3,4995,24497,checkpoints/phase5/D25_20261216/best.pt
+D50-240,20261214,9,1,0,0.0,2,64,ReLU,3,4995,24497,checkpoints/phase5/D50_20261214/best.pt
+D50-240,20261215,9,1,0,0.0,2,64,ReLU,3,4995,24497,checkpoints/phase5/D50_20261215/best.pt
+D50-240,20261216,9,1,0,0.0,2,64,ReLU,3,4995,24497,checkpoints/phase5/D50_20261216/best.pt
+D100-240,20261214,9,1,0,0.0,2,64,ReLU,3,4995,24369,checkpoints/phase3/best.pt
+D100-240,20261215,9,1,0,0.0,2,64,ReLU,3,4995,24497,checkpoints/phase5/D100_20261215/best.pt
+D100-240,20261216,9,1,0,0.0,2,64,ReLU,3,4995,24497,checkpoints/phase5/D100_20261216/best.pt
+H5-S1-240,20261214,45,5,1,16.666666666666668,2,64,ReLU,3,7299,34417,checkpoints/phase5/H5-S1_20261214/best.pt
+H5-S1-240,20261215,45,5,1,16.666666666666668,2,64,ReLU,3,7299,34417,checkpoints/phase5/H5-S1_20261215/best.pt
+H5-S1-240,20261216,45,5,1,16.666666666666668,2,64,ReLU,3,7299,34417,checkpoints/phase5/H5-S1_20261216/best.pt
+H5-S5-240,20261214,45,5,5,83.33333333333333,2,64,ReLU,3,7299,34417,checkpoints/phase5/H5-S5_20261214/best.pt
+H5-S5-240,20261215,45,5,5,83.33333333333333,2,64,ReLU,3,7299,34417,checkpoints/phase5/H5-S5_20261215/best.pt
+H5-S5-240,20261216,45,5,5,83.33333333333333,2,64,ReLU,3,7299,34417,checkpoints/phase5/H5-S5_20261216/best.pt
+H5-S10-240,20261214,45,5,10,166.66666666666666,2,64,ReLU,3,7299,34417,checkpoints/phase5/H5-S10_20261214/best.pt
+H5-S10-240,20261215,45,5,10,166.66666666666666,2,64,ReLU,3,7299,34417,checkpoints/phase5/H5-S10_20261215/best.pt
+H5-S10-240,20261216,45,5,10,166.66666666666666,2,64,ReLU,3,7299,34417,checkpoints/phase5/H5-S10_20261216/best.pt
+H5-Repeat-240,20261214,45,5,0,0.0,2,64,ReLU,3,7299,34417,checkpoints/phase5/H5-Repeat_20261214/best.pt
+H5-Repeat-240,20261215,45,5,0,0.0,2,64,ReLU,3,7299,34417,checkpoints/phase5/H5-Repeat_20261215/best.pt
+H5-Repeat-240,20261216,45,5,0,0.0,2,64,ReLU,3,7299,34417,checkpoints/phase5/H5-Repeat_20261216/best.pt
+D25-600,20261214,9,1,0,0.0,2,64,ReLU,3,4995,24497,checkpoints/phase5_extra/D25_20261214/best.pt
+D25-600,20261215,9,1,0,0.0,2,64,ReLU,3,4995,24497,checkpoints/phase5_extra/D25_20261215/best.pt
+D25-600,20261216,9,1,0,0.0,2,64,ReLU,3,4995,24497,checkpoints/phase5_extra/D25_20261216/best.pt
+D50-600,20261214,9,1,0,0.0,2,64,ReLU,3,4995,24561,checkpoints/phase5_extra/D50_20261214/best.pt
+D50-600,20261215,9,1,0,0.0,2,64,ReLU,3,4995,24561,checkpoints/phase5_extra/D50_20261215/best.pt
+D50-600,20261216,9,1,0,0.0,2,64,ReLU,3,4995,24497,checkpoints/phase5_extra/D50_20261216/best.pt
+D100-600,20261214,9,1,0,0.0,2,64,ReLU,3,4995,24497,checkpoints/phase5_extra/D100_20261214/best.pt
+D100-600,20261215,9,1,0,0.0,2,64,ReLU,3,4995,24497,checkpoints/phase5_extra/D100_20261215/best.pt
+D100-600,20261216,9,1,0,0.0,2,64,ReLU,3,4995,24497,checkpoints/phase5_extra/D100_20261216/best.pt
+H5-S1-600,20261214,45,5,1,16.666666666666668,2,64,ReLU,3,7299,34417,checkpoints/phase5_extra/H5-S1_20261214/best.pt
+H5-S1-600,20261215,45,5,1,16.666666666666668,2,64,ReLU,3,7299,34417,checkpoints/phase5_extra/H5-S1_20261215/best.pt
+H5-S1-600,20261216,45,5,1,16.666666666666668,2,64,ReLU,3,7299,34417,checkpoints/phase5_extra/H5-S1_20261216/best.pt
+H5-S5-600,20261214,45,5,5,83.33333333333333,2,64,ReLU,3,7299,34417,checkpoints/phase5_extra/H5-S5_20261214/best.pt
+H5-S5-600,20261215,45,5,5,83.33333333333333,2,64,ReLU,3,7299,34417,checkpoints/phase5_extra/H5-S5_20261215/best.pt
+H5-S5-600,20261216,45,5,5,83.33333333333333,2,64,ReLU,3,7299,34417,checkpoints/phase5_extra/H5-S5_20261216/best.pt
+H5-S10-600,20261214,45,5,10,166.66666666666666,2,64,ReLU,3,7299,34417,checkpoints/phase5_extra/H5-S10_20261214/best.pt
+H5-S10-600,20261215,45,5,10,166.66666666666666,2,64,ReLU,3,7299,34417,checkpoints/phase5_extra/H5-S10_20261215/best.pt
+H5-S10-600,20261216,45,5,10,166.66666666666666,2,64,ReLU,3,7299,34417,checkpoints/phase5_extra/H5-S10_20261216/best.pt
+H5-Repeat-600,20261214,45,5,0,0.0,2,64,ReLU,3,7299,34417,checkpoints/phase5_extra/H5-Repeat_20261214/best.pt
+H5-Repeat-600,20261215,45,5,0,0.0,2,64,ReLU,3,7299,34417,checkpoints/phase5_extra/H5-Repeat_20261215/best.pt
+H5-Repeat-600,20261216,45,5,0,0.0,2,64,ReLU,3,7299,34417,checkpoints/phase5_extra/H5-Repeat_20261216/best.pt
+LSTM-5原训,20261214,9,5,1,16.666666666666668,1,32,sigmoid / tanh,3,5603,27441,checkpoints/phase6/LSTM-5_20261214/best.pt
+LSTM-5原训,20261215,9,5,1,16.666666666666668,1,32,sigmoid / tanh,3,5603,27441,checkpoints/phase6/LSTM-5_20261215/best.pt
+LSTM-5原训,20261216,9,5,1,16.666666666666668,1,32,sigmoid / tanh,3,5603,27441,checkpoints/phase6/LSTM-5_20261216/best.pt
+LSTM-10原训,20261214,9,10,1,37.5,1,32,sigmoid / tanh,3,5603,28273,checkpoints/phase6/LSTM-10_20261214/best.pt
+LSTM-10原训,20261215,9,10,1,37.5,1,32,sigmoid / tanh,3,5603,28273,checkpoints/phase6/LSTM-10_20261215/best.pt
+LSTM-10原训,20261216,9,10,1,37.5,1,32,sigmoid / tanh,3,5603,28273,checkpoints/phase6/LSTM-10_20261216/best.pt
+LSTM-25原训,20261214,9,25,1,100.0,1,32,sigmoid / tanh,3,5603,30705,checkpoints/phase6/LSTM-25_20261214/best.pt
+LSTM-25原训,20261215,9,25,1,100.0,1,32,sigmoid / tanh,3,5603,30705,checkpoints/phase6/LSTM-25_20261215/best.pt
+LSTM-25原训,20261216,9,25,1,100.0,1,32,sigmoid / tanh,3,5603,30705,checkpoints/phase6/LSTM-25_20261216/best.pt
+LSTM-5微调,20261214,9,5,1,16.666666666666668,1,32,sigmoid / tanh,3,5603,28785,checkpoints/phase6_extra/LSTM-5_20261214/best.pt
+LSTM-5微调,20261215,9,5,1,16.666666666666668,1,32,sigmoid / tanh,3,5603,28785,checkpoints/phase6_extra/LSTM-5_20261215/best.pt
+LSTM-5微调,20261216,9,5,1,16.666666666666668,1,32,sigmoid / tanh,3,5603,28785,checkpoints/phase6_extra/LSTM-5_20261216/best.pt
+LSTM-10微调,20261214,9,10,1,37.5,1,32,sigmoid / tanh,3,5603,29617,checkpoints/phase6_extra/LSTM-10_20261214/best.pt
+LSTM-10微调,20261215,9,10,1,37.5,1,32,sigmoid / tanh,3,5603,29617,checkpoints/phase6_extra/LSTM-10_20261215/best.pt
+LSTM-10微调,20261216,9,10,1,37.5,1,32,sigmoid / tanh,3,5603,29617,checkpoints/phase6_extra/LSTM-10_20261216/best.pt
+LSTM-25微调,20261214,9,25,1,100.0,1,32,sigmoid / tanh,3,5603,32049,checkpoints/phase6_extra/LSTM-25_20261214/best.pt
+LSTM-25微调,20261215,9,25,1,100.0,1,32,sigmoid / tanh,3,5603,32049,checkpoints/phase6_extra/LSTM-25_20261215/best.pt
+LSTM-25微调,20261216,9,25,1,100.0,1,32,sigmoid / tanh,3,5603,32049,checkpoints/phase6_extra/LSTM-25_20261216/best.pt
