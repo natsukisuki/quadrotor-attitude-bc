@@ -1,0 +1,28 @@
+pybullet build time: Jan 29 2025 23:17:20
+train: verified 240 episodes, x=(175680, 45), u=(175680, 3), expert clipped frames=7734
+val: verified 30 episodes, x=(21960, 45), u=(21960, 3), expert clipped frames=937
+LSTM-5_20261214 {'train': 0.008463462814688683, 'val': 0.012999361380934715, 'train_delta': 0.0, 'val_delta': 0.0}
+train: verified 240 episodes, x=(175680, 45), u=(175680, 3), expert clipped frames=7734
+val: verified 30 episodes, x=(21960, 45), u=(21960, 3), expert clipped frames=937
+LSTM-5_20261215 {'train': 0.007687639910727739, 'val': 0.010749304667115211, 'train_delta': 0.0, 'val_delta': 0.0}
+train: verified 240 episodes, x=(175680, 45), u=(175680, 3), expert clipped frames=7734
+val: verified 30 episodes, x=(21960, 45), u=(21960, 3), expert clipped frames=937
+LSTM-5_20261216 {'train': 0.008806152269244194, 'val': 0.013773615472018719, 'train_delta': 0.0, 'val_delta': 0.0}
+train: verified 240 episodes, x=(175680, 90), u=(175680, 3), expert clipped frames=7734
+val: verified 30 episodes, x=(21960, 90), u=(21960, 3), expert clipped frames=937
+LSTM-10_20261214 {'train': 0.0057415347546339035, 'val': 0.011606075800955296, 'train_delta': 0.0, 'val_delta': 0.0}
+train: verified 240 episodes, x=(175680, 90), u=(175680, 3), expert clipped frames=7734
+val: verified 30 episodes, x=(21960, 90), u=(21960, 3), expert clipped frames=937
+LSTM-10_20261215 {'train': 0.0059533133171498775, 'val': 0.011819950304925442, 'train_delta': 0.0, 'val_delta': 0.0}
+train: verified 240 episodes, x=(175680, 90), u=(175680, 3), expert clipped frames=7734
+val: verified 30 episodes, x=(21960, 90), u=(21960, 3), expert clipped frames=937
+LSTM-10_20261216 {'train': 0.0076695093885064125, 'val': 0.014249898493289948, 'train_delta': 0.0, 'val_delta': 0.0}
+train: verified 240 episodes, x=(175680, 225), u=(175680, 3), expert clipped frames=7734
+val: verified 30 episodes, x=(21960, 225), u=(21960, 3), expert clipped frames=937
+LSTM-25_20261214 {'train': 0.003453649114817381, 'val': 0.008087701164186, 'train_delta': 0.0, 'val_delta': 0.0}
+train: verified 240 episodes, x=(175680, 225), u=(175680, 3), expert clipped frames=7734
+val: verified 30 episodes, x=(21960, 225), u=(21960, 3), expert clipped frames=937
+LSTM-25_20261215 {'train': 0.004017800558358431, 'val': 0.008126537315547466, 'train_delta': 0.0, 'val_delta': 0.0}
+train: verified 240 episodes, x=(175680, 225), u=(175680, 3), expert clipped frames=7734
+val: verified 30 episodes, x=(21960, 225), u=(21960, 3), expert clipped frames=937
+LSTM-25_20261216 {'train': 0.004253794439136982, 'val': 0.009236925281584263, 'train_delta': 0.0, 'val_delta': 0.0}

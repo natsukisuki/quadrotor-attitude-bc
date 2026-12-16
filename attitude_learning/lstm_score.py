@@ -24,13 +24,14 @@ CACHE=ROOT/"scored"
 STATS=ROOT/"stats"
 
 
-def score_one(name,protocol,ranges):
-    src=folder(name)
+def score_one(name,protocol,ranges,*,src=None,net=None,cache=CACHE):
+    src=folder(name) if src is None else src
     records=[json.loads(l) for l in (src/"runs.jsonl").read_text().splitlines()]
     assert len(records)==len(protocol["cases"])
     meta=json.loads((src/"meta.json").read_text())
     assert meta["protocol"]==sha256(ROOT/"protocol.json")
-    net=None if name in BASE else load(name)
+    if net is None and name not in BASE:
+        net=load(name)
     scored,parts=[],[]
     frames=0
     worst=0.
@@ -66,7 +67,7 @@ def score_one(name,protocol,ranges):
                     row["overshoot"]=np.mean(over)
                     row["max_overshoot"]=max(over)
             scored.append(row)
-    dest=CACHE/name
+    dest=cache/name
     dest.mkdir(parents=True)
     csv_save(dest/"scores.csv",scored)
     csv_save(dest/"segments.csv",parts)

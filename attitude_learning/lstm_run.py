@@ -62,8 +62,8 @@ def load(name):
     return net
 
 
-def offline(name,net):
-    dest=ROOT/"offline"/name
+def offline(name,net,*,root=ROOT):
+    dest=root/"offline"/name
     dest.mkdir(parents=True)
     h=net.config["model"]["history_len"]
     data=load_split(FORMAL,"test",h,stride=1)

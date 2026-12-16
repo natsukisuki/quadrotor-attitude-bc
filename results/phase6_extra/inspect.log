@@ -1,0 +1,11 @@
+2.8.0+cpu (optimizer: 'Optimizer', mode: "Literal['min', 'max']" = 'min', factor: 'float' = 0.1, patience: 'int' = 10, threshold: 'float' = 0.0001, threshold_mode: "Literal['rel', 'abs']" = 'rel', cooldown: 'int' = 0, min_lr: 'Union[list[float], float]' = 0, eps: 'float' = 1e-08)
+160 3cf02f01c129ef1f9cff6d2eecac6fe97c7db84d605eb30c3ce90e41f0665ad2
+LSTM-5_20261214 ['config', 'state_dict'] 587 ['rnn.weight_ih_l0', 'rnn.weight_hh_l0', 'rnn.bias_ih_l0', 'rnn.bias_hh_l0', 'head.weight', 'head.bias'] 5179393d166482d29ea58dba274b897a2d9ac0ab535c3e12b713bc77eb475be4
+LSTM-5_20261215 ['config', 'state_dict'] 598 ['rnn.weight_ih_l0', 'rnn.weight_hh_l0', 'rnn.bias_ih_l0', 'rnn.bias_hh_l0', 'head.weight', 'head.bias'] 764e0949e7401b67606fc55e9f306ba3eafc16a3bb499ecd78fc27895bb56363
+LSTM-5_20261216 ['config', 'state_dict'] 590 ['rnn.weight_ih_l0', 'rnn.weight_hh_l0', 'rnn.bias_ih_l0', 'rnn.bias_hh_l0', 'head.weight', 'head.bias'] 2b63fa8b599d341cc0710eafa28539862cdef05a31c1abde7fec833e54a71659
+LSTM-10_20261214 ['config', 'state_dict'] 508 ['rnn.weight_ih_l0', 'rnn.weight_hh_l0', 'rnn.bias_ih_l0', 'rnn.bias_hh_l0', 'head.weight', 'head.bias'] 3a7e5843768a9718c528aa7386ec65abe5ac6d2407d52eedd3c7721f121b470d
+LSTM-10_20261215 ['config', 'state_dict'] 586 ['rnn.weight_ih_l0', 'rnn.weight_hh_l0', 'rnn.bias_ih_l0', 'rnn.bias_hh_l0', 'head.weight', 'head.bias'] 13d104c0d7e0dc38c8d5a6755138ffe0189880a0f25f1013cac9b542fe9124ce
+LSTM-10_20261216 ['config', 'state_dict'] 595 ['rnn.weight_ih_l0', 'rnn.weight_hh_l0', 'rnn.bias_ih_l0', 'rnn.bias_hh_l0', 'head.weight', 'head.bias'] dbcdf2365720e6b53d2fa59c41faf45f4813639a4945907b2cc52ec83abe1672
+LSTM-25_20261214 ['config', 'state_dict'] 597 ['rnn.weight_ih_l0', 'rnn.weight_hh_l0', 'rnn.bias_ih_l0', 'rnn.bias_hh_l0', 'head.weight', 'head.bias'] 0e16bad463d96d6a3cf4ba9e755458bc2c405048c7f5b6610d3640ab0bfb27c0
+LSTM-25_20261215 ['config', 'state_dict'] 589 ['rnn.weight_ih_l0', 'rnn.weight_hh_l0', 'rnn.bias_ih_l0', 'rnn.bias_hh_l0', 'head.weight', 'head.bias'] 40acc6b66c24c4aaf5cc07ee24448d09db3bd1c3e72d7f17ceac53cc716c56bd
+LSTM-25_20261216 ['config', 'state_dict'] 557 ['rnn.weight_ih_l0', 'rnn.weight_hh_l0', 'rnn.bias_ih_l0', 'rnn.bias_hh_l0', 'head.weight', 'head.bias'] a1fbc1a1629466b46d7662e556639e82bb5c2a1f542a3258171257d86b300221

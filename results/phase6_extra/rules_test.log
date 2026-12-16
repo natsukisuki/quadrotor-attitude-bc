@@ -1,0 +1,28 @@
+.F.                                                                      [100%]
+=================================== FAILURES ===================================
+_________________________ test_stop_windows_and_floor __________________________
+
+    def test_stop_windows_and_floor():
+        rows=[dict(lr=1e-4,train=1,val=1,best_val=1,best_cycle=0) for _ in range(201)]
+        assert not decision(rows)["stop"]
+        for r in rows[-40:]:
+            r["lr"]=1e-5
+        assert decision(rows)["stop"]=="plateau"
+        rows[-1].update(best_val=.99,best_cycle=200)
+        assert not decision(rows)["stop"]
+>       assert decision(rows*2+rows[:-2])["stop"]=="budget"
+E       AssertionError: assert 'plateau' == 'budget'
+E         
+E         - budget
+E         + plateau
+
+tests/test_finetune.py:37: AssertionError
+=============================== warnings summary ===============================
+gym-pybullet-drones/gym_pybullet_drones/control/BaseControl.py:4
+  /home/yanzu/桌面/创新实践大类/gym-pybullet-drones/gym_pybullet_drones/control/BaseControl.py:4: DeprecationWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html
+    import pkg_resources
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_finetune.py::test_stop_windows_and_floor - AssertionError: ...
+1 failed, 2 passed, 10 deselected, 1 warning in 4.23s

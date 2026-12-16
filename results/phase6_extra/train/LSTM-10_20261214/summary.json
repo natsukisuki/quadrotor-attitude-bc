@@ -1,0 +1,18 @@
+{
+  "model": "LSTM-10_20261214",
+  "cycles": 600,
+  "updates": 103200,
+  "stop": "plateau",
+  "best_cycle": 581,
+  "original_val": 0.011606075800955296,
+  "best_val": 0.010850152000784874,
+  "rel_gain": 0.06513173040867104,
+  "best_train": 0.004895329941064119,
+  "final_train": 0.004893243312835693,
+  "final_val": 0.010897418484091759,
+  "lr": 1e-05,
+  "floor_cycles": 187,
+  "seconds": 4247.437296298,
+  "checkpoint_sha256": "0344f890e549b2d6c5f3082bcce3f07953d9cb1e840f4ec3ad32b6869e715b3e",
+  "bytes": 29617
+}

@@ -1,0 +1,5 @@
+{
+  "protocol": "3cf02f01c129ef1f9cff6d2eecac6fe97c7db84d605eb30c3ce90e41f0665ad2",
+  "weight": "checkpoints/phase6_extra/LSTM-25_20261214/best.pt",
+  "sha256": "9823e058d4e64ece4badf99c218048c9c2c8651d35990c88cb128928fb919568"
+}

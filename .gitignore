@@ -6,5 +6,6 @@
 /results/phase5/runs/*/*.npz
 /results/phase5_extra/runs/*/*.npz
 /results/phase6/runs/*/*.npz
+/results/phase6_extra/runs/*/*.npz
 __pycache__/
 *.py[cod]
